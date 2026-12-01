@@ -1,0 +1,15 @@
+{
+  "profiles": {
+    "FinanceChatbot": {
+      "commandName": "Project",
+      "dotnetRunMessages": true,
+      "launchBrowser": false,
+      "applicationUrl": "http://localhost:5102",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "DOTNET_ROOT": "C:\\Users\\user\\AppData\\Local\\Chatbots\\dotnet",
+        "DOTNET_ROOT_X64": "C:\\Users\\user\\AppData\\Local\\Chatbots\\dotnet"
+      }
+    }
+  }
+}

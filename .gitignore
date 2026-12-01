@@ -1,0 +1,12 @@
+bin/
+obj/
+.vs/
+.vscode/
+.local/
+*.user
+*.log
+.env
+.env.*
+secrets.json
+admin-password.txt
+TestResults/
