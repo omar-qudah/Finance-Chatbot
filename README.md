@@ -1,14 +1,18 @@
 # Folio — FinanceChatbot
 
-Independent ASP.NET Core 8 / C# / EF Core / SQL Server rule-based chatbot. Open this folder in VS Code, open its terminal, and run:
+Independent bilingual ASP.NET Core 8 / EF Core / SQL Server chatbot. Strictly rule-based: no LLMs, machine learning, AI APIs or runtime internet requests. Existing chat/admin UI and localhost port are preserved.
+
+Open this project in VS Code and run:
 
 ```powershell
+dotnet restore
+dotnet build
 dotnet run
 ```
 
-Chat: http://localhost:5102 · Administration: http://localhost:5102/admin
+Chat: http://localhost:5102 · Admin: http://localhost:5102/admin
 
-This machine has a private .NET 8 SDK/runtime installed at %LOCALAPPDATA%\Chatbots\dotnet. The launch profile sets DOTNET_ROOT and DOTNET_ROOT_X64 for the .NET 8 apphost; the standard dotnet SDK can build and launch it. No administrator-level system installation was required. For a different computer, install the .NET 8 SDK normally and update/remove that machine-specific DOTNET_ROOT and DOTNET_ROOT_X64 values in Properties/launchSettings.json.
+Install .NET 8 SDK and SQL Server on a new PC. The launch profile on the original PC points DOTNET_ROOT and DOTNET_ROOT_X64 to its private runtime under %LOCALAPPDATA%\Chatbots\dotnet; remove those two overrides when using a standard .NET 8 installation. The deployed second PC already has its own working profile. SQL must run before starting the app. Data and conversation context persist in SQL Server across application and computer restarts; the application itself is started with dotnet run.
 
 ## Local configuration and access
 
@@ -18,42 +22,54 @@ Your unique administrator password is in **%LOCALAPPDATA%\Chatbots\FinanceChatbo
 
 To configure another local SQL instance, set a connection string with database FinanceChatbotDB using dotnet user-secrets set "ConnectionStrings:Default" "<your connection string>". Prefer Integrated Security; if using SQL authentication, enter the password only in local secrets, never in frontend code or Git. The server verifies the database name before initializing it. TrustServerCertificate=True is configured for this local SQL certificate.
 
-## Architecture and schema
 
-The ASP.NET Core application serves static HTML/CSS/JavaScript and JSON Web API routes. Bootstrap and jQuery are vendored locally; jQuery AJAX calls the same-origin API. No AI SDK, external AI service, API key, CDN runtime dependency, or paid service is used.
+## Knowledge and provenance
 
-Models.cs defines Categories → Intents → Questions; Keywords belong to Intents; AlternativeQuestions belong to Questions; Responses have a one-to-one relationship to Questions and refer to DataSources. ChatSessions own ChatHistory and UnansweredQuestions. BotSettings stores fallback and freshness notices in English and Arabic. Foreign keys and indexes protect these relationships. Question language + normalized text is unique, source URLs are unique, and session history is indexed.
+The verified upgraded database contains **370 distinct intent records**, **215 intents with both Arabic and English answers**, and **4349 unique question/alternative expressions** (2076 English, 2273 Arabic). These are normalized unique expressions, not raw repeated rows. Existing data is retained. The new reviewed bilingual core has 205 concepts; not every legacy specialist concept has an Arabic translation.
 
-On first run EF Core EnsureCreated creates only the named dedicated database, its tables, foreign keys and indexes. The seed is inserted in a transaction only if the knowledge base is empty. Subsequent runs preserve administrator edits. No unrelated database is altered and no database is dropped. EnsureCreated is appropriate for this initial schema; use a deliberate EF migration/baseline strategy for future schema changes rather than deleting a populated database. Back up the named database with SQL Server tools before changing schema.
+Data/knowledge.json is the original first-run seed. Data/advanced-knowledge.json is the reviewed versioned additive upgrade, containing real source URLs, attribution, licenses, Arabic translations, Jordanian expressions, synonyms, conditional profiles, dynamic formulas and decision trees. Data/advanced-manifest.json records source retrieval hashes and final corpus metrics. Sources include OpenStax textbooks, the U.S. Consumer Financial Protection Bureau and consumer.gov. Author-written Arabic translations and explanatory paraphrases are identified in source attribution; no scraped personal data is imported. See DATA-LICENSE.md and ADVANCED-DATA-SOURCES.md before reuse, especially noncommercial/share-alike requirements. Code licensing does not override dataset licensing.
 
-## Knowledge and matching
+New schema tables RuleDefinitions, PhraseSynonyms, ConversationStates and KnowledgeImports are created only if missing. An import version is applied once in one SQL transaction. Questions, answers, categories, sessions and existing history are not deleted or overwritten. New alternatives are deduplicated globally per language using normalization. Managed advanced rules/synonyms/settings update on a new import version. Existing duplicate legacy rows are retained to preserve records, but collapse during runtime matching and corpus counting. Back up before upgrading; no RESTORE REPLACE or database drop is used.
 
-The initial dataset contains **384 Q&A entries: 322 English and 62 Arabic**, with categories, intent phrases, alternative questions, responses and source attribution. English coverage is larger. Arabic covers selected foundational concepts and practical questions; it does not claim to translate every English definition. Translation counterparts are intentional language variants, not repeated filler. Source records were checked on 2026-12-01. See DATA-LICENSE.md before GitHub publication or commercial reuse.
+## Deterministic matching and context
 
-Data/knowledge.json is used only for first-run seeding. At runtime the engine reads questions, alternatives, intent keywords, responses and sources dynamically from SQL Server; editing the JSON after seeding does not override live data. Use the administrator interface for changes.
+1. Unicode, Arabic digits, diacritics, tatweel, alif/ya/ta-marbuta and common article prefixes are normalized. Longest-phrase synonym replacement handles English/Arabic terms and Jordanian expressions.
+2. Database-configured boundary and live-data rules reject unsupported requests. Greetings, help, cancel, language switches and follow-up examples are explicit rules.
+3. Explicit calculation triggers and decision choices are evaluated before knowledge matching. Calculations extract validated named slots; missing values prompt for clarification. A decision-tree choice wins over a standalone glossary definition while that tree is active.
+4. Knowledge scoring uses inverse-document-frequency token weights, 68% coverage and 32% precision, limited Damerau-Levenshtein typo tolerance, generic-keyword penalties, optional required/excluded conditions and regex intent profiles. Threshold 0.78 and a 0.055 competing-score margin reject weak/ambiguous matches. Exact ties favor the explicitly named canonical intent. Match confidence is a rule score, not a statistical probability.
+5. SQL-backed context stores the last intent, decision node and calculator slots per owned session. Ask for an example, switch language, or change an input. New clear topics replace pending context; cancel clears it. Suggestions remain sourced from the domain.
 
-Matching normalizes Unicode, case, punctuation, Arabic diacritics/tatweel and common alif/ya variants. Exact questions and alternatives score 1. Otherwise the engine compares significant tokens and intent phrases, applies limited Levenshtein spelling tolerance, ranks weighted coverage/precision, and rejects scores below 0.72 or close competing intents. Confidence is a rule-match score, not a calibrated probability of correctness. Arabic is auto-detected when present. Category filtering is optional. Follow-up suggestions come from the matched category. No answer is invented for an unknown or ambiguous question: the fallback and a review record are stored in SQL Server. Finance current-price/rate requests are routed to a database-configured freshness notice; there is no live market feed. Worked calculations state their assumptions.
+Runtime reads SQL knowledge dynamically, including administrator edits. Conversation state is independent for each session. No test labels or expected answers are supplied to the engine. Safe arithmetic uses a closed parser with finite-number/range limits; no eval, script execution or arbitrary code is accepted. Regex execution has a time limit.
 
-## Privacy and administration
+## Demonstration
 
-Anonymous history belongs to a random HttpOnly same-site browser cookie. Other browsers cannot read or delete it by guessing a session ID. Clear chat permanently deletes the selected session, its messages and its linked unanswered records. Conversation records otherwise remain in this local database until deleted; do not enter sensitive personal information unnecessarily. The admin dashboard shows aggregate statistics and reviewable unanswered text.
+- “شو يعني ميزانية للمصاري” / “Explain diversification”
+- “شو هي الميزانية؟” → “اعطيني مثال” → “بالانجليزي”
+- “calculate simple interest principal 1000 at 5% for 2 years” → “what if at 8% instead”
+- “احسب خصم سعر ٢٠٠ بنسبة ١٥%”
+- “calculate loan payment principal 12000 rate 12% for 12 months”
+- “ساعدني اعمل ميزانية” → “ديون” → “لا”
 
-Admin APIs require an HttpOnly authentication cookie, with a four-hour lifetime. Mutating APIs require a same-origin XMLHttpRequest header and reject foreign origins. Login and chat are rate limited. Text is rendered using text nodes to prevent HTML injection. Delete actions confirm in the UI; categories/intents still in use cannot be deleted. Source links must be HTTPS.
+Calculators: simple/compound interest, fixed-rate amortizing loan payments, cash surplus/deficit, discounts and savings duration. The financial guide branches into budgeting, emergency saving and debt education. Finance formulas state assumptions and exclude unprovided fees, taxes and changing rates. They compute from the supplied numbers rather than returning a fixed stored example. Unknown, ambiguous and unrelated questions receive a safe fallback or clarification, not a guessed fact. Coverage remains finite.
 
-The dashboard supports question/answer/alternative CRUD, English and Arabic entries, category CRUD, intent and keyword CRUD, source registration, unanswered review, editable fallback/freshness messages, and statistics. Local HTTP endpoints are intended for this computer. Use HTTPS and production secret management before external deployment.
-
-## Exact commands
+## Verification
 
 ```powershell
-dotnet restore
-dotnet build
-dotnet run
-# In another terminal while the app runs:
 node scripts/smoke.mjs
-# Rotate admin credentials, then restart:
-powershell -NoProfile -ExecutionPolicy Bypass -File scripts/Reset-AdminPassword.ps1
+node scripts/evaluate.mjs
+$env:CHATBOT_FIXTURE='/tests/holdout.json'
+$env:CHATBOT_REPORT='holdout.json'
+node scripts/evaluate.mjs
 ```
 
-The other chatbot is independent and uses port 5101. Both can run simultaneously. Startup errors appear in the terminal; confirm SQL Server is running and the secret connection string names the dedicated database. This folder can be published to GitHub after reviewing DATA-LICENSE.md; .gitignore excludes local logs, outputs and secret-like files. No Git repository is automatically initialized and no remote publication is performed.
+Node 18+ is required only for tests, not to run the chatbot. Test login reads the private local admin-password file; CHATBOT_ADMIN_PASSWORD and CHATBOT_BASE_URL may override it. Expected labels, numeric tolerances and fixtures are public in tests/. The authenticated evaluation endpoint executes the same engine with isolated in-memory conversations and does not insert test histories into SQL. The smoke test separately verifies the public chat API, SQL history, session isolation, authorization, input normalization, CRUD, immediate admin-edit visibility and cleanup of only its own temporary rows.
 
-The optional black-box smoke test uses Node.js 18 or later (Node.js 24 was used for delivery). See VERIFICATION.md for results. KnowledgeStore.cs uses separate table reads to avoid large SQL join memory grants on this shared server.
+Measured results on 2026-12-02 (Amman): **132/132 (100%)** on the regression suite; **40/40 (100%)** on the additional one-pass suite; combined **172/172 (100.00%)**. Regression knowledge-intent accuracy 100%; calculation value checks 100%; rejection checks 100%. 121/132 regression turns and 30/40 additional turns were not stored verbatim after normalization. See tests/evaluation-results.json, tests/holdout-results.json and VERIFICATION.md for actual failures and methodology.
+
+The regression fixtures were reused while debugging. The additional 40-case suite was run after engine freeze without tuning against its results. These small authored test sets are not an external blind benchmark or a promise of universal accuracy.  Latencies in reports measure matching with the graph loaded once; they exclude HTTP, graph loading and SQL persistence.
+
+## Administration and privacy
+
+Original question/answer/alternative, category, intent/keyword, source, unanswered-review, settings and statistics administration is retained. Protected /api/admin/rules, /synonyms and /knowledge-metrics expose the advanced data. Existing CRUD changes are read dynamically. Anonymous histories belong to a random HttpOnly same-site cookie; guessing session IDs grants no access. Admin uses a PBKDF2 hash, an HttpOnly four-hour cookie, same-origin AJAX checks and rate limits. Static UI renders text safely. Clearing a conversation deletes that owned conversation and associated state/unanswered records. Other histories remain local until deleted. Do not publish private SQL exports, cookies or secrets.
+
+The two apps use separate databases, secrets and ports and can run together. Local HTTP is intended for localhost development. .gitignore excludes build outputs, logs, local test output, secrets and passwords. Public test results contain only authored fixture text and aggregate database counts. No database backup, real chat history or credential belongs in Git.

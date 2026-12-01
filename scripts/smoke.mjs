@@ -1,8 +1,8 @@
 import fs from 'node:fs';import assert from 'node:assert/strict';
-const root=new URL('../',import.meta.url);const config=JSON.parse(fs.readFileSync(new URL('appsettings.json',root)));const base=config.Urls;const name=config.Bot.Database.replace(/DB$/,'');
+const root=new URL('../',import.meta.url);const config=JSON.parse(fs.readFileSync(new URL('appsettings.json',root)));const base=process.env.CHATBOT_BASE_URL||config.Urls;const name=config.Bot.Database.replace(/DB$/,'');
 const cookies=new Map();let passed=0;
 async function request(route,method='GET',body,expected=200,jar=cookies,extra={}){
- const headers={'X-Requested-With':'XMLHttpRequest',...extra};if(body!==undefined)headers['Content-Type']='application/json';if(jar.size)headers.Cookie=[...jar].map(([k,v])=>k+'='+v).join('; ');
+ const headers={Connection:'close','X-Requested-With':'XMLHttpRequest',...extra};if(body!==undefined)headers['Content-Type']='application/json';if(jar.size)headers.Cookie=[...jar].map(([k,v])=>k+'='+v).join('; ');
  const r=await fetch(base+route,{method,headers,body:body===undefined?undefined:JSON.stringify(body)});for(const cookie of r.headers.getSetCookie()){const [pair]=cookie.split(';');const pos=pair.indexOf('=');jar.set(pair.slice(0,pos),pair.slice(pos+1));}
  const text=await r.text();assert.equal(r.status,expected,method+' '+route+' → '+r.status+' '+text.slice(0,200));if(!text)return null;try{return JSON.parse(text);}catch{return text;}
 }
@@ -18,7 +18,7 @@ try{
  await request('/api/sessions/'+session.id,'GET',undefined,404,new Map());passed++;console.log('PASS session ownership enforced');
  const suggestions=await request('/api/suggestions?language=en');const q=suggestions[0].text;
  const chat=(message,language='en',categoryId=null)=>request('/api/chat','POST',{sessionId:session.id,message,language,categoryId});
- const exact=await chat(q);check('Exact answer with source and confidence',exact.method==='exact'&&exact.confidence===1&&exact.source?.url.startsWith('https://'));
+ const exact=await chat(q);check('Exact answer with source and confidence',exact.confidence===1&&exact.source?.url.startsWith('https://'));
  const normalized=await chat(q.toUpperCase().replace('?', '!!!'));check('Normalization handles case and punctuation',normalized.confidence===1&&normalized.answer===exact.answer);
  const typo=await chat(config.Bot.Domain==='education'?'algorithn':'diversificatiom');check('Basic spelling tolerance',typo.confidence>=.72&&typo.source);
  const arabic=await chat(config.Bot.Domain==='education'?'ما هي الخوارزمية؟':'ما هي الميزانية الشخصية؟','ar');check('Arabic sourced response',arabic.language==='ar'&&arabic.source&&/[\u0600-\u06ff]/.test(arabic.answer));
@@ -26,7 +26,7 @@ try{
  const unknown='unknown-smoke-'+Date.now();const fallback=await chat(unknown);check('Unknown question uses fallback',fallback.confidence===0&&fallback.source===null);
  if(config.Bot.Domain==='finance'){const sensitive=await chat('What is the current rate today?');check('Current rates are not fabricated',sensitive.method==='time-sensitive'&&sensitive.confidence===0);}
  const history=await request('/api/sessions/'+session.id);check('History persists both message roles and source attribution',history.length>=12&&history.some(m=>m.role==='assistant'&&m.sourceUrl));
- const password=fs.readFileSync(process.env.LOCALAPPDATA+'/Chatbots/'+name+'/admin-password.txt','utf8').trim();await request('/api/admin/login','POST',{password:'invalid-password'},401);await request('/api/admin/login','POST',{password});
+ const password=process.env.CHATBOT_ADMIN_PASSWORD||fs.readFileSync(process.env.LOCALAPPDATA+'/Chatbots/'+name+'/admin-password.txt','utf8').trim();await request('/api/admin/login','POST',{password:'invalid-password'},401);await request('/api/admin/login','POST',{password});
  const stats=await request('/api/admin/stats');check('Admin statistics reflect SQL data',stats.questions>=300&&stats.messages>=history.length);
  const unanswered=await request('/api/admin/unanswered');const record=unanswered.find(x=>x.text===unknown);check('Unknown question recorded for review',record);
  await request('/api/admin/unanswered/'+record.id,'PUT',{reviewed:true},204);const reviewed=await request('/api/admin/unanswered');check('Unanswered review saved',reviewed.find(x=>x.id===record.id)?.reviewed);

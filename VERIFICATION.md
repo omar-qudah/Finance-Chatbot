@@ -1,16 +1,13 @@
-# Delivery verification
+# Verification — 2026-12-02
 
-Verified locally on 2026-12-01 (Asia/Amman).
+.NET build: zero warnings/errors. Original database row IDs and BINARY_CHECKSUM aggregates were snapshotted before upgrade and verified unchanged afterward across ten original tables, including questions, responses and histories. Additive schema and import transaction preserved original data. UI assets and localhost port 5102 are unchanged.
 
-- dotnet restore and dotnet build: succeeded, zero warnings, zero errors.
-- SQL Server: dedicated FinanceChatbotDB online, 384 seeded Q&A entries verified.
-- node scripts/smoke.mjs: **26 checks passed**.
-- Covered: database connectivity, English and Arabic data, sourced exact answers, normalization, typo tolerance, Arabic intent rules, fallback logging, session ownership, persisted history, category filtering, admin authentication, source-backed content creation/edit/delete, immediate effect of knowledge edits, review state, linked-category deletion protection, clear-chat cascades and logout.
-- Finance also tested current-rate requests to verify that no live value is invented.
-- Browser: rendered chat, English/Arabic conversations, source links, Arabic RTL controls, mobile layout, authenticated admin screens, statistics, intent/keyword editor, unanswered review panel and logout.
-- Browser console: no errors on chat or admin pages.
-- Dependency audit: no known vulnerable NuGet packages reported with the installed sources.
-- Normalized question uniqueness, source references and nonempty substantive answers validated for all seed entries.
-- Source URLs were fetched successfully when imported, with source-specific licensing recorded.
+Regression: 132/132, knowledge intents 100%, calculation values 100%, rejection 100%. Additional one-pass: 40/40. See public JSON reports for timestamps, fixture SHA-256, category breakdowns, failures and graph-only timing. The endpoint receives only IDs, text and language, never expected labels or numeric answers.
 
-All temporary knowledge/category/intent test records were removed. A few demonstration conversations may remain. This is a local functional verification, not a production penetration test or a claim of full Arabic translation coverage.
+Public API smoke: 26 checks passed, including session ownership, unauthorized admin access, foreign-origin rejection, dynamic CRUD/edit matching, history persistence, source attribution, fallback review and deletion of only smoke-created rows.
+
+Counting uses normalized unique expressions per language. Actual SQL metrics: {"intents":370,"bilingualIntents":215,"questions":585,"uniqueExpressions":{"en":2076,"ar":2273},"totalUniqueExpressions":4349,"sources":69}. Original duplicates are preserved in storage and collapsed in runtime/counting; newly imported duplicates are skipped.
+
+The main suite was used during debugging; the additional authored suite was frozen and run once without engine tuning. Neither is an independent population benchmark. Unknown and unrelated cases are scored correct only for an allowed rejection intent with confidence zero and no numeric result. Numeric checks require the expected calculation intent and computed values within max(0.0001, |expected|×10^-7). Context checks require the correct intent, context flag and requested explanation/language.
+
+Public results contain authored questions only, with no real user history or secrets.

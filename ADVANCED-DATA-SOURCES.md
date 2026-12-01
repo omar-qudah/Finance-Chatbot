@@ -1,0 +1,13 @@
+# Advanced knowledge provenance
+
+The authoritative source record for each answer is stored in SQL DataSources and exposed with that answer. All references remain in Data/advanced-knowledge.json. Retrieval dates and response hashes are in advanced-manifest.json; a hash proves which response was collected, not factual completeness.
+
+- OpenStax textbooks: attribution to OpenStax/Rice University and original authors, chapter URLs, CC BY-NC-SA 4.0 as marked on those source editions. Original English definitions and new Arabic translations/alternative expressions retain the applicable attribution, noncommercial and share-alike obligations.
+- CFPB financial education glossary: https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/glossary/ . CFPB-created material is public domain under https://www.consumerfinance.gov/privacy/website-privacy-policy/ ; third-party content is excluded from that permission. Selected finance definitions and author-written Arabic versions are included.
+- MDN glossary: source-specific HTTPS URLs and Mozilla contributors attribution. Text under CC BY-SA 2.5 or later, as described at https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license . Selected definitions are attributed; Arabic translations are adaptations under the corresponding license.
+- UNC Learning Center, Studying 101: https://learningcenter.unc.edu/tips-and-tools/studying-101-study-smarter-not-harder/ . Short original paraphrases of study principles, not a reproduced article or redistributed dataset.
+- consumer.gov budgeting guide: https://consumer.gov/your-money/making-budget . Educational concepts and original explanations; see each source's attribution in the JSON.
+
+Sources relevant to each domain are imported into that domain; the manifest can also contain research evidence for a source considered but not imported. No external AI generated answer is fetched at runtime. Rule formulas are standard mathematics, with explicit assumptions. The Git repository provides code under its code license; this does not relicense third-party educational material.
+
+Corpus authoring: original seed + selected authoritative definitions + reviewed Arabic translations + short authored paraphrases + meaningful standard/Jordanian variants. Source URLs are deduplicated; new expression imports are globally deduplicated by language and normalized text. Existing records are preserved. The checked-in versioned JSON is the reproducible import artifact; a new deployment needs no internet dataset scraper. Never regenerate data from evaluation fixtures.

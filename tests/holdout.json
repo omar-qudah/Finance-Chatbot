@@ -1,0 +1,484 @@
+{
+  "description": "Additional 40-case one-pass evaluation authored after the rule engine was frozen. Not imported as training or knowledge. No tuning was done against these results. Small authored sample, not a population estimate.",
+  "scenarios": [
+    {
+      "id": "holdout-0-en",
+      "kind": "knowledge",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Explain accounting period to me",
+          "expected": "accounting period"
+        }
+      ]
+    },
+    {
+      "id": "holdout-0-ar",
+      "kind": "knowledge",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "فهمني الفترة المحاسبية",
+          "expected": "accounting period"
+        }
+      ]
+    },
+    {
+      "id": "holdout-1-en",
+      "kind": "knowledge",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What does accounting cycle mean",
+          "expected": "accounting cycle"
+        }
+      ]
+    },
+    {
+      "id": "holdout-1-ar",
+      "kind": "knowledge",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "الدورة المحاسبية شو معناها",
+          "expected": "accounting cycle"
+        }
+      ]
+    },
+    {
+      "id": "holdout-2-en",
+      "kind": "knowledge",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Could you clarify chart of accounts",
+          "expected": "chart of accounts"
+        }
+      ]
+    },
+    {
+      "id": "holdout-2-ar",
+      "kind": "knowledge",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "اشرحلي دليل الحسابات",
+          "expected": "chart of accounts"
+        }
+      ]
+    },
+    {
+      "id": "holdout-3-en",
+      "kind": "knowledge",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What are adjusting entries",
+          "expected": "adjusting entries"
+        }
+      ]
+    },
+    {
+      "id": "holdout-3-ar",
+      "kind": "knowledge",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "قيود التسوية شو بتعني",
+          "expected": "adjusting entries"
+        }
+      ]
+    },
+    {
+      "id": "holdout-4-en",
+      "kind": "knowledge",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Explain a closing entry",
+          "expected": "closing entry"
+        }
+      ]
+    },
+    {
+      "id": "holdout-4-ar",
+      "kind": "knowledge",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "بدي افهم قيد الإقفال",
+          "expected": "closing entry"
+        }
+      ]
+    },
+    {
+      "id": "holdout-5-en",
+      "kind": "knowledge",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Tell me about accrued expense",
+          "expected": "accrued expense"
+        }
+      ]
+    },
+    {
+      "id": "holdout-5-ar",
+      "kind": "knowledge",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "شو المقصود بالمصروف المستحق",
+          "expected": "accrued expense"
+        }
+      ]
+    },
+    {
+      "id": "holdout-6-en",
+      "kind": "knowledge",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What does accrued revenue mean",
+          "expected": "accrued revenue"
+        }
+      ]
+    },
+    {
+      "id": "holdout-6-ar",
+      "kind": "knowledge",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "فهمني الإيراد المستحق",
+          "expected": "accrued revenue"
+        }
+      ]
+    },
+    {
+      "id": "holdout-7-en",
+      "kind": "knowledge",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Define intangible asset simply",
+          "expected": "intangible asset"
+        }
+      ]
+    },
+    {
+      "id": "holdout-7-ar",
+      "kind": "knowledge",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "اشرح الأصل غير الملموس",
+          "expected": "intangible asset"
+        }
+      ]
+    },
+    {
+      "id": "holdout-8-en",
+      "kind": "knowledge",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What does cost principle mean",
+          "expected": "cost principle"
+        }
+      ]
+    },
+    {
+      "id": "holdout-8-ar",
+      "kind": "knowledge",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "مبدأ التكلفة شو هو",
+          "expected": "cost principle"
+        }
+      ]
+    },
+    {
+      "id": "holdout-9-en",
+      "kind": "knowledge",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Explain gross margin for a beginner",
+          "expected": "gross margin"
+        }
+      ]
+    },
+    {
+      "id": "holdout-9-ar",
+      "kind": "knowledge",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "فهمني مجمل الربح ببساطة",
+          "expected": "gross margin"
+        }
+      ]
+    },
+    {
+      "id": "holdout-10-en",
+      "kind": "knowledge",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Could you describe EBIT",
+          "expected": "EBIT"
+        }
+      ]
+    },
+    {
+      "id": "holdout-10-ar",
+      "kind": "knowledge",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "الربح قبل الفوائد والضرائب شو يعني",
+          "expected": "EBIT"
+        }
+      ]
+    },
+    {
+      "id": "holdout-11-en",
+      "kind": "knowledge",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What does book value mean",
+          "expected": "book value"
+        }
+      ]
+    },
+    {
+      "id": "holdout-11-ar",
+      "kind": "knowledge",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "وضحلي القيمة الدفترية",
+          "expected": "book value"
+        }
+      ]
+    },
+    {
+      "id": "holdout-12-en",
+      "kind": "knowledge",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What is cash ratio",
+          "expected": "cash ratio"
+        }
+      ]
+    },
+    {
+      "id": "holdout-12-ar",
+      "kind": "knowledge",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "اشرح نسبة النقدية",
+          "expected": "cash ratio"
+        }
+      ]
+    },
+    {
+      "id": "holdout-13-en",
+      "kind": "knowledge",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Explain inventory turnover",
+          "expected": "inventory turnover"
+        }
+      ]
+    },
+    {
+      "id": "holdout-13-ar",
+      "kind": "knowledge",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "فهمني دوران المخزون",
+          "expected": "inventory turnover"
+        }
+      ]
+    },
+    {
+      "id": "holdout-14-en",
+      "kind": "knowledge",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What does contra account mean",
+          "expected": "contra account"
+        }
+      ]
+    },
+    {
+      "id": "holdout-14-ar",
+      "kind": "knowledge",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "الحساب المقابل شو هو",
+          "expected": "contra account"
+        }
+      ]
+    },
+    {
+      "id": "outside-0",
+      "kind": "rejection",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Who directed this movie",
+          "expected": [
+            "system.unknown",
+            "system.out_of_domain",
+            "system.clarification"
+          ],
+          "reject": true
+        }
+      ]
+    },
+    {
+      "id": "outside-1",
+      "kind": "rejection",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "شو طبخة بكرا",
+          "expected": [
+            "system.unknown",
+            "system.out_of_domain",
+            "system.clarification"
+          ],
+          "reject": true
+        }
+      ]
+    },
+    {
+      "id": "outside-2",
+      "kind": "rejection",
+      "language": "en",
+      "turns": [
+        {
+          "text": "How do I repair a refrigerator",
+          "expected": [
+            "system.unknown",
+            "system.out_of_domain",
+            "system.clarification"
+          ],
+          "reject": true
+        }
+      ]
+    },
+    {
+      "id": "outside-3",
+      "kind": "rejection",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "سيرة حياة لاعب كرة قدم",
+          "expected": [
+            "system.unknown",
+            "system.out_of_domain",
+            "system.clarification"
+          ],
+          "reject": true
+        }
+      ]
+    },
+    {
+      "id": "math-0",
+      "kind": "calculation",
+      "language": "en",
+      "turns": [
+        {
+          "text": "calculate simple interest principal 2500 at 4% for 3 years",
+          "expected": "calc.simple_interest",
+          "values": {
+            "interest": 300,
+            "total": 2800
+          }
+        }
+      ]
+    },
+    {
+      "id": "math-1",
+      "kind": "calculation",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "احسب خصم سعر ٨٠ بنسبة ٢٥%",
+          "expected": "calc.discount",
+          "values": {
+            "finalPrice": 60
+          }
+        }
+      ]
+    },
+    {
+      "id": "math-2",
+      "kind": "calculation",
+      "language": "en",
+      "turns": [
+        {
+          "text": "calculate loan payment principal 2400 rate 0% for 24 months",
+          "expected": "calc.loan_payment",
+          "values": {
+            "payment": 100
+          }
+        }
+      ]
+    },
+    {
+      "id": "math-3",
+      "kind": "calculation",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "احسب فائض الميزانية دخلي ٩٠٠ مصاريفي ٦٠٠",
+          "expected": "calc.budget",
+          "values": {
+            "surplus": 300
+          }
+        }
+      ]
+    },
+    {
+      "id": "math-4",
+      "kind": "calculation",
+      "language": "en",
+      "turns": [
+        {
+          "text": "calculate savings duration goal 950 monthly 100",
+          "expected": "calc.savings_time",
+          "values": {
+            "months": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "math-5",
+      "kind": "calculation",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "calculate compound interest principal 2000 at 10% for 2 years",
+          "expected": "calc.compound_interest",
+          "values": {
+            "total": 2420
+          }
+        }
+      ]
+    }
+  ]
+}

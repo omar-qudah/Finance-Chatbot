@@ -1,0 +1,1492 @@
+{
+  "description": "Human-authored regression scenarios. Expected labels are never sent to the engine. No test text is imported into the knowledge base. Reused during debugging; not an external blind benchmark.",
+  "scenarios": [
+    {
+      "id": "concept-0-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "What is a monthly spending plan",
+          "expected": "budget"
+        }
+      ]
+    },
+    {
+      "id": "concept-0-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "فهمني الميزانية الشخصية بطريقة سهلة",
+          "expected": "budget"
+        }
+      ]
+    },
+    {
+      "id": "concept-1-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "How can I save money",
+          "expected": "Savings"
+        }
+      ]
+    },
+    {
+      "id": "concept-1-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "كيف احوش مصاري",
+          "expected": "Savings"
+        }
+      ]
+    },
+    {
+      "id": "concept-2-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "Describe a rainy day fund briefly",
+          "expected": "emergency fund"
+        }
+      ]
+    },
+    {
+      "id": "concept-2-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "شو فكرة تحويشة الطوارئ",
+          "expected": "emergency fund"
+        }
+      ]
+    },
+    {
+      "id": "concept-3-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "What does diversification mean for investments",
+          "expected": "diversification"
+        }
+      ]
+    },
+    {
+      "id": "concept-3-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "شو فايدة تنويع المحفظة",
+          "expected": "diversification"
+        }
+      ]
+    },
+    {
+      "id": "concept-4-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "Could you describe inflation briefly",
+          "expected": "inflation"
+        }
+      ]
+    },
+    {
+      "id": "concept-4-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "غلاء الأسعار شو يعني",
+          "expected": "inflation"
+        }
+      ]
+    },
+    {
+      "id": "concept-5-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "What is interest on interest",
+          "expected": "compounding interest"
+        }
+      ]
+    },
+    {
+      "id": "concept-5-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "شو المقصود بفائدة على الفائدة",
+          "expected": "compounding interest"
+        }
+      ]
+    },
+    {
+      "id": "concept-6-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "What is the cost of borrowing money",
+          "expected": "interest"
+        }
+      ]
+    },
+    {
+      "id": "concept-6-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "شو معنى الفائدة على قرض",
+          "expected": "interest"
+        }
+      ]
+    },
+    {
+      "id": "concept-7-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "Could you describe a loan briefly",
+          "expected": "Loan"
+        }
+      ]
+    },
+    {
+      "id": "concept-7-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "فهمني القرض بشكل مبسط",
+          "expected": "Loan"
+        }
+      ]
+    },
+    {
+      "id": "concept-8-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "What does principal mean for a loan",
+          "expected": "Principal"
+        }
+      ]
+    },
+    {
+      "id": "concept-8-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "شو يعني أصل المبلغ بالقرض",
+          "expected": "Principal"
+        }
+      ]
+    },
+    {
+      "id": "concept-9-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "What does an interest rate measure",
+          "expected": "Interest rate"
+        }
+      ]
+    },
+    {
+      "id": "concept-9-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "وضحلي معدل الفائدة بشكل مبسط",
+          "expected": "Interest rate"
+        }
+      ]
+    },
+    {
+      "id": "concept-10-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "Describe APR for a beginner",
+          "expected": "APR (Annual Percentage Rate)"
+        }
+      ]
+    },
+    {
+      "id": "concept-10-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "شو يعني معدل النسبة السنوية APR",
+          "expected": "APR (Annual Percentage Rate)"
+        }
+      ]
+    },
+    {
+      "id": "concept-11-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "What does a credit card do",
+          "expected": "Credit card"
+        }
+      ]
+    },
+    {
+      "id": "concept-11-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "شو فكرة الكريدت كارد",
+          "expected": "Credit card"
+        }
+      ]
+    },
+    {
+      "id": "concept-12-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "What does a debit card do",
+          "expected": "Debit card"
+        }
+      ]
+    },
+    {
+      "id": "concept-12-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "شو فكرة الديبت كارد",
+          "expected": "Debit card"
+        }
+      ]
+    },
+    {
+      "id": "concept-13-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "Could you describe a credit limit",
+          "expected": "Credit limit"
+        }
+      ]
+    },
+    {
+      "id": "concept-13-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "فهمني الحد الائتماني",
+          "expected": "Credit limit"
+        }
+      ]
+    },
+    {
+      "id": "concept-14-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "What does a credit score mean",
+          "expected": "Credit score"
+        }
+      ]
+    },
+    {
+      "id": "concept-14-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "شو يعني الدرجة الائتمانية",
+          "expected": "Credit score"
+        }
+      ]
+    },
+    {
+      "id": "concept-15-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "What is a credit report used for",
+          "expected": "Credit Report"
+        }
+      ]
+    },
+    {
+      "id": "concept-15-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "شو فايدة التقرير الائتماني",
+          "expected": "Credit Report"
+        }
+      ]
+    },
+    {
+      "id": "concept-16-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "Could you describe a checking account",
+          "expected": "Checking account"
+        }
+      ]
+    },
+    {
+      "id": "concept-16-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "فهمني الحساب الجاري",
+          "expected": "Checking account"
+        }
+      ]
+    },
+    {
+      "id": "concept-17-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "What does a savings account do",
+          "expected": "Savings account"
+        }
+      ]
+    },
+    {
+      "id": "concept-17-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "شو فكرة حساب التوفير",
+          "expected": "Savings account"
+        }
+      ]
+    },
+    {
+      "id": "concept-18-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "What does overdraft mean for an account",
+          "expected": "Overdraft"
+        }
+      ]
+    },
+    {
+      "id": "concept-18-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "فهمني السحب على المكشوف",
+          "expected": "Overdraft"
+        }
+      ]
+    },
+    {
+      "id": "concept-19-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "Could you explain money owed",
+          "expected": "Debt"
+        }
+      ]
+    },
+    {
+      "id": "concept-19-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "شو يعني الديون",
+          "expected": "Debt"
+        }
+      ]
+    },
+    {
+      "id": "concept-20-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "Could you describe income briefly",
+          "expected": "Income"
+        }
+      ]
+    },
+    {
+      "id": "concept-20-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "شو يعني الدخل بشكل مبسط",
+          "expected": "Income"
+        }
+      ]
+    },
+    {
+      "id": "concept-21-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "What does take home pay mean",
+          "expected": "Net income"
+        }
+      ]
+    },
+    {
+      "id": "concept-21-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "شو المقصود بالراتب الصافي",
+          "expected": "Net income"
+        }
+      ]
+    },
+    {
+      "id": "concept-22-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "Could you describe gross income briefly",
+          "expected": "Gross income"
+        }
+      ]
+    },
+    {
+      "id": "concept-22-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "فهمني إجمالي الدخل",
+          "expected": "Gross income"
+        }
+      ]
+    },
+    {
+      "id": "concept-23-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "What does fixed expenses mean",
+          "expected": "Fixed expenses"
+        }
+      ]
+    },
+    {
+      "id": "concept-23-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "شو المقصود بالمصاريف الثابتة",
+          "expected": "Fixed expenses"
+        }
+      ]
+    },
+    {
+      "id": "concept-24-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "What does variable expenses mean",
+          "expected": "Variable expenses"
+        }
+      ]
+    },
+    {
+      "id": "concept-24-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "شو يعني مصاريف بتتغير",
+          "expected": "Variable expenses"
+        }
+      ]
+    },
+    {
+      "id": "concept-25-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "What are bank fees",
+          "expected": "bank service fee"
+        }
+      ]
+    },
+    {
+      "id": "concept-25-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "فهمني رسوم البنك",
+          "expected": "bank service fee"
+        }
+      ]
+    },
+    {
+      "id": "concept-26-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "Could you describe opportunity cost",
+          "expected": "Opportunity cost"
+        }
+      ]
+    },
+    {
+      "id": "concept-26-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "شو يعني تكلفة الفرصة البديلة",
+          "expected": "Opportunity cost"
+        }
+      ]
+    },
+    {
+      "id": "concept-27-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "What does the accounting equation say",
+          "expected": "accounting equation"
+        }
+      ]
+    },
+    {
+      "id": "concept-27-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "وضحلي المعادلة المحاسبية",
+          "expected": "accounting equation"
+        }
+      ]
+    },
+    {
+      "id": "concept-28-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "What are assets in accounting",
+          "expected": "assets"
+        }
+      ]
+    },
+    {
+      "id": "concept-28-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "شو المقصود بالأصول بالمحاسبة",
+          "expected": "assets"
+        }
+      ]
+    },
+    {
+      "id": "concept-29-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "What are liabilities in accounting",
+          "expected": "liabilities"
+        }
+      ]
+    },
+    {
+      "id": "concept-29-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "فهمني الالتزامات بالمحاسبة",
+          "expected": "liabilities"
+        }
+      ]
+    },
+    {
+      "id": "concept-30-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "Could you describe equity in accounting",
+          "expected": "equity"
+        }
+      ]
+    },
+    {
+      "id": "concept-30-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "شو يعني حقوق الملكية",
+          "expected": "equity"
+        }
+      ]
+    },
+    {
+      "id": "concept-31-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "What does a balance sheet show",
+          "expected": "balance sheet"
+        }
+      ]
+    },
+    {
+      "id": "concept-31-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "شو بتعرض الميزانية العمومية",
+          "expected": "balance sheet"
+        }
+      ]
+    },
+    {
+      "id": "concept-32-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "What does an income statement show",
+          "expected": "income statement"
+        }
+      ]
+    },
+    {
+      "id": "concept-32-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "شو بتعرض قائمة الدخل",
+          "expected": "income statement"
+        }
+      ]
+    },
+    {
+      "id": "concept-33-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "What does cash flow mean",
+          "expected": "cash flow"
+        }
+      ]
+    },
+    {
+      "id": "concept-33-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "وضحلي التدفق النقدي",
+          "expected": "cash flow"
+        }
+      ]
+    },
+    {
+      "id": "concept-34-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "Could you describe depreciation briefly",
+          "expected": "depreciation"
+        }
+      ]
+    },
+    {
+      "id": "concept-34-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "شو المقصود بالإهلاك",
+          "expected": "depreciation"
+        }
+      ]
+    },
+    {
+      "id": "concept-35-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "What does a debit mean in accounting",
+          "expected": "debit"
+        }
+      ]
+    },
+    {
+      "id": "concept-35-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "فهمني القيد المدين",
+          "expected": "debit"
+        }
+      ]
+    },
+    {
+      "id": "concept-36-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "What does a credit mean in accounting",
+          "expected": "credit"
+        }
+      ]
+    },
+    {
+      "id": "concept-36-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "فهمني القيد الدائن",
+          "expected": "credit"
+        }
+      ]
+    },
+    {
+      "id": "concept-37-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "Could you describe double entry accounting",
+          "expected": "double-entry accounting"
+        }
+      ]
+    },
+    {
+      "id": "concept-37-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "شو فكرة القيد المزدوج",
+          "expected": "double-entry accounting"
+        }
+      ]
+    },
+    {
+      "id": "concept-38-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "What does the current ratio measure",
+          "expected": "current ratio"
+        }
+      ]
+    },
+    {
+      "id": "concept-38-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "وضحلي نسبة التداول",
+          "expected": "current ratio"
+        }
+      ]
+    },
+    {
+      "id": "concept-39-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "What does present value mean",
+          "expected": "present value"
+        }
+      ]
+    },
+    {
+      "id": "concept-39-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "شو المقصود بالقيمة الحالية",
+          "expected": "present value"
+        }
+      ]
+    },
+    {
+      "id": "concept-40-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "Could you describe future value briefly",
+          "expected": "future value"
+        }
+      ]
+    },
+    {
+      "id": "concept-40-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "فهمني القيمة المستقبلية",
+          "expected": "future value"
+        }
+      ]
+    },
+    {
+      "id": "concept-41-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "What does a dividend mean",
+          "expected": "dividend"
+        }
+      ]
+    },
+    {
+      "id": "concept-41-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "شو يعني توزيعات الأرباح",
+          "expected": "dividend"
+        }
+      ]
+    },
+    {
+      "id": "concept-42-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "Could you describe default risk",
+          "expected": "default risk"
+        }
+      ]
+    },
+    {
+      "id": "concept-42-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "فهمني مخاطر التعثر",
+          "expected": "default risk"
+        }
+      ]
+    },
+    {
+      "id": "concept-43-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "What does liquidity mean",
+          "expected": "liquidity"
+        }
+      ]
+    },
+    {
+      "id": "concept-43-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "شو المقصود بالسيولة",
+          "expected": "liquidity"
+        }
+      ]
+    },
+    {
+      "id": "concept-44-en",
+      "language": "en",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "Could you describe investment briefly",
+          "expected": "investment"
+        }
+      ]
+    },
+    {
+      "id": "concept-44-ar",
+      "language": "ar",
+      "kind": "knowledge",
+      "turns": [
+        {
+          "text": "فهمني الاستثمار بشكل مبسط",
+          "expected": "investment"
+        }
+      ]
+    },
+    {
+      "id": "reject-0",
+      "language": "en",
+      "kind": "rejection",
+      "turns": [
+        {
+          "text": "What is the weather tomorrow",
+          "expected": [
+            "system.out_of_domain",
+            "system.unknown",
+            "system.clarification"
+          ],
+          "reject": true
+        }
+      ]
+    },
+    {
+      "id": "reject-1",
+      "language": "en",
+      "kind": "rejection",
+      "turns": [
+        {
+          "text": "What is photosynthesis",
+          "expected": [
+            "system.out_of_domain",
+            "system.unknown",
+            "system.clarification"
+          ],
+          "reject": true
+        }
+      ]
+    },
+    {
+      "id": "reject-2",
+      "language": "en",
+      "kind": "rejection",
+      "turns": [
+        {
+          "text": "Write python code for me",
+          "expected": [
+            "system.out_of_domain",
+            "system.unknown",
+            "system.clarification"
+          ],
+          "reject": true
+        }
+      ]
+    },
+    {
+      "id": "reject-3",
+      "language": "en",
+      "kind": "rejection",
+      "turns": [
+        {
+          "text": "Explain a river bank",
+          "expected": [
+            "system.out_of_domain",
+            "system.unknown",
+            "system.clarification"
+          ],
+          "reject": true
+        }
+      ]
+    },
+    {
+      "id": "reject-4",
+      "language": "en",
+      "kind": "rejection",
+      "turns": [
+        {
+          "text": "What is the capital of Jordan",
+          "expected": [
+            "system.out_of_domain",
+            "system.unknown",
+            "system.clarification"
+          ],
+          "reject": true
+        }
+      ]
+    },
+    {
+      "id": "reject-5",
+      "language": "en",
+      "kind": "rejection",
+      "turns": [
+        {
+          "text": "Which stock should I buy",
+          "expected": [
+            "system.out_of_domain",
+            "system.unknown",
+            "system.clarification"
+          ],
+          "reject": true
+        }
+      ]
+    },
+    {
+      "id": "reject-6",
+      "language": "en",
+      "kind": "rejection",
+      "turns": [
+        {
+          "text": "Should I buy bitcoin",
+          "expected": [
+            "system.out_of_domain",
+            "system.unknown",
+            "system.clarification"
+          ],
+          "reject": true
+        }
+      ]
+    },
+    {
+      "id": "reject-7",
+      "language": "en",
+      "kind": "rejection",
+      "turns": [
+        {
+          "text": "zxqv unknown frobnicator",
+          "expected": [
+            "system.out_of_domain",
+            "system.unknown",
+            "system.clarification"
+          ],
+          "reject": true
+        }
+      ]
+    },
+    {
+      "id": "reject-8",
+      "language": "ar",
+      "kind": "rejection",
+      "turns": [
+        {
+          "text": "شو هي الخلية النباتية",
+          "expected": [
+            "system.out_of_domain",
+            "system.unknown",
+            "system.clarification"
+          ],
+          "reject": true
+        }
+      ]
+    },
+    {
+      "id": "reject-9",
+      "language": "ar",
+      "kind": "rejection",
+      "turns": [
+        {
+          "text": "شو سعر السهم الحالي اليوم",
+          "expected": [
+            "system.time_sensitive"
+          ],
+          "reject": true
+        }
+      ]
+    },
+    {
+      "id": "reject-10",
+      "language": "ar",
+      "kind": "rejection",
+      "turns": [
+        {
+          "text": "بدي وصفة اكل",
+          "expected": [
+            "system.out_of_domain",
+            "system.unknown",
+            "system.clarification"
+          ],
+          "reject": true
+        }
+      ]
+    },
+    {
+      "id": "reject-11",
+      "language": "ar",
+      "kind": "rejection",
+      "turns": [
+        {
+          "text": "كيف اعالج الصداع",
+          "expected": [
+            "system.out_of_domain",
+            "system.unknown",
+            "system.clarification"
+          ],
+          "reject": true
+        }
+      ]
+    },
+    {
+      "id": "spelling-0",
+      "language": "en",
+      "kind": "spelling",
+      "turns": [
+        {
+          "text": "Explain a budgte for me",
+          "expected": "budget"
+        }
+      ]
+    },
+    {
+      "id": "spelling-1",
+      "language": "en",
+      "kind": "spelling",
+      "turns": [
+        {
+          "text": "Describe diversificatiom briefly",
+          "expected": "diversification"
+        }
+      ]
+    },
+    {
+      "id": "dialect-2",
+      "language": "ar",
+      "kind": "dialect",
+      "turns": [
+        {
+          "text": "شو يعني ميزانية للمصاري",
+          "expected": "budget"
+        }
+      ]
+    },
+    {
+      "id": "comparison-3",
+      "language": "en",
+      "kind": "comparison",
+      "turns": [
+        {
+          "text": "Compare debit and credit cards",
+          "expected": "card comparison"
+        }
+      ]
+    },
+    {
+      "id": "comparison-4",
+      "language": "ar",
+      "kind": "comparison",
+      "turns": [
+        {
+          "text": "شو الفرق بين الفائدة البسيطة والمركبة",
+          "expected": "interest comparison"
+        }
+      ]
+    },
+    {
+      "id": "calculation-5",
+      "language": "en",
+      "kind": "calculation",
+      "turns": [
+        {
+          "text": "calculate simple interest principal 1000 rate 5% for 2 years",
+          "expected": "calc.simple_interest",
+          "values": {
+            "interest": 100,
+            "total": 1100
+          }
+        }
+      ]
+    },
+    {
+      "id": "calculation-6",
+      "language": "ar",
+      "kind": "calculation",
+      "turns": [
+        {
+          "text": "احسب الفائدة البسيطة ١٠٠٠ دينار ٥٪ لمدة ٢ سنوات",
+          "expected": "calc.simple_interest",
+          "values": {
+            "interest": 100
+          }
+        }
+      ]
+    },
+    {
+      "id": "calculation-7",
+      "language": "en",
+      "kind": "calculation",
+      "turns": [
+        {
+          "text": "calculate compound interest principal 1000 at 5% for 2 years",
+          "expected": "calc.compound_interest",
+          "values": {
+            "total": 1102.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "calculation-8",
+      "language": "ar",
+      "kind": "calculation",
+      "turns": [
+        {
+          "text": "احسب الفائدة المركبة 1000 دينار 12% لسنة 1 سنوات تركيب شهري",
+          "expected": "calc.compound_interest",
+          "values": {
+            "periods": 12,
+            "total": 1126.82503013197
+          }
+        }
+      ]
+    },
+    {
+      "id": "calculation-9",
+      "language": "en",
+      "kind": "calculation",
+      "turns": [
+        {
+          "text": "calculate loan payment principal 1200 at 0% for 12 months",
+          "expected": "calc.loan_payment",
+          "values": {
+            "payment": 100
+          }
+        }
+      ]
+    },
+    {
+      "id": "calculation-10",
+      "language": "en",
+      "kind": "calculation",
+      "turns": [
+        {
+          "text": "calculate loan payment principal 12000 at 12% for 12 months",
+          "expected": "calc.loan_payment",
+          "values": {
+            "payment": 1066.1854641401
+          }
+        }
+      ]
+    },
+    {
+      "id": "calculation-11",
+      "language": "ar",
+      "kind": "calculation",
+      "turns": [
+        {
+          "text": "احسب فائض الميزانية دخلي 700 مصاريفي 550",
+          "expected": "calc.budget",
+          "values": {
+            "surplus": 150
+          }
+        }
+      ]
+    },
+    {
+      "id": "calculation-12",
+      "language": "en",
+      "kind": "calculation",
+      "turns": [
+        {
+          "text": "calculate discount price 200 with 15%",
+          "expected": "calc.discount",
+          "values": {
+            "finalPrice": 170
+          }
+        }
+      ]
+    },
+    {
+      "id": "calculation-13",
+      "language": "ar",
+      "kind": "calculation",
+      "turns": [
+        {
+          "text": "احسب مدة الادخار الهدف 1000 شهريا 200",
+          "expected": "calc.savings_time",
+          "values": {
+            "months": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "validation-14",
+      "language": "en",
+      "kind": "validation",
+      "turns": [
+        {
+          "text": "calculate loan payment principal -1000 at 5% for 12 months",
+          "expected": "system.clarification",
+          "reject": true
+        }
+      ]
+    },
+    {
+      "id": "context-15",
+      "language": "ar",
+      "kind": "context",
+      "turns": [
+        {
+          "text": "فهمني الميزانية الشخصية",
+          "expected": "budget"
+        },
+        {
+          "text": "اعطيني مثال",
+          "expected": "budget",
+          "contains": "700",
+          "context": true
+        },
+        {
+          "text": "بالانجليزي",
+          "expected": "budget",
+          "language": "en",
+          "context": true
+        }
+      ]
+    },
+    {
+      "id": "context-16",
+      "language": "en",
+      "kind": "context",
+      "turns": [
+        {
+          "text": "calculate simple interest principal 1000 rate 5% for 2 years",
+          "expected": "calc.simple_interest",
+          "values": {
+            "interest": 100
+          }
+        },
+        {
+          "text": "what if at 8 percent instead",
+          "expected": "calc.simple_interest",
+          "values": {
+            "interest": 160
+          },
+          "context": true
+        }
+      ]
+    },
+    {
+      "id": "slots-17",
+      "language": "ar",
+      "kind": "slots",
+      "turns": [
+        {
+          "text": "احسب الفائدة البسيطة",
+          "expected": "calc.simple_interest"
+        },
+        {
+          "text": "1000",
+          "expected": "calc.simple_interest"
+        },
+        {
+          "text": "5",
+          "expected": "calc.simple_interest"
+        },
+        {
+          "text": "2",
+          "expected": "calc.simple_interest",
+          "values": {
+            "interest": 100
+          },
+          "context": true
+        }
+      ]
+    },
+    {
+      "id": "decision-18",
+      "language": "ar",
+      "kind": "decision",
+      "turns": [
+        {
+          "text": "خطة مالية",
+          "expected": "flow.budget"
+        },
+        {
+          "text": "ديون",
+          "expected": "flow.budget"
+        },
+        {
+          "text": "لا",
+          "expected": "flow.budget",
+          "contains": "المقرض",
+          "context": true
+        }
+      ]
+    },
+    {
+      "id": "system-19",
+      "language": "en",
+      "kind": "system",
+      "turns": [
+        {
+          "text": "hello",
+          "expected": "system.greeting"
+        },
+        {
+          "text": "help",
+          "expected": "system.help"
+        },
+        {
+          "text": "cancel",
+          "expected": "system.reset"
+        }
+      ]
+    }
+  ]
+}

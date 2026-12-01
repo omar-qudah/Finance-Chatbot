@@ -5,6 +5,8 @@ using Microsoft.EntityFrameworkCore;
 using System.Security.Claims;
 using System.Security.Cryptography;
 using System.Threading.RateLimiting;
+using System.Text.Json;
+using System.Diagnostics;
 
 var builder=WebApplication.CreateBuilder(args);
 builder.Configuration.AddUserSecrets(System.Reflection.Assembly.GetExecutingAssembly(),optional:true);
@@ -12,7 +14,7 @@ var cs=builder.Configuration.GetConnectionString("Default")??throw new InvalidOp
 var expectedDb=builder.Configuration["Bot:Database"]!;
 var parsed=new Microsoft.Data.SqlClient.SqlConnectionStringBuilder(cs);
 if(parsed.InitialCatalog!=expectedDb||!new[]{"EducationChatbotDB","FinanceChatbotDB"}.Contains(expectedDb))throw new InvalidOperationException("Connection database must be the dedicated chatbot database.");
-builder.Services.AddDbContext<BotDb>(o=>o.UseSqlServer(cs));builder.Services.AddScoped<MatchingEngine>();
+builder.Services.AddDbContext<BotDb>(o=>o.UseSqlServer(cs));builder.Services.AddScoped<AdvancedEngine>();
 builder.Services.AddAuthentication("Admin").AddCookie("Admin",o=>{o.Cookie.Name=builder.Configuration["Bot:Name"]+".Admin";o.Cookie.HttpOnly=true;o.Cookie.SameSite=SameSiteMode.Strict;o.ExpireTimeSpan=TimeSpan.FromHours(4);o.Events.OnRedirectToLogin=c=>{c.Response.StatusCode=401;return Task.CompletedTask;};o.Events.OnRedirectToAccessDenied=c=>{c.Response.StatusCode=403;return Task.CompletedTask;};});
 builder.Services.AddAuthorization();
 builder.Services.AddRateLimiter(o=>{o.RejectionStatusCode=429;o.AddPolicy("login",ctx=>RateLimitPartition.GetFixedWindowLimiter(ctx.Connection.RemoteIpAddress?.ToString()??"local",_=>new FixedWindowRateLimiterOptions{PermitLimit=8,Window=TimeSpan.FromMinutes(5)}));o.AddPolicy("chat",ctx=>RateLimitPartition.GetFixedWindowLimiter(ctx.Connection.RemoteIpAddress?.ToString()??"local",_=>new FixedWindowRateLimiterOptions{PermitLimit=60,Window=TimeSpan.FromMinutes(1)}));});
@@ -29,7 +31,7 @@ app.Use(async(ctx,next)=>{
  try{await next();}catch(DbUpdateException){ctx.Response.StatusCode=409;await ctx.Response.WriteAsJsonAsync(new{error="The record conflicts with existing data or is still in use."});}catch(ArgumentException e){ctx.Response.StatusCode=400;await ctx.Response.WriteAsJsonAsync(new{error=e.Message});}
 });
 app.UseDefaultFiles();app.UseStaticFiles();app.UseAuthentication();app.UseAuthorization();app.UseRateLimiter();
-using(var scope=app.Services.CreateScope()){await Seed.Run(scope.ServiceProvider.GetRequiredService<BotDb>(),app.Environment.ContentRootPath);}
+using(var scope=app.Services.CreateScope()){await Seed.Run(scope.ServiceProvider.GetRequiredService<BotDb>(),app.Environment.ContentRootPath);await AdvancedImport.Run(scope.ServiceProvider.GetRequiredService<BotDb>(),app.Environment.ContentRootPath);}
 string Owner(HttpContext c){var key=builder.Configuration["Bot:Name"]+".Visitor";var id=c.Request.Cookies[key];if(id==null||!Guid.TryParse(id,out _)){id=Guid.NewGuid().ToString();c.Response.Cookies.Append(key,id,new CookieOptions{HttpOnly=true,SameSite=SameSiteMode.Strict,IsEssential=true,MaxAge=TimeSpan.FromDays(180)});}return id;}
 void CheckText(string? s,int max=400){if(string.IsNullOrWhiteSpace(s)||s.Length>max)throw new ArgumentException($"Text is required and must be at most {max} characters.");}
 app.MapGet("/api/config",async(BotDb db)=>new{name=builder.Configuration["Bot:Name"],domain=builder.Configuration["Bot:Domain"],count=await db.Questions.CountAsync(),languages=await db.Questions.GroupBy(q=>q.Language).Select(g=>new{language=g.Key,count=g.Count()}).ToListAsync(),categories=await db.Categories.AsNoTracking().OrderBy(c=>c.Name).ToListAsync()});
@@ -39,17 +41,15 @@ app.MapGet("/api/sessions",async(BotDb db,HttpContext c)=>{var owner=Owner(c);re
 app.MapPost("/api/sessions",async(BotDb db,HttpContext c)=>{var s=new ChatSession{Owner=Owner(c)};db.ChatSessions.Add(s);await db.SaveChangesAsync();return Results.Ok(new{s.Id,s.Title});});
 app.MapGet("/api/sessions/{id:guid}",async(Guid id,BotDb db,HttpContext c)=>{var owner=Owner(c);if(!await db.ChatSessions.AnyAsync(s=>s.Id==id&&s.Owner==owner))return Results.NotFound();return Results.Ok(await db.ChatHistory.Where(m=>m.ChatSessionId==id).OrderBy(m=>m.Id).ToListAsync());});
 app.MapDelete("/api/sessions/{id:guid}",async(Guid id,BotDb db,HttpContext c)=>{var owner=Owner(c);var s=await db.ChatSessions.SingleOrDefaultAsync(s=>s.Id==id&&s.Owner==owner);if(s==null)return Results.NotFound();db.ChatSessions.Remove(s);await db.SaveChangesAsync();return Results.NoContent();});
-app.MapPost("/api/chat",async(ChatRequest req,BotDb db,MatchingEngine engine,HttpContext c)=>{
+app.MapPost("/api/chat",async(ChatRequest req,BotDb db,AdvancedEngine engine,HttpContext c)=>{
  CheckText(req.Message);var owner=Owner(c);var session=await db.ChatSessions.SingleOrDefaultAsync(s=>s.Id==req.SessionId&&s.Owner==owner);if(session==null)return Results.NotFound();
- var language=req.Language=="ar"||System.Text.RegularExpressions.Regex.IsMatch(req.Message,@"\p{IsArabic}")?"ar":"en";
- var match=await engine.Find(req.Message,language,req.CategoryId);string answer;DataSource? source=null;
- if(match.Question!=null){answer=match.Question.Response.Text;source=match.Question.Response.DataSource;if(match.Question.Response.TimeSensitive)answer+="\n\n"+await db.BotSettings.Where(x=>x.Key=="sensitive."+language).Select(x=>x.Value).SingleAsync();}
- else {var key=(match.Sensitive?"sensitive.":"fallback.")+language;answer=await db.BotSettings.Where(x=>x.Key==key).Select(x=>x.Value).SingleAsync();db.UnansweredQuestions.Add(new UnansweredQuestion{ChatSessionId=session.Id,Text=req.Message,Language=language});}
+ var state=await db.Set<ConversationState>().FindAsync(session.Id);var memory=state==null?new ConversationMemory{Language=req.Language=="ar"?"ar":"en"}:JsonSerializer.Deserialize<ConversationMemory>(state.Json)!;
+ var result=await engine.Reply(req.Message,req.Language=="ar"?"ar":"en",req.CategoryId,memory);var source=result.Question?.Response.DataSource;
+ if(result.Unanswered)db.UnansweredQuestions.Add(new UnansweredQuestion{ChatSessionId=session.Id,Text=req.Message,Language=result.Language});
  if(!await db.ChatHistory.AnyAsync(m=>m.ChatSessionId==session.Id))session.Title=req.Message[..Math.Min(65,req.Message.Length)];
- db.ChatHistory.Add(new ChatMessage{ChatSessionId=session.Id,Role="user",Text=req.Message});db.ChatHistory.Add(new ChatMessage{ChatSessionId=session.Id,Role="assistant",Text=answer,Confidence=match.Question==null?0:match.Confidence,SourceUrl=source?.Url,SourceTitle=source?.Title,License=source?.License,Attribution=source?.Attribution,VerifiedOn=source?.VerifiedOn});await db.SaveChangesAsync();
- int? category=match.Question?.Intent.CategoryId??req.CategoryId;
- var suggestions=await db.Questions.Where(q=>q.Language==language&&(!category.HasValue||q.Intent.CategoryId==category)&&q.Id!=(match.Question==null?0:match.Question.Id)).OrderBy(q=>q.Id).Take(3).Select(q=>q.Text).ToListAsync();
- return Results.Ok(new{answer,confidence=match.Question==null?0:match.Confidence,method=match.Method,source,language,suggestions});
+ db.ChatHistory.Add(new ChatMessage{ChatSessionId=session.Id,Role="user",Text=req.Message});db.ChatHistory.Add(new ChatMessage{ChatSessionId=session.Id,Role="assistant",Text=result.Answer,Confidence=result.Confidence,SourceUrl=source?.Url,SourceTitle=source?.Title,License=source?.License,Attribution=source?.Attribution,VerifiedOn=source?.VerifiedOn});
+ if(state==null){state=new ConversationState{ChatSessionId=session.Id};db.Add(state);}state.Json=JsonSerializer.Serialize(memory);state.UpdatedAt=DateTime.UtcNow;await db.SaveChangesAsync();
+ return Results.Ok(new{answer=result.Answer,confidence=result.Confidence,method=result.Method,source,language=result.Language,suggestions=result.Suggestions,intent=result.Intent,contextUsed=result.ContextUsed,values=result.Values});
 }).RequireRateLimiting("chat");
 app.MapPost("/api/admin/login",async(LoginRequest req,HttpContext ctx)=>{
  var stored=builder.Configuration["Admin:PasswordHash"];bool valid=false;
@@ -59,7 +59,7 @@ app.MapPost("/api/admin/login",async(LoginRequest req,HttpContext ctx)=>{
 var admin=app.MapGroup("/api/admin").RequireAuthorization();
 admin.MapGet("/me",()=>new{authenticated=true});admin.MapPost("/logout",async(HttpContext c)=>{await c.SignOutAsync("Admin");return Results.NoContent();});
 admin.MapGet("/stats",async(BotDb db)=>new{questions=await db.Questions.CountAsync(),sessions=await db.ChatSessions.CountAsync(),messages=await db.ChatHistory.CountAsync(),unanswered=await db.UnansweredQuestions.CountAsync(x=>!x.Reviewed),languages=await db.Questions.GroupBy(x=>x.Language).Select(g=>new{language=g.Key,count=g.Count()}).ToListAsync()});
-admin.MapGet("/questions",async(BotDb db,string? search)=>(await KnowledgeStore.Load(db)).Where(q=>search==null||q.Text.Contains(search,StringComparison.OrdinalIgnoreCase)||q.Response.Text.Contains(search,StringComparison.OrdinalIgnoreCase)).OrderBy(q=>q.Id).Take(1000).ToList());
+admin.MapGet("/questions",async(BotDb db,string? search)=>(await KnowledgeStore.Load(db)).Where(q=>search==null||q.Text.Contains(search,StringComparison.OrdinalIgnoreCase)||q.Response.Text.Contains(search,StringComparison.OrdinalIgnoreCase)).OrderBy(q=>q.Id).ToList());
 admin.MapGet("/taxonomy",async(BotDb db)=>new{categories=await db.Categories.AsNoTracking().ToListAsync(),intents=await KnowledgeStore.Intents(db),sources=await db.DataSources.AsNoTracking().ToListAsync()});
 async Task<IResult> SaveQuestion(int? id,QuestionInput input,BotDb db){
  CheckText(input.Text);CheckText(input.Answer,12000);if(input.Language is not("en" or "ar"))return Results.BadRequest(new{error="Language must be en or ar."});
@@ -83,6 +83,13 @@ admin.MapGet("/unanswered",async(BotDb db)=>await db.UnansweredQuestions.AsNoTra
 admin.MapPut("/unanswered/{id:int}",async(int id,ReviewInput i,BotDb db)=>{var q=await db.UnansweredQuestions.FindAsync(id);if(q==null)return Results.NotFound();q.Reviewed=i.Reviewed;await db.SaveChangesAsync();return Results.NoContent();});
 admin.MapGet("/settings",async(BotDb db)=>await db.BotSettings.AsNoTracking().ToListAsync());
 admin.MapPut("/settings/{key}",async(string key,SettingInput i,BotDb db)=>{CheckText(i.Value,6000);var s=await db.BotSettings.FindAsync(key);if(s==null)return Results.NotFound();s.Value=i.Value;await db.SaveChangesAsync();return Results.NoContent();});
+admin.MapGet("/rules",async(BotDb db)=>await db.Set<RuleDefinition>().AsNoTracking().ToListAsync());
+admin.MapGet("/synonyms",async(BotDb db)=>await db.Set<PhraseSynonym>().AsNoTracking().ToListAsync());
+admin.MapGet("/knowledge-metrics",async(BotDb db)=>{var questions=await KnowledgeStore.Load(db);return new{intents=await db.Intents.CountAsync(),bilingualIntents=questions.GroupBy(q=>q.IntentId).Count(g=>g.Any(q=>q.Language=="ar")&&g.Any(q=>q.Language=="en")),expressions=questions.GroupBy(q=>q.Language).Select(g=>new{language=g.Key,questions=g.Count(),unique=g.SelectMany(q=>q.Alternatives.Select(a=>Normalize.Text(a.Text)).Append(Normalize.Text(q.Text))).Distinct().Count()}),rules=await db.Set<RuleDefinition>().CountAsync(),synonyms=await db.Set<PhraseSynonym>().CountAsync(),imports=await db.Set<KnowledgeImport>().AsNoTracking().ToListAsync()};});
+admin.MapPost("/evaluate",async(List<EvaluationScenario> scenarios,BotDb db,AdvancedEngine engine)=>{
+ if(scenarios.Count>250||scenarios.Any(s=>s.Turns.Count>8||s.Turns.Any(t=>string.IsNullOrWhiteSpace(t.Text)||t.Text.Length>400)))return Results.BadRequest();var graph=await KnowledgeGraph.Load(db);var results=new List<object>();
+ foreach(var scenario in scenarios){var memory=new ConversationMemory{Language=scenario.Language=="ar"?"ar":"en"};var turns=new List<object>();foreach(var turn in scenario.Turns){var timer=Stopwatch.StartNew();var r=await engine.Reply(turn.Text,scenario.Language,null,memory,graph);timer.Stop();turns.Add(new{text=turn.Text,intent=r.Intent,answer=r.Answer,method=r.Method,confidence=r.Confidence,contextUsed=r.ContextUsed,values=r.Values,source=r.Question?.Response.DataSource.Url,elapsedMs=timer.Elapsed.TotalMilliseconds});}results.Add(new{id=scenario.Id,turns});}return Results.Ok(results);
+});
 app.MapGet("/admin",()=>Results.Redirect("/admin.html"));
 app.Run();
 public record ChatRequest(Guid SessionId,string Message,string? Language,int? CategoryId);
@@ -93,3 +100,6 @@ public record IntentInput(string Name,int CategoryId,string[] Keywords);
 public record SourceInput(string Url,string Title,string License,string Attribution);
 public record ReviewInput(bool Reviewed);
 public record SettingInput(string Value);
+
+public record EvaluationTurn(string Text);
+public record EvaluationScenario(string Id,string Language,List<EvaluationTurn> Turns);

@@ -1,0 +1,44 @@
+{
+  "project": "FinanceChatbot",
+  "scenarioCount": 40,
+  "totalTurns": 40,
+  "correctTurns": 40,
+  "accuracyPercent": 100,
+  "knowledgeIntentAccuracyPercent": 100,
+  "rejectionAccuracyPercent": 100,
+  "calculationAccuracyPercent": 100,
+  "categories": {
+    "knowledge": {
+      "correct": 30,
+      "total": 30
+    },
+    "rejection": {
+      "correct": 4,
+      "total": 4
+    },
+    "calculation": {
+      "correct": 6,
+      "total": 6
+    }
+  },
+  "latencyMs": {
+    "median": 120.5587,
+    "p95": 170.385
+  },
+  "fixtureSha256": "5f96d82a1c204ce327af0fe0c75af9e92eae646198e56861b170fc5235d4ef8a",
+  "evaluatedAt": "2026-12-01T23:17:00.828Z",
+  "limitations": "Additional 40-case one-pass evaluation authored after the rule engine was frozen. Not imported as training or knowledge. No tuning was done against these results. Small authored sample, not a population estimate.",
+  "failures": [],
+  "notVerbatimInDatabase": 30,
+  "databaseMetrics": {
+    "intents": 370,
+    "bilingualIntents": 215,
+    "questions": 585,
+    "uniqueExpressions": {
+      "en": 2076,
+      "ar": 2273
+    },
+    "totalUniqueExpressions": 4349,
+    "sources": 69
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "generatedOn": "2026-12-02",
+  "bilingualCoreIntents": 205,
+  "uniqueExpressions": {
+    "en": 2062,
+    "ar": 2264
+  },
+  "totalExpressions": 4326,
+  "sourceCount": 69,
+  "newRuntimeRules": 7,
+  "advancedSha256": "b15c913189dea1586141aef5d2d0fcd88eb49b026ff99745a4fca3bcb8302fee",
+  "evidence": [
+    {
+      "url": "https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/glossary/",
+      "retrievedOn": "2026-12-02",
+      "sha256": "65f1c6534c9d40ec694c04abe9d5d17eacd08a6e2c02aef7ac1d17dbf2f096eb"
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/HTTPS",
+      "retrievedOn": "2026-12-02",
+      "sha256": "019281585f4d69a58b2b5c6959943bd5428d758b487c4d9e219316abcbbd6e29"
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/DOM",
+      "retrievedOn": "2026-12-02",
+      "sha256": "d45077fd3cbc7656c22e15b4517684dc32c20d19b907f7b3d9e95ce6b3e01d9d"
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/JSON",
+      "retrievedOn": "2026-12-02",
+      "sha256": "dc0b7571346cf039e89d1b780e204da842d36c3d90920f707154c16762ff03c6"
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/XML",
+      "retrievedOn": "2026-12-02",
+      "sha256": "d80d77e24a8febe0c14a9fc62cdc7631912ab7b7d8d4551d8b3319c27d209dbc"
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/DNS",
+      "retrievedOn": "2026-12-02",
+      "sha256": "7938885754243c38c75910c471e9ef63d4f9e71a3cf68a832d0e5b73fa517576"
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/URL",
+      "retrievedOn": "2026-12-02",
+      "sha256": "280a8a14ac5d4d9f37d6838c2ecc9caf6ca83fe2f4581b9b31030f493084d3d3"
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/UDP",
+      "retrievedOn": "2026-12-02",
+      "sha256": "e989fbd6c945f8cc874824b8b84918bf3b10596dcacf78a257f5ab6cf1316e64"
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/TCP",
+      "retrievedOn": "2026-12-02",
+      "sha256": "0303c1208fc85c8b25a0b31ed8c058a69370c94cd5427018bfbb32934b24a81e"
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/Semantics",
+      "retrievedOn": "2026-12-02",
+      "sha256": "66299e8a0d12ac3a8991e4ab727a969e88bfd5651fb2bcb5090811201b0b3407"
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/Exception",
+      "retrievedOn": "2026-12-02",
+      "sha256": "b6557fda9901a357d497f25674a3f3e59920b3951517d049728cb8bdd8c88455"
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/Scope",
+      "retrievedOn": "2026-12-02",
+      "sha256": "ab867b4dca880df69ce9ecd9745fb17dde4eec46b05711069655497223e0453a"
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/Syntax",
+      "retrievedOn": "2026-12-02",
+      "sha256": "ee0572e68ec91ffb72d7ccda5a46b11b8ada1a17a5cfa58c01145f90219bff10"
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/Asynchronous",
+      "retrievedOn": "2026-12-02",
+      "sha256": "5ed3af9ac343af453d3a5ffe5265b281253ef4d4073e30c9e6b636f1bafab6f1"
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/Callback_function",
+      "retrievedOn": "2026-12-02",
+      "sha256": "b64a3d009aef4e231a7572417d0a059013c45c64e0883ff6cbc02da134612510"
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/Closure",
+      "retrievedOn": "2026-12-02",
+      "sha256": "8c8d5a8593981a4ba00e8ca589fa710d4ff89a0dee06a4b878d125de27ab3273"
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/Synchronous",
+      "retrievedOn": "2026-12-02",
+      "sha256": "6c15c1a682b9e32c9fc1bf5d3010f88977c5cea4bc10dd56cb0b78070d9b55ea"
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/Encryption",
+      "retrievedOn": "2026-12-02",
+      "sha256": "6819f350b592e4e080e255ac093523ad430ca96e5740db85dd7b2ac87fae8b77"
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/Hash",
+      "retrievedOn": "2026-12-02",
+      "sha256": "0b0bbc201f288ef1a8c141ead40f07a27bdb50a4e54acb2447633343cb2bd8a2"
+    },
+    {
+      "url": "https://learningcenter.unc.edu/tips-and-tools/studying-101-study-smarter-not-harder/",
+      "retrievedOn": "2026-12-02",
+      "sha256": "e1a1877fe5ea78145d89634007e36a3236663217c566db79dc2acab0044f12ed"
+    }
+  ],
+  "finalDatabaseMetrics": {
+    "intents": 370,
+    "bilingualIntents": 215,
+    "questions": 585,
+    "uniqueExpressions": {
+      "en": 2076,
+      "ar": 2273
+    },
+    "totalUniqueExpressions": 4349,
+    "sources": 69
+  },
+  "version": "advanced-v5-2026-12-02"
+}

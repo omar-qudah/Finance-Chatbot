@@ -17,32 +17,3 @@ public static class Seed {
   db.BotSettings.AddRange(data.Settings.Select(s=>new BotSetting{Key=s.Key,Value=s.Value}));await db.SaveChangesAsync();await tx.CommitAsync();
  }
 }
-public record Match(Question? Question,double Confidence,string Method,bool Sensitive=false);
-public class MatchingEngine(BotDb db,IConfiguration config){
- public async Task<Match> Find(string input,string language,int? categoryId){
-  string n=Normalize.Text(input);var tokens=Normalize.Tokens(input);
-  if(config["Bot:Domain"]=="finance"){
-   string[] changing=["current rate","today","latest","right now","current exchange rate","live price","سعر اليوم","حاليا","الحالي","اسعار اليوم","سعر الصرف الحالي","سعر السهم الحالي","الان"];
-   if(changing.Any(x=>n.Contains(Normalize.Text(x))))return new(null,0,"time-sensitive",true);
-  }
-  var questions=(await KnowledgeStore.Load(db)).Where(q=>q.Language==language&&(!categoryId.HasValue||q.Intent.CategoryId==categoryId)).ToList();var ranked=new List<(Question Q,double Score,string Method)>();
-  foreach(var q in questions){
-   double score=0;string method="intent";
-   if(q.Normalized==n||q.Alternatives.Any(a=>a.Normalized==n)){score=1;method="exact";}
-   else {var patterns=q.Alternatives.Select(a=>a.Normalized).Append(q.Normalized).Concat(q.Intent.Keywords.Select(k=>k.Text));
-    foreach(var p in patterns){var pt=Normalize.Tokens(p);if(pt.Count==0||tokens.Count==0)continue;double hits=0;
-     foreach(var t in pt){if(tokens.Contains(t))hits++;else if(t.Length>=4&&tokens.Any(w=>w.Length>=4&&Normalize.Distance(t,w)<=(t.Length>=8?2:1)))hits+=.8;}
-     double coverage=hits/pt.Count;double precision=hits/tokens.Count;double candidate=coverage*.7+Math.Min(precision,1)*.3;
-     // Avoid confident answers when only one word of a compound term matches.
-     if(coverage<.7)candidate*=.5;
-     if(candidate>score)score=candidate;
-    }
-   }
-   ranked.Add((q,score,method));
-  }
-  var ordered=ranked.OrderByDescending(x=>x.Score).ToList();if(ordered.Count==0||ordered[0].Score<.72)return new(null,ordered.FirstOrDefault().Score,"fallback");
-  var best=ordered[0];if(best.Score<.99&&ordered.Count>1&&ordered[1].Score>=best.Score-.035&&ordered[1].Q.IntentId!=best.Q.IntentId)return new(null,best.Score,"ambiguous");
-  return new(best.Q,Math.Round(best.Score,3),best.Method);
- }
-}
-

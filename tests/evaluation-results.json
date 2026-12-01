@@ -1,0 +1,76 @@
+{
+  "project": "FinanceChatbot",
+  "scenarioCount": 122,
+  "totalTurns": 132,
+  "correctTurns": 132,
+  "accuracyPercent": 100,
+  "knowledgeIntentAccuracyPercent": 100,
+  "rejectionAccuracyPercent": 100,
+  "calculationAccuracyPercent": 100,
+  "categories": {
+    "knowledge": {
+      "correct": 90,
+      "total": 90
+    },
+    "rejection": {
+      "correct": 12,
+      "total": 12
+    },
+    "spelling": {
+      "correct": 2,
+      "total": 2
+    },
+    "dialect": {
+      "correct": 1,
+      "total": 1
+    },
+    "comparison": {
+      "correct": 2,
+      "total": 2
+    },
+    "calculation": {
+      "correct": 9,
+      "total": 9
+    },
+    "validation": {
+      "correct": 1,
+      "total": 1
+    },
+    "context": {
+      "correct": 5,
+      "total": 5
+    },
+    "slots": {
+      "correct": 4,
+      "total": 4
+    },
+    "decision": {
+      "correct": 3,
+      "total": 3
+    },
+    "system": {
+      "correct": 3,
+      "total": 3
+    }
+  },
+  "latencyMs": {
+    "median": 131.3975,
+    "p95": 240.3612
+  },
+  "fixtureSha256": "802441e687921c2b1b8e63be889b2db54c0203f2e1efe7f56d8d185c650e4b65",
+  "evaluatedAt": "2026-12-01T23:15:09.784Z",
+  "limitations": "Human-authored regression scenarios. Expected labels are never sent to the engine. No test text is imported into the knowledge base. Reused during debugging; not an external blind benchmark.",
+  "failures": [],
+  "notVerbatimInDatabase": 121,
+  "databaseMetrics": {
+    "intents": 370,
+    "bilingualIntents": 215,
+    "questions": 585,
+    "uniqueExpressions": {
+      "en": 2076,
+      "ar": 2273
+    },
+    "totalUniqueExpressions": 4349,
+    "sources": 69
+  }
+}
