@@ -1,0 +1,46 @@
+{
+  "verifiedAt": "2026-12-01T23:26:27.679Z",
+  "target": "Second Windows PC, independent local SQL Server Express 2025",
+  "projectFolder": "D:\\Chatbots\\FinanceChatbot",
+  "port": 5102,
+  "ruleBasedOnly": true,
+  "build": {
+    "warnings": 0,
+    "errors": 0
+  },
+  "regression": {
+    "correct": 132,
+    "total": 132,
+    "accuracyPercent": 100,
+    "fixtureSha256": "802441e687921c2b1b8e63be889b2db54c0203f2e1efe7f56d8d185c650e4b65"
+  },
+  "additional": {
+    "correct": 40,
+    "total": 40,
+    "accuracyPercent": 100,
+    "fixtureSha256": "5f96d82a1c204ce327af0fe0c75af9e92eae646198e56861b170fc5235d4ef8a"
+  },
+  "publicApiSmokeChecks": 26,
+  "conversationStateSurvivedAppRestart": true,
+  "sqlServiceStartType": "Automatic",
+  "windowsRebootPerformed": false,
+  "dataPreservation": {
+    "status": "PASS",
+    "originalRemoteRowsPreserved": 2791,
+    "allSourceDataPresentOnRemote": {
+      "Intents": 370,
+      "Categories": 5,
+      "Questions": 585,
+      "Responses": 585,
+      "Keywords": 662,
+      "ChatHistory": 2,
+      "DataSources": 69,
+      "AlternativeQuestions": 3773,
+      "ChatSessions": 1,
+      "UnansweredQuestions": 0
+    },
+    "remoteQuestionCount": 585
+  },
+  "credentialsIncluded": false,
+  "notes": "Database backup taken before additive import. Remote original rows retained; all original-PC knowledge, answers, alternatives, sources and pre-existing history found on target. Apps launched by independent on-demand tasks. Additional suite repeated unchanged on target, with no tuning. Computer reboot was not performed."
+}

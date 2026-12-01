@@ -11,3 +11,5 @@ Counting uses normalized unique expressions per language. Actual SQL metrics: {"
 The main suite was used during debugging; the additional authored suite was frozen and run once without engine tuning. Neither is an independent population benchmark. Unknown and unrelated cases are scored correct only for an allowed rejection intent with confidence zero and no numeric result. Numeric checks require the expected calculation intent and computed values within max(0.0001, |expected|×10^-7). Context checks require the correct intent, context flag and requested explanation/language.
 
 Public results contain authored questions only, with no real user history or secrets.
+
+Second-PC deployment passed the same regression and additional fixtures, public API smoke checks, and conversation-state persistence across a full application stop/start. SQL Express is Automatic. No Windows reboot was performed. All original remote records and all original-PC data were verified by private snapshots; public tests/deployment-results.json includes only aggregate evidence.

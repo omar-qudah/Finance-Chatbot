@@ -13007,7 +13007,7 @@
     "ميزانيه عموميه": "balance sheet",
     "خيار امريكي": "american option",
     "تكلفه دين بعد ضريبه": "after tax cost of debt",
-    "محاسبه": "accounting",
+    "بالمحاسبه": "accounting",
     "حسابات دائنه": "accounts payable",
     "تسويه بنكيه": "bank reconciliation",
     "نظام معلومات محاسبيه": "accounting information system ais",
@@ -13201,7 +13201,7 @@
     "ضامن مشارك في قرض": "cosigner",
     "ضمان عيني": "collateral",
     "قرض غير مضمون": "unsecured loan",
-    "مصاري": "money",
+    "للمصاري": "money",
     "فلوس": "money",
     "تحويش": "savings",
     "توفير": "savings",
@@ -13265,8 +13265,6 @@
     "interest on interest": "compounding interest",
     "بفائده علي فائده": "compounding interest",
     "cost of borrowing money": "interest",
-    "apr": "APR (Annual Percentage Rate)",
-    "بالمحاسبه": "accounting",
-    "للمصاري": "money"
+    "apr": "APR (Annual Percentage Rate)"
   }
 }
