@@ -93,3 +93,14 @@ See README.md, scripts/Download-Datasets.ps1, scripts/curate-datasets.mjs and sc
 
 
 English exercise retrieval preserves the literal case and punctuation of supplied text/options: changing them can change the correct answer. Polite wrappers are normalized outside the exercise body; unsupported altered exercises clarify instead of reusing a potentially wrong answer.
+
+
+## Completed second-PC delivery
+
+Final code and the selected native QA/purpose knowledge were delivered to **D:\Chatbots\FinanceChatbot** and built there with .NET 8: zero warnings/errors. The target passed 107/107 semantic diagnostic/user/transfer turns, 290/307 raw legacy-label checks, all 41 supported numeric checks, 26 public CRUD/security smoke checks, selected-category checks and the native/normalization/literal-context integrity checks. Full target results are in tests/remote-*-results.json and tests/purpose-deployment-results.json.
+
+All 7298 original target records were retained. Every source question, answer, alternative, keyword, source and pre-existing history was found here. Structured topics, purpose facts, native IDs, rule definitions, synonym values and rule-intent bindings were compared by natural key and matched. Source/target SQL IDs and installation audit logs need not be byte-identical.
+
+A full application stop/start retained the pending conversation and all six messages. Repeating the current import left questions, provenance records, purpose answers and import-version counts unchanged. Both target apps remained healthy after the SSH forwarding process closed. Their private connection settings were verified to use their dedicated local Windows-authenticated SQL instance; MDF/LDF files are under D:\Chatbots\Data. The SQL service is Running/Automatic. No original-PC connection, Node.js or internet is needed at runtime. Windows itself was not rebooted.
+
+Source backups: %LOCALAPPDATA%\Chatbots\PurposeUpgrade-20261202. Target backups: D:\Chatbots\Data\before-purpose-20261202. Private credentials, backups, original downloads and real chat contents stay outside Git. Both GitHub repositories and installed code are synchronized; deployment-specific launch profiles and private secrets are preserved.

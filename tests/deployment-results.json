@@ -1,97 +1,91 @@
 {
-  "verifiedAt": "2026-12-02T02:00:23.068Z",
+  "verifiedAt": "2026-12-02T09:02:28.906Z",
+  "version": "purpose-v7-2026-12-02",
   "target": "Second Windows PC, independent local SQL Server Express 2025",
   "projectFolder": "D:\\Chatbots\\FinanceChatbot",
   "port": 5102,
-  "codeRevisionTested": "ce6cd6d46292516093086468cf21ac8b410c5e6b",
+  "codeRevisionTested": "2a7bd909dfcd784fe23e463b78ca8a9f4cef8383",
   "ruleBasedOnly": true,
   "build": {
     "warnings": 0,
     "errors": 0
   },
-  "regression": {
-    "correct": 307,
+  "semanticEvaluation": {
+    "purpose-diagnostic": {
+      "correct": 40,
+      "total": 40,
+      "accuracyPercent": 100,
+      "fixtureSha256": "a13c5bf9145f6edfe9f6bc134d9a79ed932db2ab21033533d691cd83e46f48df"
+    },
+    "user-reported": {
+      "correct": 19,
+      "total": 19,
+      "accuracyPercent": 100,
+      "fixtureSha256": "e786062fd14b9bd176da046a3a460f0cbeea54f402e2d2137f3f854152873489"
+    },
+    "purpose-transfer": {
+      "correct": 48,
+      "total": 48,
+      "accuracyPercent": 100,
+      "fixtureSha256": "8bb05e85a0482fcf857beb785cda822cc71c9b7b5600f610cbdc4793c8fb7d93"
+    }
+  },
+  "legacyLabelCompatibility": {
+    "correct": 290,
     "total": 307,
-    "accuracyPercent": 100,
-    "fixtureSha256": "5518d7e779d661908cbc13df67f1a5e07f74ed4c3d3e7e43f5a9ae41db8aa778",
+    "accuracyPercent": 94.46,
     "calculationAccuracyPercent": 100,
-    "contextAccuracyPercent": 100
+    "calculationCases": 41
   },
-  "additional": {
-    "correct": 63,
-    "total": 63,
-    "accuracyPercent": 100,
-    "fixtureSha256": "0353bb64445b4ccac9bed4a89cac4a2a0e223931dbfdc5aa441538e43958ac41",
-    "calculationAccuracyPercent": 100,
-    "contextAccuracyPercent": 100
+  "nativeImportIntegrity": {
+    "correct": 20,
+    "total": 20
   },
-  "safety": {
+  "unstoredWrapperRetrieval": {
     "correct": 10,
-    "total": 10,
-    "accuracyPercent": 100,
-    "fixtureSha256": "792ec44a8c212ac4408be6af43b144fa0b3b9b3e4aee14254cfba04f83f3f31d",
-    "calculationAccuracyPercent": 100,
-    "contextAccuracyPercent": null
+    "total": 10
   },
-  "totalVerifiedTurns": 380,
+  "literalCaseIntegrity": {
+    "correct": 0,
+    "total": 0
+  },
   "publicApiSmokeChecks": 26,
+  "categoryFilteringVerified": true,
   "conversationStateSurvivedAppRestart": true,
-  "sourceConversationStateSurvivedAppRestart": true,
   "idempotentImportVerified": true,
   "sqlServiceStartType": "Automatic",
   "windowsRebootPerformed": false,
+  "independentLocalSqlVerified": true,
+  "databaseFilesOnD": true,
+  "runsAfterSshForwardingClosed": true,
   "dataPreservation": {
     "status": "PASS",
-    "originalRemoteRowsPreserved": 6117,
+    "originalRemoteRowsPreserved": 7298,
     "allSourceDataPresentOnRemote": {
-      "Responses": 697,
+      "Questions": 818,
       "AlternativeQuestions": 4520,
-      "Keywords": 768,
-      "Intents": 426,
+      "UnansweredQuestions": 0,
       "ChatHistory": 2,
       "ChatSessions": 1,
-      "DataSources": 72,
-      "Categories": 8,
-      "Questions": 697,
-      "UnansweredQuestions": 0
+      "Responses": 818,
+      "DataSources": 200,
+      "Keywords": 768,
+      "Categories": 9,
+      "Intents": 427
     },
-    "remoteQuestionCount": 697
+    "remoteQuestionCount": 818
   },
-  "managedRulesSynonymsSettingsMatchSource": true,
-  "knowledgeMetrics": {
-    "runtimeCanonicalIntents": 424,
-    "intents": 426,
-    "bilingualIntents": 271,
-    "expressions": [
-      {
-        "language": "en",
-        "questions": 426,
-        "unique": 2482
-      },
-      {
-        "language": "ar",
-        "questions": 271,
-        "unique": 2725
-      }
-    ],
-    "rules": 271,
-    "synonyms": 343,
-    "imports": [
-      {
-        "version": "advanced-v5-2026-12-02",
-        "appliedAt": "2026-12-02T00:21:37.6903347",
-        "addedQuestions": 201,
-        "addedAlternatives": 2511
-      },
-      {
-        "version": "comprehensive-v9-2026-12-02",
-        "appliedAt": "2026-12-02T02:53:04.746222",
-        "addedQuestions": 112,
-        "addedAlternatives": 747
-      }
-    ]
+  "managedKnowledgeParity": {
+    "status": "PASS",
+    "allManagedKnowledgeMatchesSourceByNaturalKey": {
+      "KnowledgeTopics": 28,
+      "TopicAnswers": 216,
+      "DatasetRecords": 121,
+      "RuleDefinitions": 271,
+      "PhraseSynonyms": 343
+    },
+    "currentImportVersionCount": 1
   },
-  "runsAfterSshForwardingClosed": true,
   "credentialsIncluded": false,
-  "notes": "Both source and second-PC original records preserved. All source questions, answers, alternatives, keywords, sources and pre-existing histories present on target; target-specific histories retained. SQL IDs/import audit logs may differ between installations. Preserved normalization-era synonym rows were copied additively; a missing legacy-topic keyword was copied without altering old records. Private database backups and credentials stay outside Git. Regression fixtures are authored, not an external blind benchmark. Windows was not rebooted."
+  "notes": "Original source and target records were retained. All source knowledge, references and pre-existing source history found on target; target-specific histories retained. New topics/purpose facts/native provenance/rules/synonyms matched by natural key. SQL IDs and installation audit logs can differ. One valid unreferenced Python source metadata row was copied additively. Authored semantic rubrics are not external human evaluation; final transfer is regression, and preserved first-pass results remain in the report."
 }

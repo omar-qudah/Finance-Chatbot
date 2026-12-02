@@ -1,3 +1,3 @@
 # Current verification
 
-See [PURPOSE-UPGRADE-REPORT.md](PURPOSE-UPGRADE-REPORT.md), tests/purpose-upgrade-summary.json and the purpose/user/transfer/legacy result files for current measured results and limitations. Final second-PC verification is added after deployment.
+[Complete report](PURPOSE-UPGRADE-REPORT.md) and tests/purpose-deployment-results.json contain the final dataset/SQL audit, before/after evidence, target tests, preserved limitations and deployment verification. Both PCs are running the upgraded applications. UI files, branding and ports are unchanged. SQL context survived app restarts. Windows itself was not rebooted.

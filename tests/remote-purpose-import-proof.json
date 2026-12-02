@@ -1,0 +1,67 @@
+{
+  "verifiedAt": "2026-12-02T08:47:17.408Z",
+  "metrics": {
+    "runtimeCanonicalIntents": 424,
+    "intents": 427,
+    "bilingualIntents": 271,
+    "expressions": [
+      {
+        "language": "en",
+        "questions": 547,
+        "unique": 2603
+      },
+      {
+        "language": "ar",
+        "questions": 271,
+        "unique": 2725
+      }
+    ],
+    "rules": 271,
+    "synonyms": 343,
+    "imports": [
+      {
+        "version": "advanced-v5-2026-12-02",
+        "appliedAt": "2026-12-02T00:21:37.6903347",
+        "addedQuestions": 201,
+        "addedAlternatives": 2511
+      },
+      {
+        "version": "comprehensive-v9-2026-12-02",
+        "appliedAt": "2026-12-02T02:53:04.746222",
+        "addedQuestions": 112,
+        "addedAlternatives": 747
+      },
+      {
+        "version": "purpose-v7-2026-12-02",
+        "appliedAt": "2026-12-02T09:36:24.6096463",
+        "addedQuestions": 121,
+        "addedAlternatives": 0
+      }
+    ]
+  },
+  "audit": {
+    "datasets": [
+      {
+        "key": "purpose-v7-2026-12-02/Ask CFPB",
+        "json": "{\"dataset\":\"Ask CFPB\",\"source\":{\"dataset\":\"Ask CFPB\",\"url\":\"https://cfpb.github.io/consumerfinance.gov/ask-cfpb/\",\"license\":\"U.S. public domain for CFPB-authored government content; third-party exclusions apply\",\"downloadedSearchResultOccurrences\":2573,\"originalRecordsInDownloadedUnion\":651,\"completeSiteCount\":null,\"accepted\":121,\"rejected\":{\"jurisdiction_or_time_sensitive_legal_detail\":401,\"legal_deadline_or_specific_procedure\":123,\"length\":3,\"dated_or_contact_specific\":1,\"legal_or_outdated_procedure\":2},\"rejectedTotal\":530,\"quality\":\"Downloaded official English QA API results, URL deduplicated. Legal, dated, contact-specific and potentially jurisdiction-sensitive instructions excluded. General US financial terminology explicitly labeled.\"},\"insertedQuestions\":121,\"linkedExistingQuestions\":0,\"records\":121,\"importedAt\":\"2026-12-02T09:36:24.5839091Z\"}"
+      }
+    ],
+    "externalRecords": 121,
+    "topics": 28,
+    "purposeAnswers": 216
+  },
+  "nativeImportIntegrity": {
+    "correct": 20,
+    "total": 20
+  },
+  "unstoredWrapperRetrieval": {
+    "correct": 10,
+    "total": 10
+  },
+  "literalCaseIntegrity": {
+    "correct": 0,
+    "total": 0
+  },
+  "failures": [],
+  "scope": "Import/retrieval integrity check derived from source records, not an independent answer-accuracy benchmark. Wrappers are absent from seed questions; they test wording tolerance without expected labels being sent to the engine."
+}
