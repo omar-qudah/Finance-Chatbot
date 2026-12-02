@@ -1,0 +1,48 @@
+{
+  "project": "FinanceChatbot",
+  "scenarioCount": 10,
+  "totalTurns": 10,
+  "correctTurns": 10,
+  "accuracyPercent": 100,
+  "intentRecognitionAccuracyPercent": 100,
+  "knowledgeIntentAccuracyPercent": null,
+  "semanticAnswerChecks": {
+    "correct": 0,
+    "total": 0,
+    "accuracyPercent": null
+  },
+  "parameterExtraction": {
+    "correct": 0,
+    "total": 0,
+    "accuracyPercent": null
+  },
+  "calculationAccuracyPercent": 100,
+  "calculationCases": 8,
+  "contextAccuracyPercent": null,
+  "rejectionAccuracyPercent": 100,
+  "inDomainCorrectPercent": 100,
+  "inDomainCoveragePercent": 100,
+  "fallbackRatePercent": 10,
+  "incorrectAcceptedAnswerRatePercent": 0,
+  "categories": {
+    "calculation": {
+      "correct": 8,
+      "total": 8
+    },
+    "validation": {
+      "correct": 2,
+      "total": 2
+    }
+  },
+  "latencyMs": {
+    "average": 2.3604700000000003,
+    "median": 2.4131,
+    "p95": 3.5922,
+    "batchWallAverageIncludingGraphLoad": 33.4603
+  },
+  "fixtureSha256": "792ec44a8c212ac4408be6af43b144fa0b3b9b3e4aee14254cfba04f83f3f31d",
+  "intentLabelEquivalence": "Case, diacritics and punctuation normalized consistently; no semantic label remapping.",
+  "evaluatedAt": "2026-12-02T01:58:13.875Z",
+  "limitations": "Targeted numeric token, punctuation, diacritic, currency, unit and unsupported-syntax regression tests. No test questions are imported into the knowledge base.",
+  "failures": []
+}

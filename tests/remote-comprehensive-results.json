@@ -1,0 +1,88 @@
+{
+  "project": "FinanceChatbot",
+  "scenarioCount": 287,
+  "totalTurns": 307,
+  "correctTurns": 307,
+  "accuracyPercent": 100,
+  "intentRecognitionAccuracyPercent": 100,
+  "knowledgeIntentAccuracyPercent": 100,
+  "semanticAnswerChecks": {
+    "correct": 61,
+    "total": 61,
+    "accuracyPercent": 100
+  },
+  "parameterExtraction": {
+    "correct": 12,
+    "total": 12,
+    "accuracyPercent": 100
+  },
+  "calculationAccuracyPercent": 100,
+  "calculationCases": 41,
+  "contextAccuracyPercent": 100,
+  "rejectionAccuracyPercent": 100,
+  "inDomainCorrectPercent": 100,
+  "inDomainCoveragePercent": 100,
+  "fallbackRatePercent": 8.14,
+  "incorrectAcceptedAnswerRatePercent": 0,
+  "categories": {
+    "knowledge": {
+      "correct": 180,
+      "total": 180
+    },
+    "rejection": {
+      "correct": 26,
+      "total": 26
+    },
+    "spelling": {
+      "correct": 2,
+      "total": 2
+    },
+    "dialect": {
+      "correct": 1,
+      "total": 1
+    },
+    "comparison": {
+      "correct": 2,
+      "total": 2
+    },
+    "calculation": {
+      "correct": 38,
+      "total": 38
+    },
+    "validation": {
+      "correct": 11,
+      "total": 11
+    },
+    "context": {
+      "correct": 25,
+      "total": 25
+    },
+    "slots": {
+      "correct": 4,
+      "total": 4
+    },
+    "decision": {
+      "correct": 3,
+      "total": 3
+    },
+    "system": {
+      "correct": 3,
+      "total": 3
+    },
+    "guidance": {
+      "correct": 12,
+      "total": 12
+    }
+  },
+  "latencyMs": {
+    "average": 57.00081628664495,
+    "median": 62.5594,
+    "p95": 123.4505,
+    "batchWallAverageIncludingGraphLoad": 61.963014983713364
+  },
+  "fixtureSha256": "5518d7e779d661908cbc13df67f1a5e07f74ed4c3d3e7e43f5a9ae41db8aa778",
+  "intentLabelEquivalence": "Case, diacritics and punctuation normalized consistently; no semantic label remapping.",
+  "evaluatedAt": "2026-12-02T01:58:09.552Z",
+  "limitations": "Comprehensive authored regression evaluation. Question texts were prepared before this upgrade. Semantic and purpose annotations were reviewed during development; the unchanged previous production engine was re-evaluated with these same final expectations. Expected labels/values never enter runtime matching. Used for debugging, not an external blind benchmark.",
+  "failures": []
+}

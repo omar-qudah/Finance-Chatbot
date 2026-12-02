@@ -76,3 +76,12 @@ Run dotnet restore, dotnet build, dotnet run. For a new local SQL instance confi
 - Direct arithmetic accepts the documented closed syntax; arbitrary spoken fractions/scales or unsupported formula requests may need explicit numeric input.
 - Formula assumptions do not reproduce every bank's fees, tax rules, day-count conventions or every institution's grading policy.
 - Windows was not rebooted during verification; application stop/start and persistent SQL context are tested separately.
+
+
+## Final delivery verification
+
+Both localhost apps are running on the original PC and the second PC. Second-PC code was fetched from GitHub main and built with .NET 8 (zero warnings/errors). All 380 evaluation turns and 26 public API smoke checks passed there; see tests/deployment-results.json and tests/remote-*-results.json. Matching knowledge counts, rules, synonyms and settings were compared to source. All 6117 original target rows were retained, and every source knowledge/history row was found by natural key. Target-specific histories and installation audit logs remain distinct.
+
+Application stop/start retained SQL conversation context on both PCs. Reapplying the same import version added no duplicate knowledge. SQL Server Express starts automatically; after signing in after a PC restart, run dotnet run from D:\Chatbots\FinanceChatbot. If its background instance is running, stop it first with scripts\Stop-Local.ps1. No Node, original-PC connection, SSH or internet is needed at runtime. Windows itself was not rebooted during verification. The pre-upgrade target backups are under D:\Chatbots\Data\before-comprehensive-20261202. The project and SQL data remain on D:.
+
+Actual private administrator passwords, connection settings and private key material were scanned against all public files before publishing. No private database backups or real conversation contents are included in Git.
