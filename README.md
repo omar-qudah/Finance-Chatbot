@@ -72,3 +72,6 @@ node scripts/audit-knowledge.mjs
 ```
 
 Current semantic diagnostic 40/40; user regressions 19/19; transfer final 48/48; first transfer 44/48; legacy raw label compatibility 290/307 with supported numeric checks at 100%. These are authored samples; final transfer is regression and no universal accuracy claim is made. See tests/*-results.json and PURPOSE-UPGRADE-REPORT.md. Private raw output is ignored under TestResults.
+
+
+English exercise retrieval preserves the literal case and punctuation of supplied text/options: changing them can change the correct answer. Polite wrappers are normalized outside the exercise body; unsupported altered exercises clarify instead of reusing a potentially wrong answer.

@@ -90,3 +90,6 @@ See README.md, scripts/Download-Datasets.ps1, scripts/curate-datasets.mjs and sc
 - A few legacy regression rows intentionally clarify or have new topic/purpose labels; failures are retained in the reports.
 - GPA scales and finance formulas use explicit configurable assumptions rather than every institution’s/bank’s policy.
 - The linear solver supports a single variable x; unsupported expressions clarify.
+
+
+English exercise retrieval preserves the literal case and punctuation of supplied text/options: changing them can change the correct answer. Polite wrappers are normalized outside the exercise body; unsupported altered exercises clarify instead of reusing a potentially wrong answer.
