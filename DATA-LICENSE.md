@@ -38,3 +38,11 @@ Sources were retrieved and verified on 2026-12-01. Rates, prices and regulatory 
 - [OpenStax principles financial accounting · Chapter 6 key terms](https://openstax.org/books/principles-financial-accounting/pages/6-key-terms) — CC BY-NC-SA 4.0
 - [Consumer Financial Protection Bureau · Emergency savings](https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/) — Original paraphrased guidance; source linked
 - [Consumer Financial Protection Bureau · Assess your spending](https://www.consumerfinance.gov/owning-a-home/prepare/assess-your-spending/) — Original paraphrased guidance; source linked
+
+## Comprehensive upgrade additions
+
+- [CFPB glossary](https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/glossary/) and [Your Money, Your Goals](https://www.consumerfinance.gov/consumer-tools/educator-tools/your-money-your-goals/toolkit/): selected definitions retained and 50 reviewed bilingual practical topics added using original concise explanations. CFPB-created content is public domain; third-party material is excluded under its [website policy](https://www.consumerfinance.gov/privacy/website-privacy-policy/).
+- [CFPB budgeting activity](https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/analyzing-budgets/), [Investor.gov](https://www.investor.gov/introduction-investing) and [consumer.gov](https://consumer.gov/your-money/making-budget): official financial education references, no real-time values.
+- [OpenStax finance/accounting](https://openstax.org/subjects/business): retained licensed definitions, attribution and applicable CC BY-NC-SA terms.
+
+The checked-in corpus is a collection of separately attributed materials, not a blanket MIT dataset. Original concise summaries do not relicense linked articles. Source-specific noncommercial/share-alike conditions remain applicable. Rejected candidates and full scraped HTML/CSV files are not redistributed. See Data/comprehensive-provenance.json for exact source URLs and review decisions.

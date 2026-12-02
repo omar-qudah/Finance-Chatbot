@@ -1,0 +1,78 @@
+{
+  "project": "FinanceChatbot",
+  "scenarioCount": 47,
+  "totalTurns": 63,
+  "correctTurns": 63,
+  "accuracyPercent": 100,
+  "intentRecognitionAccuracyPercent": 100,
+  "knowledgeIntentAccuracyPercent": 100,
+  "semanticAnswerChecks": {
+    "correct": 0,
+    "total": 0,
+    "accuracyPercent": null
+  },
+  "parameterExtraction": {
+    "correct": 14,
+    "total": 14,
+    "accuracyPercent": 100
+  },
+  "calculationAccuracyPercent": 100,
+  "calculationCases": 14,
+  "contextAccuracyPercent": 100,
+  "rejectionAccuracyPercent": 100,
+  "inDomainCorrectPercent": 100,
+  "inDomainCoveragePercent": 100,
+  "fallbackRatePercent": 14.29,
+  "incorrectAcceptedAnswerRatePercent": 0,
+  "categories": {
+    "knowledge": {
+      "correct": 16,
+      "total": 16
+    },
+    "calculation": {
+      "correct": 14,
+      "total": 14
+    },
+    "validation": {
+      "correct": 6,
+      "total": 6
+    },
+    "context": {
+      "correct": 24,
+      "total": 24
+    },
+    "rejection": {
+      "correct": 3,
+      "total": 3
+    }
+  },
+  "latencyMs": {
+    "average": 69.84948571428572,
+    "median": 5.7891,
+    "p95": 222.3782,
+    "batchWallAverageIncludingGraphLoad": 86.99114603174603
+  },
+  "fixtureSha256": "0353bb64445b4ccac9bed4a89cac4a2a0e223931dbfdc5aa441538e43958ac41",
+  "intentLabelEquivalence": "Case, diacritics and punctuation normalized consistently; no semantic label remapping.",
+  "evaluatedAt": "2026-12-02T01:32:02.823Z",
+  "limitations": "Additional authored challenge set. First-pass results are preserved in challenge-first-pass-results.json. Subsequently used to diagnose and fix general phrase-context, comparison and punctuation issues, so final results are regression, not a blind benchmark. No fixture text imported into knowledge. Numeric oracles use independent direct arithmetic or iterative balance simulation.",
+  "failures": [],
+  "notVerbatimInDatabase": 62,
+  "databaseMetrics": {
+    "intents": 426,
+    "questions": 697,
+    "responses": 697,
+    "alternatives": 4520,
+    "keywords": 768,
+    "sources": 72,
+    "uniqueExpressions": {
+      "en": 2482,
+      "ar": 2725
+    },
+    "totalUniqueExpressions": 5207,
+    "runtimeCanonicalIntents": 424,
+    "bilingualIntents": 271,
+    "rules": 271,
+    "synonyms": 343
+  }
+}

@@ -1,0 +1,559 @@
+{
+  "version": "comprehensive-v9-2026-12-02",
+  "addedReviewedBilingualTopics": 50,
+  "sources": [
+    {
+      "url": "https://openstax.org/books/chemistry-2e/pages/1-key-terms",
+      "sha256": "ba07d49ea7ee00b39f6221a20bda91786e24e7aa89d9e7111639c6505c12e5d2",
+      "retrievedAt": "2026-12-01T23:53:50.419Z"
+    },
+    {
+      "url": "https://openstax.org/books/chemistry-2e/pages/4-key-terms",
+      "sha256": "5304706142761d80fb62cc1c8bea781758308a3c5ad13f422759375fc53b4493",
+      "retrievedAt": "2026-12-01T23:53:50.440Z"
+    },
+    {
+      "url": "https://openstax.org/books/chemistry-2e/pages/2-key-terms",
+      "sha256": "69af3d8a3a0c4f82e05409c7f42b4ff12f440c2384b531cfe09f72d08c5170cf",
+      "retrievedAt": "2026-12-01T23:53:50.623Z"
+    },
+    {
+      "url": "https://openstax.org/books/chemistry-2e/pages/3-key-terms",
+      "sha256": "ab125fd06de8de0a213d8dbe865025a93132182ec007b5d1595d6196e6af10dd",
+      "retrievedAt": "2026-12-01T23:53:50.633Z"
+    },
+    {
+      "url": "https://openstax.org/books/physics/pages/2-key-terms",
+      "sha256": "97d51bd15456ed0403648a2a3236eb03742ff9341b7b85df184bd946ebf3ca58",
+      "retrievedAt": "2026-12-01T23:53:50.744Z"
+    },
+    {
+      "url": "https://openstax.org/books/chemistry-2e/pages/5-key-terms",
+      "sha256": "ce84805818fa9089801aae6daa0f9ff90126d06a3c6b35e60c09e1624b8f0236",
+      "retrievedAt": "2026-12-01T23:53:51.266Z"
+    },
+    {
+      "url": "https://openstax.org/books/chemistry-2e/pages/7-key-terms",
+      "sha256": "df68d675c53d769afa2ae50394362669d8fcf56c5958463b025431f02127cdf9",
+      "retrievedAt": "2026-12-01T23:53:51.278Z"
+    },
+    {
+      "url": "https://openstax.org/books/chemistry-2e/pages/6-key-terms",
+      "sha256": "9ffd55326494cfefa0388ea9e7c02432d6d85c4476fd301c0b04778fbd935fc0",
+      "retrievedAt": "2026-12-01T23:53:51.290Z"
+    },
+    {
+      "url": "https://openstax.org/books/physics/pages/5-key-terms",
+      "sha256": "bc1a4648a9cf187d2449425a92e8173fae60070caa49e28d4ab2f586f02a9ce9",
+      "retrievedAt": "2026-12-01T23:53:51.402Z"
+    },
+    {
+      "url": "https://openstax.org/books/physics/pages/3-key-terms",
+      "sha256": "252fc074e3dcee5dd36987d476e83e5ef6926644d0d0c8ace2cd854ea957f44a",
+      "retrievedAt": "2026-12-01T23:53:51.411Z"
+    },
+    {
+      "url": "https://openstax.org/books/physics/pages/4-key-terms",
+      "sha256": "9aa4faac9c8f175111745f5b655283674cc9f113f1366de6d6380ea290e0f035",
+      "retrievedAt": "2026-12-01T23:53:51.434Z"
+    },
+    {
+      "url": "https://openstax.org/books/physics/pages/6-key-terms",
+      "sha256": "ba3dd901df20965b23fad5c9504b5e3c7cf97010497923950569afc1c234eb12",
+      "retrievedAt": "2026-12-01T23:53:51.452Z"
+    },
+    {
+      "url": "https://openstax.org/books/physics/pages/7-key-terms",
+      "sha256": "ce697e505c62a314cb1e202e1c795780f59cf023e8e25c17097a88a05dcd3b48",
+      "retrievedAt": "2026-12-01T23:53:51.557Z"
+    },
+    {
+      "url": "https://openstax.org/books/physics/pages/13-key-terms",
+      "sha256": "8fbe2e918dc00225ff37591dcb53132c63448553bc5203b1e15733f0ada0113f",
+      "retrievedAt": "2026-12-01T23:53:51.569Z"
+    },
+    {
+      "url": "https://openstax.org/books/physics/pages/8-key-terms",
+      "sha256": "d3564e0cc2a039d9dfe1295fab6a859550274c8db76bce89b0d1d2e43e12163b",
+      "retrievedAt": "2026-12-01T23:53:51.584Z"
+    },
+    {
+      "url": "https://openstax.org/books/physics/pages/9-key-terms",
+      "sha256": "82bcd20d7c46bf60619e3e2232d2188d28cd231a11005e1e021581d5721f2a46",
+      "retrievedAt": "2026-12-01T23:53:51.666Z"
+    },
+    {
+      "url": "https://openstax.org/books/physics/pages/16-key-terms",
+      "sha256": "36ecefd221c643da1eef5059203989fe8ec3df89138a5910e2da8f074b423b49",
+      "retrievedAt": "2026-12-01T23:53:51.767Z"
+    },
+    {
+      "url": "https://openstax.org/books/physics/pages/19-key-terms",
+      "sha256": "7be6b6e485cef6e7b7876d6915abd67a1221e913c07f037f92b6b156d885450a",
+      "retrievedAt": "2026-12-01T23:53:51.775Z"
+    },
+    {
+      "url": "https://openstax.org/books/physics/pages/20-key-terms",
+      "sha256": "3e2c7a40499592bf3f54f2c6b3fef2bde857394c2ff68e0cf6d5c3f4b5ec74f2",
+      "retrievedAt": "2026-12-01T23:53:51.783Z"
+    },
+    {
+      "url": "https://openstax.org/books/physics/pages/18-key-terms",
+      "sha256": "e64388811754fc4a092c1fd09f16cd9354a258bf5b549df1060e032b86dbd508",
+      "retrievedAt": "2026-12-01T23:53:51.792Z"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/6-key-terms",
+      "sha256": "2d271ee174421d43634ff87cdbc473e3627c2fe17cf899772972260173ae431b",
+      "retrievedAt": "2026-12-01T23:53:51.887Z"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/3-key-terms",
+      "sha256": "e91cfc462b0f02df9a69ca04141dfb2baa51a656f7105d6b531d6c3c943476c9",
+      "retrievedAt": "2026-12-01T23:53:51.898Z"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/1-key-terms",
+      "sha256": "248008d2a656b8c60a35e4ed94cf2ecd3dedcd2ebf2ed7abc6ecec8e54008ae4",
+      "retrievedAt": "2026-12-01T23:53:52.000Z"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/7-key-terms",
+      "sha256": "91d3f42526ba4c257f7fb7a6367bd49bb770ac56c3ae821942d4f6b5a561c11f",
+      "retrievedAt": "2026-12-01T23:53:52.456Z"
+    },
+    {
+      "url": "https://www.consumerfinance.gov/consumer-tools/educator-tools/your-money-your-goals/toolkit/",
+      "sha256": "a5e8af115dfa2be6e2cb3df25156d44732b086407714d54a9f3a882038ba9904",
+      "retrievedAt": "2026-12-01T23:53:52.851Z"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/8-key-terms",
+      "sha256": "6e91e63be7ec8412cb84f3808b3d2dd772a63ef0c49fe7f9524285d694564083",
+      "retrievedAt": "2026-12-01T23:53:53.079Z"
+    },
+    {
+      "url": "https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/analyzing-budgets/",
+      "sha256": "a6e898800bd10e4ec341263e8ad4d04704c8f93c24892eb8c76f29c168f45725",
+      "retrievedAt": "2026-12-01T23:53:53.168Z"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/9-key-terms",
+      "sha256": "f4be1c69a7daf6000c7dd5666aa4b9bd328726bee7209b5ee7f848144601be97",
+      "retrievedAt": "2026-12-01T23:53:53.286Z"
+    },
+    {
+      "url": "https://www.consumerfinance.gov/privacy/website-privacy-policy/",
+      "sha256": "42b39bbf91689b193e2c83dd43af64c7d8d5860ffd738f525a3a5b1928e27e61",
+      "retrievedAt": "2026-12-01T23:53:53.381Z"
+    },
+    {
+      "url": "https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/glossary/",
+      "sha256": "65f1c6534c9d40ec694c04abe9d5d17eacd08a6e2c02aef7ac1d17dbf2f096eb",
+      "retrievedAt": "2026-12-01T23:53:53.389Z"
+    },
+    {
+      "url": "https://www.investor.gov/introduction-investing",
+      "sha256": "88559bde339adae0b2696ae04838b5003b59320f5710b6820089e2dfcf98356c",
+      "retrievedAt": "2026-12-01T23:53:53.819Z"
+    },
+    {
+      "url": "https://consumer.gov/your-money/making-budget",
+      "sha256": "52efc49ac05034d75264eeb3e577b3302f676888260d6d1a0a749f9b146568f5",
+      "retrievedAt": "2026-12-01T23:53:55.446Z"
+    },
+    {
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products",
+      "sha256": "e62395b0b7057103bfcdfcbe758f4a33698cf01d61251fd82802f92571293fe6",
+      "retrievedAt": "2026-12-01T23:53:55.659Z"
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Advanced_JavaScript_objects/Object-oriented_programming",
+      "sha256": "13610c0dc125db520feb05f64427556f36907cb6e187c2c36b48902f40877f5d",
+      "retrievedAt": "2026-12-01T23:53:55.804Z"
+    },
+    {
+      "url": "https://openstax.org/books/college-success/pages/6-1-memory",
+      "sha256": "f08a58653cd95cd6ffec861d90cdd2aeae9f6ce6d90979130fff391442b7c3be",
+      "retrievedAt": "2026-12-01T23:53:56.065Z"
+    }
+  ],
+  "excluded": [
+    {
+      "source": "Kaggle Financial Q&A 10k",
+      "reason": "Inspected 10-K company-specific and dated questions; unsuitable as general financial literacy answers."
+    },
+    {
+      "source": "FinQA-30K",
+      "reason": "Card download returned 401; synthetic provenance and grounding not sufficiently verified for this import."
+    },
+    {
+      "source": "Sadeem Arabic QnA",
+      "reason": "Broad Wikipedia trivia and upstream share-alike attribution require separate review; Apache card alone is insufficient."
+    },
+    {
+      "source": "FinGuide GitHub",
+      "reason": "No explicit reusable-content license found in repository root; source-government content requires separate license review."
+    }
+  ],
+  "sha256": "90fe3a323dd1e25e1a884915adac769252ab3031e7bf69c334a77bbe25f9893a",
+  "reviewedSources": [
+    {
+      "url": "https://openstax.org/books/chemistry-2e/pages/1-key-terms",
+      "sha256": "ba07d49ea7ee00b39f6221a20bda91786e24e7aa89d9e7111639c6505c12e5d2",
+      "retrievedAt": "2026-12-01T23:53:50.419Z"
+    },
+    {
+      "url": "https://openstax.org/books/chemistry-2e/pages/4-key-terms",
+      "sha256": "5304706142761d80fb62cc1c8bea781758308a3c5ad13f422759375fc53b4493",
+      "retrievedAt": "2026-12-01T23:53:50.440Z"
+    },
+    {
+      "url": "https://openstax.org/books/chemistry-2e/pages/2-key-terms",
+      "sha256": "69af3d8a3a0c4f82e05409c7f42b4ff12f440c2384b531cfe09f72d08c5170cf",
+      "retrievedAt": "2026-12-01T23:53:50.623Z"
+    },
+    {
+      "url": "https://openstax.org/books/chemistry-2e/pages/3-key-terms",
+      "sha256": "ab125fd06de8de0a213d8dbe865025a93132182ec007b5d1595d6196e6af10dd",
+      "retrievedAt": "2026-12-01T23:53:50.633Z"
+    },
+    {
+      "url": "https://openstax.org/books/physics/pages/2-key-terms",
+      "sha256": "97d51bd15456ed0403648a2a3236eb03742ff9341b7b85df184bd946ebf3ca58",
+      "retrievedAt": "2026-12-01T23:53:50.744Z"
+    },
+    {
+      "url": "https://openstax.org/books/chemistry-2e/pages/5-key-terms",
+      "sha256": "ce84805818fa9089801aae6daa0f9ff90126d06a3c6b35e60c09e1624b8f0236",
+      "retrievedAt": "2026-12-01T23:53:51.266Z"
+    },
+    {
+      "url": "https://openstax.org/books/chemistry-2e/pages/7-key-terms",
+      "sha256": "df68d675c53d769afa2ae50394362669d8fcf56c5958463b025431f02127cdf9",
+      "retrievedAt": "2026-12-01T23:53:51.278Z"
+    },
+    {
+      "url": "https://openstax.org/books/chemistry-2e/pages/6-key-terms",
+      "sha256": "9ffd55326494cfefa0388ea9e7c02432d6d85c4476fd301c0b04778fbd935fc0",
+      "retrievedAt": "2026-12-01T23:53:51.290Z"
+    },
+    {
+      "url": "https://openstax.org/books/physics/pages/5-key-terms",
+      "sha256": "bc1a4648a9cf187d2449425a92e8173fae60070caa49e28d4ab2f586f02a9ce9",
+      "retrievedAt": "2026-12-01T23:53:51.402Z"
+    },
+    {
+      "url": "https://openstax.org/books/physics/pages/3-key-terms",
+      "sha256": "252fc074e3dcee5dd36987d476e83e5ef6926644d0d0c8ace2cd854ea957f44a",
+      "retrievedAt": "2026-12-01T23:53:51.411Z"
+    },
+    {
+      "url": "https://openstax.org/books/physics/pages/4-key-terms",
+      "sha256": "9aa4faac9c8f175111745f5b655283674cc9f113f1366de6d6380ea290e0f035",
+      "retrievedAt": "2026-12-01T23:53:51.434Z"
+    },
+    {
+      "url": "https://openstax.org/books/physics/pages/6-key-terms",
+      "sha256": "ba3dd901df20965b23fad5c9504b5e3c7cf97010497923950569afc1c234eb12",
+      "retrievedAt": "2026-12-01T23:53:51.452Z"
+    },
+    {
+      "url": "https://openstax.org/books/physics/pages/7-key-terms",
+      "sha256": "ce697e505c62a314cb1e202e1c795780f59cf023e8e25c17097a88a05dcd3b48",
+      "retrievedAt": "2026-12-01T23:53:51.557Z"
+    },
+    {
+      "url": "https://openstax.org/books/physics/pages/13-key-terms",
+      "sha256": "8fbe2e918dc00225ff37591dcb53132c63448553bc5203b1e15733f0ada0113f",
+      "retrievedAt": "2026-12-01T23:53:51.569Z"
+    },
+    {
+      "url": "https://openstax.org/books/physics/pages/8-key-terms",
+      "sha256": "d3564e0cc2a039d9dfe1295fab6a859550274c8db76bce89b0d1d2e43e12163b",
+      "retrievedAt": "2026-12-01T23:53:51.584Z"
+    },
+    {
+      "url": "https://openstax.org/books/physics/pages/9-key-terms",
+      "sha256": "82bcd20d7c46bf60619e3e2232d2188d28cd231a11005e1e021581d5721f2a46",
+      "retrievedAt": "2026-12-01T23:53:51.666Z"
+    },
+    {
+      "url": "https://openstax.org/books/physics/pages/16-key-terms",
+      "sha256": "36ecefd221c643da1eef5059203989fe8ec3df89138a5910e2da8f074b423b49",
+      "retrievedAt": "2026-12-01T23:53:51.767Z"
+    },
+    {
+      "url": "https://openstax.org/books/physics/pages/19-key-terms",
+      "sha256": "7be6b6e485cef6e7b7876d6915abd67a1221e913c07f037f92b6b156d885450a",
+      "retrievedAt": "2026-12-01T23:53:51.775Z"
+    },
+    {
+      "url": "https://openstax.org/books/physics/pages/20-key-terms",
+      "sha256": "3e2c7a40499592bf3f54f2c6b3fef2bde857394c2ff68e0cf6d5c3f4b5ec74f2",
+      "retrievedAt": "2026-12-01T23:53:51.783Z"
+    },
+    {
+      "url": "https://openstax.org/books/physics/pages/18-key-terms",
+      "sha256": "e64388811754fc4a092c1fd09f16cd9354a258bf5b549df1060e032b86dbd508",
+      "retrievedAt": "2026-12-01T23:53:51.792Z"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/6-key-terms",
+      "sha256": "2d271ee174421d43634ff87cdbc473e3627c2fe17cf899772972260173ae431b",
+      "retrievedAt": "2026-12-01T23:53:51.887Z"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/3-key-terms",
+      "sha256": "e91cfc462b0f02df9a69ca04141dfb2baa51a656f7105d6b531d6c3c943476c9",
+      "retrievedAt": "2026-12-01T23:53:51.898Z"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/1-key-terms",
+      "sha256": "248008d2a656b8c60a35e4ed94cf2ecd3dedcd2ebf2ed7abc6ecec8e54008ae4",
+      "retrievedAt": "2026-12-01T23:53:52.000Z"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/7-key-terms",
+      "sha256": "91d3f42526ba4c257f7fb7a6367bd49bb770ac56c3ae821942d4f6b5a561c11f",
+      "retrievedAt": "2026-12-01T23:53:52.456Z"
+    },
+    {
+      "url": "https://www.consumerfinance.gov/consumer-tools/educator-tools/your-money-your-goals/toolkit/",
+      "sha256": "a5e8af115dfa2be6e2cb3df25156d44732b086407714d54a9f3a882038ba9904",
+      "retrievedAt": "2026-12-01T23:53:52.851Z"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/8-key-terms",
+      "sha256": "6e91e63be7ec8412cb84f3808b3d2dd772a63ef0c49fe7f9524285d694564083",
+      "retrievedAt": "2026-12-01T23:53:53.079Z"
+    },
+    {
+      "url": "https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/analyzing-budgets/",
+      "sha256": "a6e898800bd10e4ec341263e8ad4d04704c8f93c24892eb8c76f29c168f45725",
+      "retrievedAt": "2026-12-01T23:53:53.168Z"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/9-key-terms",
+      "sha256": "f4be1c69a7daf6000c7dd5666aa4b9bd328726bee7209b5ee7f848144601be97",
+      "retrievedAt": "2026-12-01T23:53:53.286Z"
+    },
+    {
+      "url": "https://www.consumerfinance.gov/privacy/website-privacy-policy/",
+      "sha256": "42b39bbf91689b193e2c83dd43af64c7d8d5860ffd738f525a3a5b1928e27e61",
+      "retrievedAt": "2026-12-01T23:53:53.381Z"
+    },
+    {
+      "url": "https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/glossary/",
+      "sha256": "65f1c6534c9d40ec694c04abe9d5d17eacd08a6e2c02aef7ac1d17dbf2f096eb",
+      "retrievedAt": "2026-12-01T23:53:53.389Z"
+    },
+    {
+      "url": "https://www.investor.gov/introduction-investing",
+      "sha256": "88559bde339adae0b2696ae04838b5003b59320f5710b6820089e2dfcf98356c",
+      "retrievedAt": "2026-12-01T23:53:53.819Z"
+    },
+    {
+      "url": "https://consumer.gov/your-money/making-budget",
+      "sha256": "52efc49ac05034d75264eeb3e577b3302f676888260d6d1a0a749f9b146568f5",
+      "retrievedAt": "2026-12-01T23:53:55.446Z"
+    },
+    {
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products",
+      "sha256": "e62395b0b7057103bfcdfcbe758f4a33698cf01d61251fd82802f92571293fe6",
+      "retrievedAt": "2026-12-01T23:53:55.659Z"
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Advanced_JavaScript_objects/Object-oriented_programming",
+      "sha256": "13610c0dc125db520feb05f64427556f36907cb6e187c2c36b48902f40877f5d",
+      "retrievedAt": "2026-12-01T23:53:55.804Z"
+    },
+    {
+      "url": "https://openstax.org/books/college-success/pages/6-1-memory",
+      "sha256": "f08a58653cd95cd6ffec861d90cdd2aeae9f6ce6d90979130fff391442b7c3be",
+      "retrievedAt": "2026-12-01T23:53:56.065Z"
+    },
+    {
+      "url": "https://openstax.org/books/writing-guide/pages/3-2-languages",
+      "error": "404"
+    },
+    {
+      "url": "https://openstax.org/books/chemistry-2e/pages/14-key-terms",
+      "sha256": "f96364ad8f0c808e31880f5ba1e05e3b251a1cd76118c3ab0976da4feec8fab5",
+      "retrievedAt": "2026-12-02T00:19:11.584Z"
+    },
+    {
+      "url": "https://openstax.org/books/college-physics-2e/pages/19-1-electric-potential-energy-potential-difference",
+      "sha256": "d0310688bed62226d9158bf14245a9054cf09f171ee8ff8d49562714433d72d4",
+      "retrievedAt": "2026-12-02T00:19:11.695Z"
+    },
+    {
+      "url": "https://huggingface.co/datasets/allenai/sciq/raw/main/README.md",
+      "sha256": "f16f71b220a0e205672f6f0c8afb40e37f7a158541f759593745fe52162f8ad8",
+      "retrievedAt": "2026-12-01T23:55:39.743Z",
+      "name": "sciq-card"
+    },
+    {
+      "url": "https://datasets-server.huggingface.co/rows?dataset=allenai%2Fsciq&config=default&split=train&offset=0&length=100",
+      "sha256": "557a778a773e3ed5416a882c93adf30b1119d8d88eaf0a344f912573ba2cd39b",
+      "retrievedAt": "2026-12-01T23:55:39.847Z",
+      "name": "sciq-rows"
+    },
+    {
+      "url": "https://huggingface.co/datasets/sadeem-ai/arabic-qna/raw/main/README.md",
+      "sha256": "930b7640d8f4a64c2c69e268db15288b490686da953226df765b2ecefc26fdfa",
+      "retrievedAt": "2026-12-01T23:55:39.993Z",
+      "name": "arabic-card"
+    },
+    {
+      "url": "https://huggingface.co/api/datasets/kiritps/FinQA-30K/tree/main",
+      "sha256": "17c8c3ba359619d306069c6ea196d47cb1d5bc294ea653b1e3d343457c6c1dbc",
+      "retrievedAt": "2026-12-01T23:55:40.163Z",
+      "name": "finqa-tree"
+    },
+    {
+      "url": "https://huggingface.co/datasets/kiritps/FinQA-30K/raw/main/README.md",
+      "error": "401",
+      "name": "finqa-card"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/steestee25/FinGuide_dataset/main/README.md",
+      "sha256": "c7952919e4951e189cd319baa5de8fcad71b3f5cb5b97abcfe5abf2b7bdf72de",
+      "retrievedAt": "2026-12-01T23:55:40.506Z",
+      "name": "finguide-readme"
+    },
+    {
+      "url": "https://www.kaggle.com/api/v1/datasets/list?search=questionanswer%20dataset",
+      "sha256": "b3227179aac1194016fef6fdb36fbbb5983a038e3dbfb24b7e55a663e5e4facb",
+      "retrievedAt": "2026-12-01T23:55:40.896Z",
+      "name": "kaggle-qa-metadata"
+    },
+    {
+      "url": "https://api.github.com/repos/steestee25/FinGuide_dataset/contents",
+      "sha256": "bcc4d5a8e5ec3683fee320c42d6e218223bc0aa9d9e1c28b493ce3d359d2e25a",
+      "retrievedAt": "2026-12-01T23:55:40.948Z",
+      "name": "finguide-tree"
+    },
+    {
+      "url": "https://www.kaggle.com/api/v1/datasets/list?search=finance%20question%20answer",
+      "sha256": "573fbb39333ce18830efe23c593c04eba0acf8cb55bbf9c365641c9ac93003b2",
+      "retrievedAt": "2026-12-01T23:55:40.973Z",
+      "name": "kaggle-finance-metadata"
+    },
+    {
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/2-7-measures-of-the-spread-of-the-data",
+      "title": "OpenStax · Measures of spread",
+      "sha256": "2fbd2a226399a1900cbe912ea134c8ef9f8871c5dc1a7b313d8ac60f6edb848f",
+      "retrievedAt": "2026-12-02T01:24:04.674Z"
+    },
+    {
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/2-5-measures-of-the-center-of-the-data",
+      "title": "OpenStax · Measures of center and weighted means",
+      "sha256": "c1f9ca0c3628e688b1ed55d417cd9a302071a8cef669943dfe176d06f1e13245",
+      "retrievedAt": "2026-12-02T01:24:04.762Z"
+    },
+    {
+      "url": "https://openstax.org/books/prealgebra-2e/pages/6-1-understand-percent",
+      "title": "OpenStax · Percentages",
+      "sha256": "75a4fae55f1b667c6ab98084e7d441548ad90fafbfcfd4d541ef7a7f710bef36",
+      "retrievedAt": "2026-12-02T01:24:04.837Z"
+    },
+    {
+      "url": "https://www.washington.edu/students/gencat/front/Grading_Sys.html",
+      "title": "UW Registrar · GPA formula; project grading examples are configurable",
+      "sha256": "d513e8424f661d3beb7809c888c0aaaab227a14636a19cd391af224637964fec",
+      "retrievedAt": "2026-12-02T01:24:05.726Z"
+    },
+    {
+      "url": "https://openstax.org/books/writing-guide/pages/13-6-spotlight-on-ethical-research",
+      "title": "OpenStax · Ethical research",
+      "sha256": "25164539f3ccaa635b518402732da8695da7b4b020f01e0b751f5fdd6f20f10e",
+      "retrievedAt": "2026-12-02T01:24:05.836Z"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/sql/relational-databases/tables/primary-and-foreign-key-constraints",
+      "title": "Microsoft Learn · Primary and foreign key constraints",
+      "sha256": "20ccb0008aee7723a0cb56dce651d300eefa7d8a8a8240684c666a277298fb93",
+      "retrievedAt": "2026-12-02T01:24:06.733Z"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/sql/relational-databases/performance/joins",
+      "title": "Microsoft Learn · SQL joins",
+      "sha256": "69118ad0db8485c09c8be4526c7e2bb89d0a28b3a29a9b33911e63c4484ed5ba",
+      "retrievedAt": "2026-12-02T01:24:06.912Z"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/sql/relational-databases/security/sql-injection",
+      "title": "Microsoft Learn · SQL injection prevention",
+      "sha256": "b178ce1c44faff0e2e38efba446e2658967d53a243a387ef88b7a7eb7d3d9610",
+      "retrievedAt": "2026-12-02T01:24:06.965Z"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/1-key-terms",
+      "title": "OpenStax · Computer science foundations",
+      "sha256": "248008d2a656b8c60a35e4ed94cf2ecd3dedcd2ebf2ed7abc6ecec8e54008ae4",
+      "retrievedAt": "2026-12-02T01:24:07.055Z"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/7-key-terms",
+      "title": "OpenStax · Software engineering",
+      "sha256": "91d3f42526ba4c257f7fb7a6367bd49bb770ac56c3ae821942d4f6b5a561c11f",
+      "retrievedAt": "2026-12-02T01:24:07.109Z"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/dotnet/core/testing/unit-testing-best-practices",
+      "title": "Microsoft Learn · Unit testing practices",
+      "sha256": "1426077f5219fd255d52fe958d7bd078fc8551b53ef0efd753a0bdad140d5c14",
+      "retrievedAt": "2026-12-02T01:24:07.381Z"
+    },
+    {
+      "url": "https://learnenglish.britishcouncil.org/grammar",
+      "error": "403"
+    },
+    {
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/12-3-the-regression-equation",
+      "title": "OpenStax · Regression and association",
+      "sha256": "fea91674d89a3cc545d792a2330dcd2d219d3bdbf6bb88171e3cac405ef6a9c7",
+      "retrievedAt": "2026-12-02T01:24:07.575Z"
+    },
+    {
+      "url": "https://openstax.org/books/chemistry-2e/pages/1-key-terms",
+      "title": "OpenStax · Units and dimensional analysis",
+      "sha256": "ba07d49ea7ee00b39f6221a20bda91786e24e7aa89d9e7111639c6505c12e5d2",
+      "retrievedAt": "2026-12-02T01:24:07.585Z"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/troubleshoot/windows-client/networking/tcpip-troubleshooting",
+      "error": "404"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/troubleshoot/windows-client/networking/tcp-ip-connectivity-issues-troubleshooting",
+      "title": "Microsoft Learn · TCP/IP connectivity troubleshooting",
+      "sha256": "3a54dbbcee63b678e5f48f2d47349423fce429cc9bc01db86d4a0c27a6ef81b1",
+      "retrievedAt": "2026-12-02T01:24:53.706Z"
+    },
+    {
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/present-continuous",
+      "title": "British Council · Present continuous and its contrasts",
+      "sha256": "79bb862a0ff7beb264fc9632bd70b5f768b9c6541bdd8d5f5cf527b7bb7bc3d1",
+      "retrievedAt": "2026-12-02T01:24:54.093Z"
+    }
+  ],
+  "finalDatabaseMetrics": {
+    "intents": 426,
+    "questions": 697,
+    "responses": 697,
+    "alternatives": 4520,
+    "keywords": 768,
+    "sources": 72,
+    "uniqueExpressions": {
+      "en": 2482,
+      "ar": 2725
+    },
+    "totalUniqueExpressions": 5207,
+    "runtimeCanonicalIntents": 424,
+    "bilingualIntents": 271,
+    "rules": 271,
+    "synonyms": 343
+  }
+}

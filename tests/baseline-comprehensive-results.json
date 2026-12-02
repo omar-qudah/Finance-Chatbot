@@ -1,0 +1,1263 @@
+{
+  "project": "FinanceChatbot",
+  "scenarioCount": 287,
+  "totalTurns": 307,
+  "correctTurns": 215,
+  "accuracyPercent": 70.03,
+  "intentRecognitionAccuracyPercent": 70.36,
+  "knowledgeIntentAccuracyPercent": 66.11,
+  "semanticAnswerChecks": {
+    "correct": 0,
+    "total": 61,
+    "accuracyPercent": 0
+  },
+  "parameterExtraction": {
+    "correct": 0,
+    "total": 12,
+    "accuracyPercent": 0
+  },
+  "calculationAccuracyPercent": 53.66,
+  "calculationCases": 41,
+  "contextAccuracyPercent": 100,
+  "rejectionAccuracyPercent": 100,
+  "inDomainCorrectPercent": 65.54,
+  "inDomainCoveragePercent": 73.41,
+  "fallbackRatePercent": 31.27,
+  "incorrectAcceptedAnswerRatePercent": 6.84,
+  "categories": {
+    "knowledge": {
+      "correct": 119,
+      "total": 180
+    },
+    "rejection": {
+      "correct": 26,
+      "total": 26
+    },
+    "spelling": {
+      "correct": 2,
+      "total": 2
+    },
+    "dialect": {
+      "correct": 1,
+      "total": 1
+    },
+    "comparison": {
+      "correct": 2,
+      "total": 2
+    },
+    "calculation": {
+      "correct": 19,
+      "total": 38
+    },
+    "validation": {
+      "correct": 11,
+      "total": 11
+    },
+    "context": {
+      "correct": 25,
+      "total": 25
+    },
+    "slots": {
+      "correct": 4,
+      "total": 4
+    },
+    "decision": {
+      "correct": 3,
+      "total": 3
+    },
+    "system": {
+      "correct": 3,
+      "total": 3
+    },
+    "guidance": {
+      "correct": 0,
+      "total": 12
+    }
+  },
+  "latencyMs": {
+    "average": 55.25827361563517,
+    "median": 52.8081,
+    "p95": 130.6813,
+    "batchWallAverageIncludingGraphLoad": 58.390144625407174
+  },
+  "fixtureSha256": "5518d7e779d661908cbc13df67f1a5e07f74ed4c3d3e7e43f5a9ae41db8aa778",
+  "intentLabelEquivalence": "Case, diacritics and punctuation normalized consistently; no semantic label remapping.",
+  "evaluatedAt": "2026-12-02T00:38:25.620Z",
+  "limitations": "Comprehensive authored regression evaluation. Question texts were prepared before this upgrade. Semantic and purpose annotations were reviewed during development; the unchanged previous production engine was re-evaluated with these same final expectations. Expected labels/values never enter runtime matching. Used for debugging, not an external blind benchmark.",
+  "failures": [
+    {
+      "scenario": "evaluation-concept-1-en",
+      "text": "How can I save money",
+      "expected": "monthly saving plan",
+      "actual": "Savings",
+      "method": "weighted-keyword",
+      "confidence": 1,
+      "answer": "Money you have set aside in a secure place, such as in a bank account, that you can use for future emergencies or to make specific purchases.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-en-0",
+      "text": "Could you clarify personal finance",
+      "expected": "personal finance",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-ar-0",
+      "text": "فهمني فكرة التمويل الشخصي",
+      "expected": "personal finance",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-en-1",
+      "text": "I would like to understand monthly saving plan",
+      "expected": "monthly saving plan",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-ar-1",
+      "text": "احكيلي عن خطة الادخار الشهري",
+      "expected": "monthly saving plan",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-en-2",
+      "text": "What does expense management mean",
+      "expected": "expense management",
+      "actual": "expenses",
+      "method": "weighted-keyword",
+      "confidence": 0.812,
+      "answer": "Costs associated with providing goods or services",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-ar-2",
+      "text": "بدي افهم إدارة المصروفات",
+      "expected": "expense management",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-en-3",
+      "text": "Please introduce saving versus investing",
+      "expected": "saving versus investing",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-ar-3",
+      "text": "شو المقصود بالادخار مقابل الاستثمار",
+      "expected": "saving versus investing",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-en-4",
+      "text": "Give a concise explanation of monthly budget planning",
+      "expected": "monthly budget planning",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-ar-4",
+      "text": "ممكن شرح تخطيط الميزانية الشهرية",
+      "expected": "monthly budget planning",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-en-5",
+      "text": "Could you clarify 50/30/20 budgeting",
+      "expected": "50/30/20 budgeting",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-ar-5",
+      "text": "فهمني فكرة ميزانية 50/30/20",
+      "expected": "50/30/20 budgeting",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-en-6",
+      "text": "I would like to understand inflation impact on savings",
+      "expected": "inflation impact on savings",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-ar-6",
+      "text": "احكيلي عن أثر التضخم على المدخرات",
+      "expected": "inflation impact on savings",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-en-7",
+      "text": "What does debt repayment strategies mean",
+      "expected": "debt repayment strategies",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-ar-7",
+      "text": "بدي افهم استراتيجيات سداد الديون",
+      "expected": "debt repayment strategies",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-en-8",
+      "text": "Please introduce stocks versus bonds",
+      "expected": "stocks versus bonds",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-ar-8",
+      "text": "شو المقصود بالأسهم مقابل السندات",
+      "expected": "stocks versus bonds",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-en-9",
+      "text": "Give a concise explanation of financial independence",
+      "expected": "financial independence",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-ar-9",
+      "text": "ممكن شرح الاستقلال المالي",
+      "expected": "financial independence",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-en-10",
+      "text": "Could you clarify financial goal planning",
+      "expected": "financial goal planning",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-ar-10",
+      "text": "فهمني فكرة تخطيط الأهداف المالية",
+      "expected": "financial goal planning",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-en-11",
+      "text": "I would like to understand risk tolerance",
+      "expected": "risk tolerance",
+      "actual": "Risk",
+      "method": "weighted-keyword",
+      "confidence": 0.808,
+      "answer": "Exposure to danger, harm, or loss.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "extended-ar-11",
+      "text": "احكيلي عن تحمل المخاطر",
+      "expected": "risk tolerance",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-en-12",
+      "text": "What does mortgage basics mean",
+      "expected": "mortgage basics",
+      "actual": "Mortgage",
+      "method": "weighted-keyword",
+      "confidence": 1,
+      "answer": "Mortgage loans are used to buy a home or to borrow money against the value of a home you already own.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "extended-ar-12",
+      "text": "بدي افهم أساسيات الرهن العقاري",
+      "expected": "mortgage basics",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-en-13",
+      "text": "Please introduce bank fee comparison",
+      "expected": "bank fee comparison",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-ar-13",
+      "text": "شو المقصود بمقارنة الرسوم البنكية",
+      "expected": "bank fee comparison",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-en-14",
+      "text": "Give a concise explanation of credit card repayment",
+      "expected": "credit card repayment",
+      "actual": "Credit card",
+      "method": "weighted-keyword",
+      "confidence": 0.818,
+      "answer": "An open-ended loan that allows you to borrow money up to a certain limit and carry over an unpaid balance from month to month. There is no fixed time to repay the loan as long as you make the minimum payment due each month. You pay interest on any outstanding credit card loan balance.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "extended-ar-14",
+      "text": "ممكن شرح سداد بطاقة الائتمان",
+      "expected": "credit card repayment",
+      "actual": "Credit card",
+      "method": "weighted-keyword",
+      "confidence": 0.818,
+      "answer": "وسيلة اقتراض ضمن حد ائتماني مع التزام بالسداد وفق شروط العقد، وقد تترتب فوائد ورسوم على الرصيد.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-en-15",
+      "text": "Could you clarify cash flow planning",
+      "expected": "cash flow planning",
+      "actual": "cash flow",
+      "method": "weighted-keyword",
+      "confidence": 0.873,
+      "answer": "The amount of cash actually flowing into and out of a business, as opposed to income (which is based on accounting rules, accruals, and reports)",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-ar-15",
+      "text": "فهمني فكرة تخطيط التدفق النقدي",
+      "expected": "cash flow planning",
+      "actual": "cash flow",
+      "method": "weighted-keyword",
+      "confidence": 0.865,
+      "answer": "حركة دخول النقد وخروجه؛ يختلف عن الربح المحاسبي.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-en-16",
+      "text": "I would like to understand irregular income budgeting",
+      "expected": "irregular income budgeting",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-ar-16",
+      "text": "احكيلي عن ميزانية الدخل غير المنتظم",
+      "expected": "irregular income budgeting",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-en-17",
+      "text": "What does needs versus wants mean",
+      "expected": "needs versus wants",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-ar-17",
+      "text": "بدي افهم الاحتياجات مقابل الرغبات",
+      "expected": "needs versus wants",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-en-18",
+      "text": "Please introduce automatic saving",
+      "expected": "automatic saving",
+      "actual": "automatic savings",
+      "method": "weighted-keyword",
+      "confidence": 0.873,
+      "answer": "A recurring transfer can make saving consistent. Choose timing and amounts that fit cash flow and check balances to avoid overdrafts.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "extended-ar-18",
+      "text": "شو المقصود بالادخار التلقائي",
+      "expected": "automatic saving",
+      "actual": "automatic savings",
+      "method": "weighted-keyword",
+      "confidence": 1,
+      "answer": "قد يجعل التحويل الدوري الادخار أكثر انتظاماً؛ اختر توقيتاً ومبلغاً يناسبان التدفقات النقدية وراقب الرصيد لتجنب السحب على المكشوف.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "extended-en-19",
+      "text": "Give a concise explanation of emergency fund planning",
+      "expected": "emergency fund planning",
+      "actual": "emergency fund",
+      "method": "weighted-keyword",
+      "confidence": 0.828,
+      "answer": "A cash reserve for unplanned expenses or financial shocks. The appropriate amount depends on circumstances; even small regular contributions can build a buffer.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-ar-19",
+      "text": "ممكن شرح تخطيط صندوق الطوارئ",
+      "expected": "emergency fund planning",
+      "actual": "emergency fund",
+      "method": "weighted-keyword",
+      "confidence": 0.824,
+      "answer": "احتياطي نقدي للنفقات غير المتوقعة أو الصدمات المالية. يختلف حجمه المناسب حسب الظروف ويمكن للمساهمات الصغيرة المنتظمة بناء احتياطي.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-en-20",
+      "text": "Could you clarify debt avalanche",
+      "expected": "debt avalanche",
+      "actual": "Debt",
+      "method": "weighted-keyword",
+      "confidence": 0.812,
+      "answer": "Money you owe another person or a business.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-ar-20",
+      "text": "فهمني فكرة طريقة الانهيار لسداد الدين",
+      "expected": "debt avalanche",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-en-21",
+      "text": "I would like to understand debt snowball",
+      "expected": "debt snowball",
+      "actual": "Debt",
+      "method": "weighted-keyword",
+      "confidence": 0.812,
+      "answer": "Money you owe another person or a business.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-ar-21",
+      "text": "احكيلي عن طريقة كرة الثلج لسداد الدين",
+      "expected": "debt snowball",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-en-22",
+      "text": "What does investment fees mean",
+      "expected": "investment fees",
+      "actual": "investment",
+      "method": "weighted-keyword",
+      "confidence": 0.822,
+      "answer": "An asset or item acquired with the goal of generating financial gain through increased income or appreciation in value",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-ar-22",
+      "text": "بدي افهم رسوم الاستثمار",
+      "expected": "investment fees",
+      "actual": "investment",
+      "method": "weighted-keyword",
+      "confidence": 0.847,
+      "answer": "تخصيص موارد اليوم أملاً في منافع مستقبلية مع تحمل مخاطر؛ لا يضمن ربحاً.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-en-23",
+      "text": "Please introduce investment time horizon",
+      "expected": "investment time horizon",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-ar-23",
+      "text": "شو المقصود بالأفق الزمني للاستثمار",
+      "expected": "investment time horizon",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-en-24",
+      "text": "Give a concise explanation of real versus nominal return",
+      "expected": "real versus nominal return",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-ar-24",
+      "text": "ممكن شرح العائد الحقيقي مقابل الاسمي",
+      "expected": "real versus nominal return",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-en-25",
+      "text": "Could you clarify liquidity risk",
+      "expected": "liquidity risk",
+      "actual": "system.clarification",
+      "method": "ambiguous",
+      "confidence": 0,
+      "answer": "Several topics fit part of your question. Please choose the intended topic or add a distinguishing detail.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-ar-25",
+      "text": "فهمني فكرة مخاطر السيولة",
+      "expected": "liquidity risk",
+      "actual": "liquidity",
+      "method": "weighted-keyword",
+      "confidence": 0.832,
+      "answer": "مدى سهولة تحويل أصل إلى نقد بسرعة دون خسارة كبيرة في قيمته.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "extended-en-26",
+      "text": "I would like to understand credit utilization",
+      "expected": "credit utilization",
+      "actual": "credit",
+      "method": "weighted-keyword",
+      "confidence": 0.814,
+      "answer": "A record of financial information on the right side of an account",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-ar-26",
+      "text": "احكيلي عن استخدام الحد الائتماني",
+      "expected": "credit utilization",
+      "actual": "Credit limit",
+      "method": "weighted-keyword",
+      "confidence": 0.878,
+      "answer": "أقصى مبلغ ائتمان يتيحه المقرض وفق الاتفاق؛ لا يعني أنه مبلغ مناسب لإنفاقه كاملاً.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-en-27",
+      "text": "What does identity theft prevention mean",
+      "expected": "identity theft prevention",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-ar-27",
+      "text": "بدي افهم الوقاية من سرقة الهوية",
+      "expected": "identity theft prevention",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-en-28",
+      "text": "Please introduce mortgage down payment",
+      "expected": "mortgage down payment",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-ar-28",
+      "text": "شو المقصود بالدفعة الأولى للرهن",
+      "expected": "mortgage down payment",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-en-29",
+      "text": "Give a concise explanation of compound growth assumptions",
+      "expected": "compound growth assumptions",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-ar-29",
+      "text": "ممكن شرح افتراضات النمو المركب",
+      "expected": "compound growth assumptions",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "mandatory-0",
+      "text": "What is personal finance?",
+      "expected": "personal finance",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "mandatory-1",
+      "text": "How can I save money every month?",
+      "expected": "monthly saving plan",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "mandatory-2",
+      "text": "How can I manage my monthly expenses?",
+      "expected": "expense management",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "mandatory-3",
+      "text": "What is the difference between saving and investing?",
+      "expected": "saving versus investing",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "mandatory-4",
+      "text": "How can I create a monthly budget?",
+      "expected": "monthly budget planning",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "mandatory-5",
+      "text": "What is the 50/30/20 budgeting rule?",
+      "expected": "50/30/20 budgeting",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "mandatory-6",
+      "text": "What is inflation, and how does it affect my savings?",
+      "expected": "inflation impact on savings",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "mandatory-7",
+      "text": "How can I pay off my debts faster?",
+      "expected": "debt repayment strategies",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "mandatory-8",
+      "text": "What is the difference between stocks and bonds?",
+      "expected": "stocks versus bonds",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "mandatory-9",
+      "text": "My monthly salary is $1,000. How should I budget it?",
+      "expected": "calc.budget_allocation",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": [
+        "numeric mismatch"
+      ]
+    },
+    {
+      "scenario": "mandatory-10",
+      "text": "Calculate simple interest on $5,000 at 4% for 3 years.",
+      "expected": "calc.simple_interest",
+      "actual": "calc.simple_interest",
+      "method": "slot-filling",
+      "confidence": 1,
+      "answer": "What is the principal amount? Give a number using the stated unit.",
+      "values": null,
+      "notes": [
+        "numeric mismatch",
+        "parameter extraction mismatch"
+      ]
+    },
+    {
+      "scenario": "mandatory-11",
+      "text": "If I save $200 every month, how much will I have after two years?",
+      "expected": "calc.monthly_savings",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": [
+        "numeric mismatch"
+      ]
+    },
+    {
+      "scenario": "mandatory-12",
+      "text": "كيف أدخر المال؟",
+      "expected": "monthly saving plan",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "mandatory-13",
+      "text": "كيف أوفر مصاري؟",
+      "expected": "monthly saving plan",
+      "actual": "Savings",
+      "method": "weighted-keyword",
+      "confidence": 1,
+      "answer": "أموال تحتفظ بها بدلاً من إنفاقها حالياً، ويمكن تخصيصها للطوارئ أو لأهداف مستقبلية.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "mandatory-14",
+      "text": "كيف أعمل ميزانية شهرية؟",
+      "expected": "monthly budget planning",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "new-calc-0",
+      "text": "calculate monthly savings monthly 150 for 24 months",
+      "expected": "calc.monthly_savings",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": [
+        "numeric mismatch",
+        "parameter extraction mismatch"
+      ]
+    },
+    {
+      "scenario": "new-calc-1",
+      "text": "احسب الادخار الشهري شهريا ١٠٠ لمدة ١٢ شهر",
+      "expected": "calc.monthly_savings",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": [
+        "numeric mismatch",
+        "parameter extraction mismatch"
+      ]
+    },
+    {
+      "scenario": "new-calc-2",
+      "text": "calculate 50/30/20 budget income 1200",
+      "expected": "calc.budget_allocation",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": [
+        "numeric mismatch",
+        "parameter extraction mismatch"
+      ]
+    },
+    {
+      "scenario": "new-calc-3",
+      "text": "وزع راتبي ٨٠٠ بقاعدة ٥٠/٣٠/٢٠",
+      "expected": "calc.budget_allocation",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": [
+        "numeric mismatch",
+        "parameter extraction mismatch"
+      ]
+    },
+    {
+      "scenario": "new-calc-4",
+      "text": "calculate inflation impact amount 1000 inflation 5% for 2 years",
+      "expected": "calc.inflation",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": [
+        "numeric mismatch",
+        "parameter extraction mismatch"
+      ]
+    },
+    {
+      "scenario": "new-calc-5",
+      "text": "احسب أثر التضخم مبلغ ١٠٠٠ تضخم ١٠% لمدة ٢ سنوات",
+      "expected": "calc.inflation",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": [
+        "numeric mismatch",
+        "parameter extraction mismatch"
+      ]
+    },
+    {
+      "scenario": "new-calc-6",
+      "text": "calculate debt repayment balance 1000 rate 0% payment 100",
+      "expected": "calc.debt_repayment",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": [
+        "numeric mismatch",
+        "parameter extraction mismatch"
+      ]
+    },
+    {
+      "scenario": "new-calc-7",
+      "text": "احسب سداد الدين رصيد ٢٠٠٠ معدل ٠% دفعة ٢٠٠",
+      "expected": "calc.debt_repayment",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": [
+        "numeric mismatch",
+        "parameter extraction mismatch"
+      ]
+    },
+    {
+      "scenario": "new-calc-8",
+      "text": "calculate investment growth principal 1000 rate 0% monthly 100 for 12 months",
+      "expected": "calc.investment_growth",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": [
+        "numeric mismatch",
+        "parameter extraction mismatch"
+      ]
+    },
+    {
+      "scenario": "new-calc-9",
+      "text": "calculate percentage 15% of 80",
+      "expected": "calc.percentage",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": [
+        "numeric mismatch"
+      ]
+    },
+    {
+      "scenario": "new-calc-10",
+      "text": "calculate monthly savings monthly 20 for 2 years",
+      "expected": "calc.monthly_savings",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": [
+        "numeric mismatch",
+        "parameter extraction mismatch"
+      ]
+    },
+    {
+      "scenario": "new-calc-11",
+      "text": "calculate budget allocation income 0",
+      "expected": "calc.budget_allocation",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": [
+        "numeric mismatch"
+      ]
+    },
+    {
+      "scenario": "new-calc-12",
+      "text": "calculate inflation impact amount 500 inflation 0% for 3 years",
+      "expected": "calc.inflation",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": [
+        "numeric mismatch",
+        "parameter extraction mismatch"
+      ]
+    },
+    {
+      "scenario": "new-calc-13",
+      "text": "calculate debt repayment balance 950 rate 0% payment 100",
+      "expected": "calc.debt_repayment",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": [
+        "numeric mismatch"
+      ]
+    },
+    {
+      "scenario": "new-calc-14",
+      "text": "calculate investment growth principal 0 rate 0% monthly 50 for 10 months",
+      "expected": "calc.investment_growth",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": [
+        "numeric mismatch"
+      ]
+    },
+    {
+      "scenario": "new-calc-15",
+      "text": "calculate percentage 12.5% of 400",
+      "expected": "calc.percentage",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": [
+        "numeric mismatch"
+      ]
+    }
+  ],
+  "controlCodeCommit": "2d3bce1b062126a41104b627914b8a0dc724a671",
+  "controlDescription": "Unchanged previous production engine and v5 corpus on the second PC; matching data matched the original-PC before snapshot. Accuracy comparison uses identical final fixture and scoring. Timing is not a controlled hardware comparison."
+}

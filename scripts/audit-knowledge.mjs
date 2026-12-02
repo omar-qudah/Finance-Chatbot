@@ -6,7 +6,7 @@ const sources=new Set(data.sources.map(s=>s.url));assert.equal(sources.size,data
 for(const source of data.sources){assert.ok(source.url.startsWith('https://'));assert.ok(source.license&&source.attribution&&source.verifiedOn);}
 for(const e of data.entries){assert.ok(sources.has(e.sourceUrl));assert.ok(e.answer.trim().length>15);assert.ok(['ar','en'].includes(e.language));assert.ok(e.term&&e.question);}
 const keys=new Set();for(const r of data.rules){assert.ok(!keys.has(r.key),'unique rule key');keys.add(r.key);assert.ok(['knowledge','calculation','decision'].includes(r.kind));}
-assert.ok(manifest.finalDatabaseMetrics.bilingualIntents>=150);assert.ok(manifest.finalDatabaseMetrics.totalUniqueExpressions>=1500);
+assert.ok(manifest.finalDatabaseMetrics.runtimeCanonicalIntents>=300);assert.ok(manifest.finalDatabaseMetrics.totalUniqueExpressions>=5000);
 const counts=manifest.finalDatabaseMetrics.uniqueExpressions,total=counts.en+counts.ar;assert.ok(Math.min(counts.en,counts.ar)/total>=.4);
-for(const file of ['evaluation','holdout']){const report=read('tests/'+file+'-results.json');const hash=crypto.createHash('sha256').update(fs.readFileSync(new URL('tests/'+file+'.json',root))).digest('hex');assert.equal(hash,report.fixtureSha256);}
+for(const file of ['evaluation','holdout','comprehensive','challenge','safety']){const report=read('tests/'+file+'-results.json');const hash=crypto.createHash('sha256').update(fs.readFileSync(new URL('tests/'+file+'.json',root))).digest('hex');assert.equal(hash,report.fixtureSha256);}
 console.log(JSON.stringify({status:'PASS',version:data.version,metrics:manifest.finalDatabaseMetrics,ruleCount:keys.size,synonymCount:Object.keys(data.synonyms).length},null,2));

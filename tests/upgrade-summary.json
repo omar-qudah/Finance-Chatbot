@@ -1,0 +1,64 @@
+{
+  "project": "FinanceChatbot",
+  "verifiedAt": "2026-12-02T01:50:29.549Z",
+  "before": {
+    "intents": 370,
+    "questions": 585,
+    "responses": 585,
+    "alternatives": 3773,
+    "keywords": 662,
+    "sources": 69,
+    "uniqueExpressions": {
+      "en": 2076,
+      "ar": 2273
+    },
+    "totalUniqueExpressions": 4349
+  },
+  "after": {
+    "intents": 426,
+    "questions": 697,
+    "responses": 697,
+    "alternatives": 4520,
+    "keywords": 768,
+    "sources": 72,
+    "uniqueExpressions": {
+      "en": 2482,
+      "ar": 2725
+    },
+    "totalUniqueExpressions": 5207,
+    "runtimeCanonicalIntents": 424,
+    "bilingualIntents": 271,
+    "rules": 271,
+    "synonyms": 343
+  },
+  "addedQuestions": 112,
+  "addedAnswers": 112,
+  "addedAlternatives": 747,
+  "originalRowsPreserved": 6052,
+  "uniqueEvaluationQuestions": 341,
+  "totalEvaluationTurns": 380,
+  "baselineAccuracyPercent": 70.03,
+  "finalAccuracyPercent": 100,
+  "firstPassAdditionalAccuracyPercent": 90.48,
+  "firstPassAdditionalInDomainPercent": 90.74,
+  "calculationChecks": 63,
+  "allSupportedCalculationChecksPassed": true,
+  "httpResponseTime": {
+    "sampleCount": 18,
+    "averageMs": 641.8791333333334,
+    "medianMs": 557.0411000000004,
+    "p95Ms": 1187.1380000000001,
+    "scope": "Sequential public /api/chat HTTP requests including SQL graph loading, matching, context and history persistence; local test runner. First request included.",
+    "measuredAt": "2026-12-02T01:49:17.562Z",
+    "allRequestsSucceeded": true
+  },
+  "limitations": [
+    "Authored test sets; no independent human semantic grading or external blind benchmark.",
+    "First-pass challenge results were preserved; the challenge was subsequently used for general fixes and final results are regression.",
+    "Coverage is finite; specialist legacy intents may remain English-only.",
+    "Grading scales are configurable examples, not universal university policies.",
+    "Financial calculations are educational fixed-assumption models, not live data or personalized recommendations.",
+    "Use explicit numeric fields and supported units; arbitrary natural-language number phrasing is not guaranteed.",
+    "Mixed geometry units are rejected rather than silently combined; no FX conversion is performed."
+  ]
+}

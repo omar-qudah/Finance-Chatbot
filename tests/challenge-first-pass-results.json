@@ -1,0 +1,129 @@
+{
+  "project": "FinanceChatbot",
+  "scenarioCount": 47,
+  "totalTurns": 63,
+  "correctTurns": 57,
+  "accuracyPercent": 90.48,
+  "intentRecognitionAccuracyPercent": 90.48,
+  "knowledgeIntentAccuracyPercent": 68.75,
+  "semanticAnswerChecks": {
+    "correct": 0,
+    "total": 0,
+    "accuracyPercent": null
+  },
+  "parameterExtraction": {
+    "correct": 14,
+    "total": 14,
+    "accuracyPercent": 100
+  },
+  "calculationAccuracyPercent": 100,
+  "calculationCases": 14,
+  "contextAccuracyPercent": 100,
+  "rejectionAccuracyPercent": 88.89,
+  "inDomainCorrectPercent": 90.74,
+  "inDomainCoveragePercent": 92.59,
+  "fallbackRatePercent": 19.05,
+  "incorrectAcceptedAnswerRatePercent": 3.17,
+  "categories": {
+    "knowledge": {
+      "correct": 11,
+      "total": 16
+    },
+    "calculation": {
+      "correct": 14,
+      "total": 14
+    },
+    "validation": {
+      "correct": 6,
+      "total": 6
+    },
+    "context": {
+      "correct": 24,
+      "total": 24
+    },
+    "rejection": {
+      "correct": 2,
+      "total": 3
+    }
+  },
+  "latencyMs": {
+    "average": 208.14457619047622,
+    "median": 57.8823,
+    "p95": 603.2309,
+    "batchWallAverageIncludingGraphLoad": 242.8141761904762
+  },
+  "fixtureSha256": "133ec3c1f6454676f85485b62813047006812c4a39cb122dca1897f72cc55f63",
+  "intentLabelEquivalence": "Case, diacritics and punctuation normalized consistently; no semantic label remapping.",
+  "evaluatedAt": "2026-12-02T00:27:11.985Z",
+  "limitations": "Additional authored challenge set, prepared after the comprehensive fixes and frozen before its first run. No fixture text is imported into the knowledge base. Numeric oracles use direct arithmetic or iterative balance simulation. If this set is used for fixes, it must be reported as regression rather than blind evaluation.",
+  "failures": [
+    {
+      "scenario": "concept-1-en",
+      "text": "How do I compare bank fees",
+      "expected": "bank fee comparison",
+      "actual": "bank service fee",
+      "method": "weighted-keyword/comparison",
+      "confidence": 0.91,
+      "answer": "Fee often charged by a bank each month for management of the bank account",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "concept-1-ar",
+      "text": "كيف اقارن الرسوم البنكية",
+      "expected": "bank fee comparison",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "concept-2-en",
+      "text": "What is the difference between gross and net income",
+      "expected": "gross versus net income",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "concept-2-ar",
+      "text": "شو الفرق بين الدخل الإجمالي والصافي",
+      "expected": "gross versus net income",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "concept-6-ar",
+      "text": "كيف احمي الوصول لحسابي",
+      "expected": "safe account access",
+      "actual": "system.unknown",
+      "method": "fallback",
+      "confidence": 0,
+      "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "multiple-1",
+      "text": "Explain budget; explain bonds",
+      "expected": "system.multiple_intents",
+      "actual": "budget",
+      "method": "weighted-keyword/explanation",
+      "confidence": 0.838,
+      "answer": "A plan comparing income with expenses and savings over a period. Use actual records, include irregular costs, and revise the plan as circumstances change.",
+      "values": null,
+      "notes": [
+        "unsafe acceptance"
+      ]
+    }
+  ]
+}

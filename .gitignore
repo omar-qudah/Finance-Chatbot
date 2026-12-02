@@ -10,3 +10,12 @@ obj/
 secrets.json
 admin-password.txt
 TestResults/
+
+.packages/
+*.bak
+*.mdf
+*.ldf
+*.bundle
+*.pfx
+*.key
+*.pem

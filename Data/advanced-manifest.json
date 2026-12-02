@@ -1,14 +1,14 @@
 {
   "generatedOn": "2026-12-02",
-  "bilingualCoreIntents": 205,
+  "bilingualCoreIntents": 271,
   "uniqueExpressions": {
-    "en": 2062,
-    "ar": 2264
+    "en": 2482,
+    "ar": 2725
   },
-  "totalExpressions": 4326,
-  "sourceCount": 69,
+  "totalExpressions": 5207,
+  "sourceCount": 72,
   "newRuntimeRules": 7,
-  "advancedSha256": "513cbfdb4c31ad2ed053088d7411c2363dba0a44e88622299e47c48f0ce6b792",
+  "advancedSha256": "90fe3a323dd1e25e1a884915adac769252ab3031e7bf69c334a77bbe25f9893a",
   "evidence": [
     {
       "url": "https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/glossary/",
@@ -112,15 +112,21 @@
     }
   ],
   "finalDatabaseMetrics": {
-    "intents": 370,
-    "bilingualIntents": 215,
-    "questions": 585,
+    "intents": 426,
+    "questions": 697,
+    "responses": 697,
+    "alternatives": 4520,
+    "keywords": 768,
+    "sources": 72,
     "uniqueExpressions": {
-      "en": 2076,
-      "ar": 2273
+      "en": 2482,
+      "ar": 2725
     },
-    "totalUniqueExpressions": 4349,
-    "sources": 69
+    "totalUniqueExpressions": 5207,
+    "runtimeCanonicalIntents": 424,
+    "bilingualIntents": 271,
+    "rules": 271,
+    "synonyms": 343
   },
-  "version": "advanced-v5-2026-12-02"
+  "version": "comprehensive-v9-2026-12-02"
 }

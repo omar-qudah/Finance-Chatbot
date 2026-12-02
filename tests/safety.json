@@ -1,0 +1,156 @@
+{
+  "description": "Targeted numeric token, punctuation, diacritic, currency, unit and unsupported-syntax regression tests. No test questions are imported into the knowledge base.",
+  "scenarios": [
+    {
+      "id": "safety-0",
+      "kind": "calculation",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Calculate simple interest on $5,000 at 4% for 3 years.",
+          "expected": "calc.simple_interest",
+          "values": {
+            "interest": 600,
+            "total": 5600
+          },
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "safety-1",
+      "kind": "calculation",
+      "language": "en",
+      "turns": [
+        {
+          "text": "My monthly salary is $1,000. How should I budget it?",
+          "expected": "calc.budget_allocation",
+          "values": {
+            "needs": 500,
+            "wants": 300,
+            "savings": 200
+          },
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "safety-2",
+      "kind": "calculation",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Calculate simple interest on $5000 at 4% for a year.",
+          "expected": "calc.simple_interest",
+          "values": {
+            "interest": 200,
+            "total": 5200
+          },
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "safety-3",
+      "kind": "calculation",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "اِحْسِب فَائِدَة بَسِيطَة مَبْلَغ ١٠٠٠ بنسبة ٥% لمدة سَنَة",
+          "expected": "calc.simple_interest",
+          "values": {
+            "interest": 50,
+            "total": 1050
+          },
+          "language": "ar"
+        }
+      ]
+    },
+    {
+      "id": "safety-4",
+      "kind": "calculation",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Calculate simple interest on $5,000 at ٤% for ٣ years.",
+          "expected": "calc.simple_interest",
+          "values": {
+            "interest": 600,
+            "total": 5600
+          },
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "safety-5",
+      "kind": "calculation",
+      "language": "en",
+      "turns": [
+        {
+          "text": "calculate monthly savings monthly 100 for a year.",
+          "expected": "calc.monthly_savings",
+          "values": {
+            "total": 1200
+          },
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "safety-6",
+      "kind": "calculation",
+      "language": "en",
+      "turns": [
+        {
+          "text": "calculate debt repayment balance 1000 rate 0% payment 100.",
+          "expected": "calc.debt_repayment",
+          "values": {
+            "months": 10
+          },
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "safety-7",
+      "kind": "validation",
+      "language": "en",
+      "turns": [
+        {
+          "text": "calculate simple interest principal 5k rate 5% for 2 years",
+          "expected": "calc.simple_interest",
+          "noValues": true,
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "unsupported-spoken-scale",
+      "kind": "validation",
+      "language": "en",
+      "turns": [
+        {
+          "text": "calculate simple interest principal one million rate 5% for 2 years",
+          "expected": "system.clarification",
+          "reject": true
+        }
+      ]
+    },
+    {
+      "id": "quarterly",
+      "kind": "calculation",
+      "language": "en",
+      "turns": [
+        {
+          "text": "calculate compound interest principal 1000 rate 4% compounded quarterly for 2 years",
+          "expected": "calc.compound_interest",
+          "values": {
+            "total": 1082.8567056280801,
+            "periods": 4
+          }
+        }
+      ]
+    }
+  ]
+}

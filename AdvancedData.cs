@@ -9,7 +9,7 @@ public class AdvancedFile { public string Version {get;set;}=""; public List<Dat
 public class ImportRule { public string Key {get;set;}=""; public string Term {get;set;}=""; public string Kind {get;set;}="knowledge"; public JsonElement Definition {get;set;} }
 
 public static class AdvancedImport {
- public static async Task Run(BotDb db,string root) {
+ public static async Task Run(BotDb db,string root,string? importFile=null) {
   // Additive, idempotent schema upgrade. Existing rows and identifiers remain intact.
   await db.Database.ExecuteSqlRawAsync("""
    IF OBJECT_ID(N'dbo.RuleDefinitions',N'U') IS NULL BEGIN CREATE TABLE dbo.RuleDefinitions(Id int IDENTITY PRIMARY KEY,[Key] nvarchar(180) NOT NULL,IntentId int NOT NULL,Kind nvarchar(30) NOT NULL,Json nvarchar(max) NOT NULL,Enabled bit NOT NULL); CREATE UNIQUE INDEX IX_RuleDefinitions_Key ON dbo.RuleDefinitions([Key]); CREATE INDEX IX_RuleDefinitions_IntentId ON dbo.RuleDefinitions(IntentId); ALTER TABLE dbo.RuleDefinitions ADD CONSTRAINT FK_RuleDefinitions_Intents FOREIGN KEY(IntentId) REFERENCES dbo.Intents(Id); END;
@@ -17,8 +17,11 @@ public static class AdvancedImport {
    IF OBJECT_ID(N'dbo.ConversationStates',N'U') IS NULL BEGIN CREATE TABLE dbo.ConversationStates(ChatSessionId uniqueidentifier PRIMARY KEY,Json nvarchar(max) NOT NULL,UpdatedAt datetime2 NOT NULL); ALTER TABLE dbo.ConversationStates ADD CONSTRAINT FK_ConversationStates_Sessions FOREIGN KEY(ChatSessionId) REFERENCES dbo.ChatSessions(Id) ON DELETE CASCADE; END;
    IF OBJECT_ID(N'dbo.KnowledgeImports',N'U') IS NULL CREATE TABLE dbo.KnowledgeImports(Version nvarchar(100) PRIMARY KEY,AppliedAt datetime2 NOT NULL,AddedQuestions int NOT NULL,AddedAlternatives int NOT NULL);
    """);
-  var path=Path.Combine(root,"Data","advanced-knowledge.json"); if(!File.Exists(path))return;
+  var path=importFile==null?Path.Combine(root,"Data","advanced-knowledge.json"):Path.GetFullPath(importFile); if(!File.Exists(path)){if(importFile!=null)throw new FileNotFoundException("Import file not found.",path);return;}
   var data=JsonSerializer.Deserialize<AdvancedFile>(await File.ReadAllTextAsync(path),new JsonSerializerOptions{PropertyNameCaseInsensitive=true})!;
+  if(string.IsNullOrWhiteSpace(data.Version)||data.Version.Length>100)throw new InvalidDataException("A unique import version of at most 100 characters is required.");
+  if(data.Sources.Any(s=>!Uri.TryCreate(s.Url,UriKind.Absolute,out var uri)||uri.Scheme!="https"||string.IsNullOrWhiteSpace(s.License)||string.IsNullOrWhiteSpace(s.Attribution)))throw new InvalidDataException("Sources require HTTPS URLs, licensing and attribution.");
+  if(data.Rules.Any(r=>r.Kind is not("knowledge" or "calculation" or "decision")||r.Key.Length is <1 or >180))throw new InvalidDataException("Invalid rule kind or key.");
   if(await db.Set<KnowledgeImport>().AnyAsync(x=>x.Version==data.Version))return;
   await using var tx=await db.Database.BeginTransactionAsync();
   var sources=(await db.DataSources.ToListAsync()).ToDictionary(s=>s.Url); foreach(var s in data.Sources)if(!sources.ContainsKey(s.Url)){sources[s.Url]=s;db.DataSources.Add(s);}

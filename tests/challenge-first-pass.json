@@ -1,0 +1,740 @@
+{
+  "description": "Additional authored challenge set, prepared after the comprehensive fixes and frozen before its first run. No fixture text is imported into the knowledge base. Numeric oracles use direct arithmetic or iterative balance simulation. If this set is used for fixes, it must be reported as regression rather than blind evaluation.",
+  "scenarios": [
+    {
+      "id": "concept-0-en",
+      "kind": "knowledge",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Explain the risks of debt consolidation",
+          "expected": "debt consolidation risks"
+        }
+      ]
+    },
+    {
+      "id": "concept-0-ar",
+      "kind": "knowledge",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "شو مخاطر توحيد الديون",
+          "expected": "debt consolidation risks"
+        }
+      ]
+    },
+    {
+      "id": "concept-1-en",
+      "kind": "knowledge",
+      "language": "en",
+      "turns": [
+        {
+          "text": "How do I compare bank fees",
+          "expected": "bank fee comparison"
+        }
+      ]
+    },
+    {
+      "id": "concept-1-ar",
+      "kind": "knowledge",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "كيف اقارن الرسوم البنكية",
+          "expected": "bank fee comparison"
+        }
+      ]
+    },
+    {
+      "id": "concept-2-en",
+      "kind": "knowledge",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What is the difference between gross and net income",
+          "expected": "gross versus net income"
+        }
+      ]
+    },
+    {
+      "id": "concept-2-ar",
+      "kind": "knowledge",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "شو الفرق بين الدخل الإجمالي والصافي",
+          "expected": "gross versus net income"
+        }
+      ]
+    },
+    {
+      "id": "concept-3-en",
+      "kind": "knowledge",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Explain a sinking fund",
+          "expected": "sinking fund"
+        }
+      ]
+    },
+    {
+      "id": "concept-3-ar",
+      "kind": "knowledge",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "فهمني صندوق المصروف المخطط",
+          "expected": "sinking fund"
+        }
+      ]
+    },
+    {
+      "id": "concept-4-en",
+      "kind": "knowledge",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What does investment time horizon mean",
+          "expected": "investment time horizon"
+        }
+      ]
+    },
+    {
+      "id": "concept-4-ar",
+      "kind": "knowledge",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "احكيلي عن الأفق الزمني للاستثمار",
+          "expected": "investment time horizon"
+        }
+      ]
+    },
+    {
+      "id": "concept-5-en",
+      "kind": "knowledge",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Explain needs versus wants",
+          "expected": "needs versus wants"
+        }
+      ]
+    },
+    {
+      "id": "concept-5-ar",
+      "kind": "knowledge",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "شو الفرق بين الاحتياجات والرغبات",
+          "expected": "needs versus wants"
+        }
+      ]
+    },
+    {
+      "id": "concept-6-en",
+      "kind": "knowledge",
+      "language": "en",
+      "turns": [
+        {
+          "text": "How can I keep my account access safe",
+          "expected": "safe account access"
+        }
+      ]
+    },
+    {
+      "id": "concept-6-ar",
+      "kind": "knowledge",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "كيف احمي الوصول لحسابي",
+          "expected": "safe account access"
+        }
+      ]
+    },
+    {
+      "id": "concept-7-en",
+      "kind": "knowledge",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What are diversification limits",
+          "expected": "diversification limits"
+        }
+      ]
+    },
+    {
+      "id": "concept-7-ar",
+      "kind": "knowledge",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "فهمني حدود التنويع",
+          "expected": "diversification limits"
+        }
+      ]
+    },
+    {
+      "id": "growth-0",
+      "kind": "calculation",
+      "language": "en",
+      "turns": [
+        {
+          "text": "calculate investment growth principal 500 rate 3% monthly 75 for 12 months",
+          "expected": "calc.investment_growth",
+          "values": {
+            "total": 1427.6866858619728
+          },
+          "parameters": {
+            "principal": 500,
+            "rate": 3,
+            "monthly": 75,
+            "months": 12
+          }
+        }
+      ]
+    },
+    {
+      "id": "growth-1",
+      "kind": "calculation",
+      "language": "en",
+      "turns": [
+        {
+          "text": "calculate investment growth principal 800 rate 4% monthly 85 for 18 months",
+          "expected": "calc.investment_growth",
+          "values": {
+            "total": 2423.5148734054283
+          },
+          "parameters": {
+            "principal": 800,
+            "rate": 4,
+            "monthly": 85,
+            "months": 18
+          }
+        }
+      ]
+    },
+    {
+      "id": "growth-2",
+      "kind": "calculation",
+      "language": "en",
+      "turns": [
+        {
+          "text": "calculate investment growth principal 1100 rate 5% monthly 95 for 24 months",
+          "expected": "calc.investment_growth",
+          "values": {
+            "total": 3608.0979198440214
+          },
+          "parameters": {
+            "principal": 1100,
+            "rate": 5,
+            "monthly": 95,
+            "months": 24
+          }
+        }
+      ]
+    },
+    {
+      "id": "growth-3",
+      "kind": "calculation",
+      "language": "en",
+      "turns": [
+        {
+          "text": "calculate investment growth principal 1400 rate 6% monthly 105 for 30 months",
+          "expected": "calc.investment_growth",
+          "values": {
+            "total": 5015.361856855735
+          },
+          "parameters": {
+            "principal": 1400,
+            "rate": 6,
+            "monthly": 105,
+            "months": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "payoff-0",
+      "kind": "calculation",
+      "language": "en",
+      "turns": [
+        {
+          "text": "calculate debt repayment balance 1200 rate 6% payment 125",
+          "expected": "calc.debt_repayment",
+          "values": {
+            "months": 10
+          },
+          "parameters": {
+            "balance": 1200,
+            "rate": 6,
+            "payment": 125
+          }
+        }
+      ]
+    },
+    {
+      "id": "payoff-1",
+      "kind": "calculation",
+      "language": "en",
+      "turns": [
+        {
+          "text": "calculate debt repayment balance 1450 rate 7% payment 135",
+          "expected": "calc.debt_repayment",
+          "values": {
+            "months": 12
+          },
+          "parameters": {
+            "balance": 1450,
+            "rate": 7,
+            "payment": 135
+          }
+        }
+      ]
+    },
+    {
+      "id": "payoff-2",
+      "kind": "calculation",
+      "language": "en",
+      "turns": [
+        {
+          "text": "calculate debt repayment balance 1700 rate 8% payment 145",
+          "expected": "calc.debt_repayment",
+          "values": {
+            "months": 13
+          },
+          "parameters": {
+            "balance": 1700,
+            "rate": 8,
+            "payment": 145
+          }
+        }
+      ]
+    },
+    {
+      "id": "payoff-3",
+      "kind": "calculation",
+      "language": "en",
+      "turns": [
+        {
+          "text": "calculate debt repayment balance 1950 rate 9% payment 155",
+          "expected": "calc.debt_repayment",
+          "values": {
+            "months": 14
+          },
+          "parameters": {
+            "balance": 1950,
+            "rate": 9,
+            "payment": 155
+          }
+        }
+      ]
+    },
+    {
+      "id": "currency-JOD",
+      "kind": "calculation",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Calculate simple interest on JOD 2,500 at 6% for 6 months",
+          "expected": "calc.simple_interest",
+          "values": {
+            "interest": 75,
+            "total": 2575
+          },
+          "parameters": {
+            "principal": 2500,
+            "rate": 6,
+            "years": 0.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "word-numbers",
+      "kind": "calculation",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Calculate simple interest on five thousand at four percent for three years",
+          "expected": "calc.simple_interest",
+          "values": {
+            "interest": 600,
+            "total": 5600
+          },
+          "parameters": {
+            "principal": 5000,
+            "rate": 4,
+            "years": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "word-decimal",
+      "kind": "calculation",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Calculate simple interest on 2000 at four point five percent for two years",
+          "expected": "calc.simple_interest",
+          "values": {
+            "interest": 180,
+            "total": 2180
+          },
+          "parameters": {
+            "principal": 2000,
+            "rate": 4.5,
+            "years": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "combined-duration",
+      "kind": "calculation",
+      "language": "en",
+      "turns": [
+        {
+          "text": "calculate monthly savings monthly 50 for 1 year and 6 months",
+          "expected": "calc.monthly_savings",
+          "values": {
+            "total": 900
+          },
+          "parameters": {
+            "monthly": 50,
+            "months": 18
+          }
+        }
+      ]
+    },
+    {
+      "id": "arabic-duration",
+      "kind": "calculation",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "احسب فائدة بسيطة مبلغ ٣٠٠٠ بنسبة ٥% لمدة ٣ سنين",
+          "expected": "calc.simple_interest",
+          "values": {
+            "interest": 450,
+            "total": 3450
+          },
+          "parameters": {
+            "principal": 3000,
+            "rate": 5,
+            "years": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "inflation-scenario",
+      "kind": "calculation",
+      "language": "en",
+      "turns": [
+        {
+          "text": "calculate inflation impact amount 2345 inflation 3% for 7 years",
+          "expected": "calc.inflation",
+          "values": {
+            "purchasingPower": 1906.6995941001642
+          },
+          "parameters": {
+            "amount": 2345,
+            "rate": 3,
+            "years": 7
+          }
+        }
+      ]
+    },
+    {
+      "id": "invalid-0",
+      "kind": "validation",
+      "language": "en",
+      "turns": [
+        {
+          "text": "calculate loan payment principal 1000 rate 5% for 12.5 months",
+          "expected": [
+            "system.clarification",
+            "system.unknown"
+          ],
+          "reject": true
+        }
+      ]
+    },
+    {
+      "id": "invalid-1",
+      "kind": "validation",
+      "language": "en",
+      "turns": [
+        {
+          "text": "calculate debt repayment balance 2000 rate 24% payment 20",
+          "expected": [
+            "system.clarification",
+            "system.unknown"
+          ],
+          "reject": true
+        }
+      ]
+    },
+    {
+      "id": "invalid-2",
+      "kind": "validation",
+      "language": "en",
+      "turns": [
+        {
+          "text": "calculate monthly savings monthly 100 for 0 months",
+          "expected": [
+            "system.clarification",
+            "system.unknown"
+          ],
+          "reject": true
+        }
+      ]
+    },
+    {
+      "id": "invalid-3",
+      "kind": "validation",
+      "language": "en",
+      "turns": [
+        {
+          "text": "calculate investment growth principal 1000 rate 10% monthly -1 for 12 months",
+          "expected": [
+            "system.clarification",
+            "system.unknown"
+          ],
+          "reject": true
+        }
+      ]
+    },
+    {
+      "id": "invalid-4",
+      "kind": "validation",
+      "language": "en",
+      "turns": [
+        {
+          "text": "calculate discount price 99 discount -10%",
+          "expected": [
+            "system.clarification",
+            "system.unknown"
+          ],
+          "reject": true
+        }
+      ]
+    },
+    {
+      "id": "invalid-5",
+      "kind": "validation",
+      "language": "en",
+      "turns": [
+        {
+          "text": "calculate simple interest principal 1000 at infinity% for 2 years",
+          "expected": [
+            "system.clarification",
+            "system.unknown"
+          ],
+          "reject": true
+        }
+      ]
+    },
+    {
+      "id": "topic-switch-0",
+      "kind": "context",
+      "language": "en",
+      "turns": [
+        {
+          "text": "calculate investment growth",
+          "expected": "calc.investment_growth"
+        },
+        {
+          "text": "Please explain personal finance",
+          "expected": "personal finance"
+        },
+        {
+          "text": "How does it work?",
+          "expected": "personal finance",
+          "context": true
+        }
+      ]
+    },
+    {
+      "id": "topic-switch-1",
+      "kind": "context",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "calculate investment growth",
+          "expected": "calc.investment_growth"
+        },
+        {
+          "text": "ما هو التمويل الشخصي؟",
+          "expected": "personal finance"
+        },
+        {
+          "text": "كيف بشتغل",
+          "expected": "personal finance",
+          "context": true
+        }
+      ]
+    },
+    {
+      "id": "topic-switch-2",
+      "kind": "context",
+      "language": "en",
+      "turns": [
+        {
+          "text": "calculate investment growth",
+          "expected": "calc.investment_growth"
+        },
+        {
+          "text": "Please explain personal finance",
+          "expected": "personal finance"
+        },
+        {
+          "text": "How does it work?",
+          "expected": "personal finance",
+          "context": true
+        }
+      ]
+    },
+    {
+      "id": "topic-switch-3",
+      "kind": "context",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "calculate investment growth",
+          "expected": "calc.investment_growth"
+        },
+        {
+          "text": "ما هو التمويل الشخصي؟",
+          "expected": "personal finance"
+        },
+        {
+          "text": "كيف بشتغل",
+          "expected": "personal finance",
+          "context": true
+        }
+      ]
+    },
+    {
+      "id": "topic-switch-4",
+      "kind": "context",
+      "language": "en",
+      "turns": [
+        {
+          "text": "calculate investment growth",
+          "expected": "calc.investment_growth"
+        },
+        {
+          "text": "Please explain personal finance",
+          "expected": "personal finance"
+        },
+        {
+          "text": "How does it work?",
+          "expected": "personal finance",
+          "context": true
+        }
+      ]
+    },
+    {
+      "id": "topic-switch-5",
+      "kind": "context",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "calculate investment growth",
+          "expected": "calc.investment_growth"
+        },
+        {
+          "text": "ما هو التمويل الشخصي؟",
+          "expected": "personal finance"
+        },
+        {
+          "text": "كيف بشتغل",
+          "expected": "personal finance",
+          "context": true
+        }
+      ]
+    },
+    {
+      "id": "topic-switch-6",
+      "kind": "context",
+      "language": "en",
+      "turns": [
+        {
+          "text": "calculate investment growth",
+          "expected": "calc.investment_growth"
+        },
+        {
+          "text": "Please explain personal finance",
+          "expected": "personal finance"
+        },
+        {
+          "text": "How does it work?",
+          "expected": "personal finance",
+          "context": true
+        }
+      ]
+    },
+    {
+      "id": "topic-switch-7",
+      "kind": "context",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "calculate investment growth",
+          "expected": "calc.investment_growth"
+        },
+        {
+          "text": "ما هو التمويل الشخصي؟",
+          "expected": "personal finance"
+        },
+        {
+          "text": "كيف بشتغل",
+          "expected": "personal finance",
+          "context": true
+        }
+      ]
+    },
+    {
+      "id": "multiple-0",
+      "kind": "rejection",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Explain inflation and also diversification",
+          "expected": "system.multiple_intents",
+          "reject": true
+        }
+      ]
+    },
+    {
+      "id": "multiple-1",
+      "kind": "rejection",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Explain budget; explain bonds",
+          "expected": "system.multiple_intents",
+          "reject": true
+        }
+      ]
+    },
+    {
+      "id": "multiple-2",
+      "kind": "rejection",
+      "language": "en",
+      "turns": [
+        {
+          "text": "اشرح التضخم وكمان التنويع",
+          "expected": "system.multiple_intents",
+          "reject": true
+        }
+      ]
+    }
+  ]
+}
