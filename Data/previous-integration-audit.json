@@ -1,0 +1,127 @@
+{
+  "verifiedAt": "2026-12-02T08:09:13.226Z",
+  "previousDownloads": [
+    {
+      "name": "sciq-card",
+      "url": "https://huggingface.co/datasets/allenai/sciq/raw/main/README.md",
+      "bytes": 7016,
+      "sha256": "f16f71b220a0e205672f6f0c8afb40e37f7a158541f759593745fe52162f8ad8",
+      "retrievedAt": "2026-12-01T23:55:39.743Z"
+    },
+    {
+      "name": "sciq-rows",
+      "url": "https://datasets-server.huggingface.co/rows?dataset=allenai%2Fsciq&config=default&split=train&offset=0&length=100",
+      "bytes": 80032,
+      "sha256": "557a778a773e3ed5416a882c93adf30b1119d8d88eaf0a344f912573ba2cd39b",
+      "retrievedAt": "2026-12-01T23:55:39.847Z"
+    },
+    {
+      "name": "arabic-card",
+      "url": "https://huggingface.co/datasets/sadeem-ai/arabic-qna/raw/main/README.md",
+      "bytes": 5105,
+      "sha256": "930b7640d8f4a64c2c69e268db15288b490686da953226df765b2ecefc26fdfa",
+      "retrievedAt": "2026-12-01T23:55:39.993Z"
+    },
+    {
+      "name": "finqa-tree",
+      "url": "https://huggingface.co/api/datasets/kiritps/FinQA-30K/tree/main",
+      "bytes": 1302,
+      "sha256": "17c8c3ba359619d306069c6ea196d47cb1d5bc294ea653b1e3d343457c6c1dbc",
+      "retrievedAt": "2026-12-01T23:55:40.163Z"
+    },
+    {
+      "name": "finqa-card",
+      "url": "https://huggingface.co/datasets/kiritps/FinQA-30K/raw/main/README.md",
+      "error": "401"
+    },
+    {
+      "name": "finguide-readme",
+      "url": "https://raw.githubusercontent.com/steestee25/FinGuide_dataset/main/README.md",
+      "bytes": 6578,
+      "sha256": "c7952919e4951e189cd319baa5de8fcad71b3f5cb5b97abcfe5abf2b7bdf72de",
+      "retrievedAt": "2026-12-01T23:55:40.506Z"
+    },
+    {
+      "name": "kaggle-qa-metadata",
+      "url": "https://www.kaggle.com/api/v1/datasets/list?search=questionanswer%20dataset",
+      "bytes": 21933,
+      "sha256": "b3227179aac1194016fef6fdb36fbbb5983a038e3dbfb24b7e55a663e5e4facb",
+      "retrievedAt": "2026-12-01T23:55:40.896Z"
+    },
+    {
+      "name": "finguide-tree",
+      "url": "https://api.github.com/repos/steestee25/FinGuide_dataset/contents",
+      "bytes": 2218,
+      "sha256": "bcc4d5a8e5ec3683fee320c42d6e218223bc0aa9d9e1c28b493ce3d359d2e25a",
+      "retrievedAt": "2026-12-01T23:55:40.948Z"
+    },
+    {
+      "name": "kaggle-finance-metadata",
+      "url": "https://www.kaggle.com/api/v1/datasets/list?search=finance%20question%20answer",
+      "bytes": 79923,
+      "sha256": "573fbb39333ce18830efe23c593c04eba0acf8cb55bbf9c365641c9ac93003b2",
+      "retrievedAt": "2026-12-01T23:55:40.973Z"
+    }
+  ],
+  "previousDatasetEvidence": [
+    {
+      "name": "SciQ",
+      "url": "https://huggingface.co/datasets/allenai/sciq",
+      "license": "CC BY-NC 3.0",
+      "previousDownloadedFile": "chatbots-comprehensive/research/sciq-rows.txt",
+      "previousDownloadedRows": 100,
+      "publishedTotalVerifiedNow": 13679,
+      "selectedOriginalExercises": 14,
+      "storedBilingualDerivedQAs": 28,
+      "sampleRowsNotSelected": 86,
+      "perRejectedRowReasonsPreviouslyRecorded": false
+    },
+    {
+      "name": "Financial Q&A 10k (Kaggle package)",
+      "url": "https://www.kaggle.com/datasets/yousefsaeedian/financial-q-and-a-10k",
+      "license": "Not independently confirmed for redistribution; excluded",
+      "previousDownloadedFiles": [
+        "Financial-QA-10k.csv",
+        "kaggle-financial-qa.zip"
+      ],
+      "downloadedParsedRows": 7000,
+      "imported": 0,
+      "rejected": 7000,
+      "reason": "Dated company-filing QA, not appropriate general personal-finance knowledge; source redistribution chain was not sufficiently verified."
+    },
+    {
+      "name": "FinGuide",
+      "url": "https://github.com/steestee25/FinGuide_dataset",
+      "license": "No explicit content license confirmed in inspected root",
+      "imported": 0,
+      "reason": "Only README/tree inspected; no dataset records imported."
+    },
+    {
+      "name": "Arabic QnA / Sadeem",
+      "url": "https://huggingface.co/datasets/sadeem-ai/arabic-qna",
+      "license": "Upstream Wikipedia attribution chain not verified for this import",
+      "imported": 0,
+      "reason": "Card inspected; no answers imported."
+    },
+    {
+      "name": "FinQA-30K",
+      "url": "https://huggingface.co/datasets/kiritps/FinQA-30K",
+      "license": "Not verified",
+      "imported": 0,
+      "reason": "Raw card access returned HTTP 401; no imported records."
+    }
+  ],
+  "previousSqlSourceTypes": {
+    "EducationChatbot": {
+      "MDN referenced summaries": 83,
+      "Other referenced or authored summaries": 42,
+      "OpenStax": 617,
+      "SciQ-derived": 28
+    },
+    "FinanceChatbot": {
+      "CFPB authored summaries / glossary": 194,
+      "OpenStax": 481,
+      "Other referenced or authored summaries": 22
+    }
+  }
+}

@@ -1,0 +1,260 @@
+{
+  "version": "purpose-v7-2026-12-02",
+  "artifactSha256": "18f2b033af03095340912f1cabe3786c0e0c753683388c524da74b2949452c79",
+  "datasets": [
+    {
+      "dataset": "Ask CFPB",
+      "url": "https://cfpb.github.io/consumerfinance.gov/ask-cfpb/",
+      "license": "U.S. public domain for CFPB-authored government content; third-party exclusions apply",
+      "downloadedSearchResultOccurrences": 2573,
+      "originalRecordsInDownloadedUnion": 651,
+      "completeSiteCount": null,
+      "accepted": 121,
+      "rejected": {
+        "jurisdiction_or_time_sensitive_legal_detail": 401,
+        "legal_deadline_or_specific_procedure": 123,
+        "length": 3,
+        "dated_or_contact_specific": 1,
+        "legal_or_outdated_procedure": 2
+      },
+      "rejectedTotal": 530,
+      "quality": "Downloaded official English QA API results, URL deduplicated. Legal, dated, contact-specific and potentially jurisdiction-sensitive instructions excluded. General US financial terminology explicitly labeled."
+    }
+  ],
+  "downloads": [
+    {
+      "file": "sciq-card.txt",
+      "url": "https://huggingface.co/datasets/allenai/sciq/raw/main/README.md",
+      "bytes": 7016,
+      "sha256": "f16f71b220a0e205672f6f0c8afb40e37f7a158541f759593745fe52162f8ad8",
+      "downloadedAt": "2026-12-02T06:53:04.169Z"
+    },
+    {
+      "file": "scienceqa-license.txt",
+      "url": "https://raw.githubusercontent.com/lupantech/ScienceQA/main/LICENSE-DATA",
+      "bytes": 19071,
+      "sha256": "fae845447443179ecda7a2cdaf6f305e92fe8fc1b7e0c5a8f39a2e4d5de9bfce",
+      "downloadedAt": "2026-12-02T06:53:04.241Z"
+    },
+    {
+      "file": "cfpb-license.html",
+      "url": "https://www.consumerfinance.gov/privacy/website-privacy-policy/",
+      "bytes": 159086,
+      "sha256": "42b39bbf91689b193e2c83dd43af64c7d8d5860ffd738f525a3a5b1928e27e61",
+      "downloadedAt": "2026-12-02T06:53:04.353Z"
+    },
+    {
+      "file": "kaggle-candidates.json",
+      "url": "https://www.kaggle.com/api/v1/datasets/list?search=science%20question%20answer",
+      "bytes": 85275,
+      "sha256": "53ec7e0c839fe8d6420eb523fc17a1f1459c2fdaba71a56dd078deb4ea264e1a",
+      "downloadedAt": "2026-12-02T06:53:04.374Z"
+    },
+    {
+      "file": "cfpb-api-example.json",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/search/json/?q=credit",
+      "bytes": 1058494,
+      "sha256": "69614db13a1fb37d00cdf6fc643485e9d60f19f910024910ace3fa6a473b797d",
+      "downloadedAt": "2026-12-02T06:53:05.158Z"
+    },
+    {
+      "file": "sciq.zip",
+      "url": "https://ai2-public-datasets.s3.amazonaws.com/sciq/SciQ.zip",
+      "bytes": 2821345,
+      "sha256": "7f3312f6ac6b09970b32942d106a8c44ec0dad46a0369f17d635aff8e348a87c",
+      "downloadedAt": "2026-12-02T06:53:06.348Z"
+    },
+    {
+      "file": "scienceqa.json",
+      "url": "https://raw.githubusercontent.com/lupantech/ScienceQA/main/data/scienceqa/problems.json",
+      "bytes": 31529211,
+      "sha256": "4d9b598da966d9736dd79e430a97da861a2216aeb7483a5092350e823ab20ce7",
+      "downloadedAt": "2026-12-02T06:53:07.870Z"
+    },
+    {
+      "file": "cfpb-credit.json",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/search/json/?q=credit",
+      "bytes": 1058494,
+      "sha256": "69614db13a1fb37d00cdf6fc643485e9d60f19f910024910ace3fa6a473b797d",
+      "downloadedAt": "2026-12-02T06:53:08.186Z"
+    },
+    {
+      "file": "cfpb-debit.json",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/search/json/?q=debit",
+      "bytes": 64430,
+      "sha256": "a89e8a9d7d48ee315140b1f4d9a835127677d2054f4836c99c819963cc99cbdf",
+      "downloadedAt": "2026-12-02T06:53:08.286Z"
+    },
+    {
+      "file": "cfpb-bank.json",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/search/json/?q=bank",
+      "bytes": 426752,
+      "sha256": "95425b43ac1f75326dc1fdd2ee1e8701603eee3d9a163a944f1dd1a47ad35e15",
+      "downloadedAt": "2026-12-02T06:53:08.647Z"
+    },
+    {
+      "file": "cfpb-debt.json",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/search/json/?q=debt",
+      "bytes": 452779,
+      "sha256": "6f273609951bb783a6a7e09037396699b30a37b562d0a27488dccf3b82bf7eda",
+      "downloadedAt": "2026-12-02T06:53:08.897Z"
+    },
+    {
+      "file": "cfpb-budget.json",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/search/json/?q=budget",
+      "bytes": 107684,
+      "sha256": "94871c1659618a3ad3187f15ab39539b8716d750fc833bfc3909b24995d0f7d5",
+      "downloadedAt": "2026-12-02T06:53:09.168Z"
+    },
+    {
+      "file": "cfpb-savings.json",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/search/json/?q=savings",
+      "bytes": 86235,
+      "sha256": "f78b62d96d90e00b08471b2dd160e49f3499f2a0d249af73e1deda19e0df3d36",
+      "downloadedAt": "2026-12-02T06:53:09.276Z"
+    },
+    {
+      "file": "cfpb-loan.json",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/search/json/?q=loan",
+      "bytes": 964892,
+      "sha256": "e8fe71fd19a650d1afe8ef563db8ba7d2cb78d970ac6e0216ae635cd5750d93d",
+      "downloadedAt": "2026-12-02T06:53:09.430Z"
+    },
+    {
+      "file": "cfpb-mortgage.json",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/search/json/?q=mortgage",
+      "bytes": 592500,
+      "sha256": "eec80c36c80b9b80345f07e30835bc0b03fd66b822c1eab478e882b3c7ca48d7",
+      "downloadedAt": "2026-12-02T06:53:09.774Z"
+    },
+    {
+      "file": "cfpb-emergency.json",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/search/json/?q=emergency",
+      "bytes": 97861,
+      "sha256": "65f71d2a78b1ed43c1fc684bcac937c2c50d548a81d92591d489a57fd30b8956",
+      "downloadedAt": "2026-12-02T06:53:10.069Z"
+    },
+    {
+      "file": "cfpb-fraud.json",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/search/json/?q=fraud",
+      "bytes": 118359,
+      "sha256": "4b555233fd9dedffb78d994c315b2ba6f9f65ec3f03aedd00d3b6f3d0b749e52",
+      "downloadedAt": "2026-12-02T06:53:10.084Z"
+    },
+    {
+      "file": "cfpb-fees.json",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/search/json/?q=fees",
+      "bytes": 589893,
+      "sha256": "a23e198baab02dbbb495d3df8837e7e9da546d8f5dd3b9b89e775781f49fd6ba",
+      "downloadedAt": "2026-12-02T06:53:10.228Z"
+    },
+    {
+      "file": "cfpb-interest.json",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/search/json/?q=interest",
+      "bytes": 618734,
+      "sha256": "5c70c375d7a2afd6b2814b9df61698791b1ec162a8b0299e6ed455ddfdb651d2",
+      "downloadedAt": "2026-12-02T06:53:10.340Z"
+    },
+    {
+      "file": "cfpb-prepaid.json",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/search/json/?q=prepaid",
+      "bytes": 127613,
+      "sha256": "bc987051dfe35002c95027a49847020c284ad684563959a766a5baa5775b243c",
+      "downloadedAt": "2026-12-02T06:53:10.794Z"
+    },
+    {
+      "file": "cfpb-student-loan.json",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/search/json/?q=student%20loan",
+      "bytes": 178584,
+      "sha256": "9de9cb3750beb2f55e5825ae51ad5f7784d36e990e515de2d4c53ac298ea5d0c",
+      "downloadedAt": "2026-12-02T06:53:10.799Z"
+    },
+    {
+      "file": "cfpb-money-transfer.json",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/search/json/?q=money%20transfer",
+      "bytes": 113493,
+      "sha256": "87a85e2ad9354994c2d54ed1b1a6818cadea6e91a3533d233ee57943090ca653",
+      "downloadedAt": "2026-12-02T06:53:10.827Z"
+    },
+    {
+      "file": "cfpb-credit-report.json",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/search/json/?q=credit%20report",
+      "bytes": 405014,
+      "sha256": "e1db76e3ffb1a92061df4cb2ea5eb2ea561636851d11994bd5c9e50c8ecb68d3",
+      "downloadedAt": "2026-12-02T06:53:10.947Z"
+    }
+  ],
+  "topicReferenceChecks": [
+    {
+      "url": "https://www.bankofengland.co.uk/explainers/what-is-inflation",
+      "status": 200,
+      "sha256": "1a9804a22f8f75834774fdece073c7a3b6b22892a9e1d8eda0ef2e3432c50dde",
+      "bytes": 86787,
+      "checkedAt": "2026-12-02T08:04:26.117Z"
+    },
+    {
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/2-1-describe-the-income-statement-statement-of-owners-equity-balance-sheet-and-statement-of-cash-flows-and-how-they-interrelate",
+      "status": 200,
+      "sha256": "9041b67c1d3b05b40a456d59aa9c5c7aeb890f28d504248975903bcba9e86635",
+      "bytes": 374336,
+      "checkedAt": "2026-12-02T08:04:26.423Z"
+    },
+    {
+      "url": "https://www.consumerfinance.gov/consumer-tools/educator-tools/your-money-your-goals/toolkit/",
+      "status": 200,
+      "sha256": "a5e8af115dfa2be6e2cb3df25156d44732b086407714d54a9f3a882038ba9904",
+      "bytes": 172477,
+      "checkedAt": "2026-12-02T08:04:26.779Z"
+    },
+    {
+      "url": "https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/",
+      "status": 200,
+      "sha256": "9ba0b90e6563c5b9708db5acf89b1a16255d87bd29555556edb64ee67936a8f5",
+      "bytes": 161911,
+      "checkedAt": "2026-12-02T08:04:26.788Z"
+    },
+    {
+      "url": "https://www.investor.gov/introduction-investing/getting-started/asset-allocation",
+      "status": 200,
+      "sha256": "93fb0b0be328c87d3bdacbce2c1770196de5a651580f598fc0fbc51ececbbc88",
+      "bytes": 50519,
+      "checkedAt": "2026-12-02T08:04:26.888Z"
+    },
+    {
+      "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-the-difference-between-a-prepaid-card-a-credit-card-and-a-debit-card-en-433/",
+      "status": 200,
+      "sha256": "c8d52fb5025fe9f5f945f5b3178b1ee9afaf74f0f10483f1f9a93cbe9f81bdfc",
+      "bytes": 145721,
+      "checkedAt": "2026-12-02T08:04:26.965Z"
+    },
+    {
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/stocks",
+      "status": 200,
+      "sha256": "ff43e128923d85fa9ecb7b779ac56ba9c0427a0d365355bd96923f7896017db4",
+      "bytes": 65944,
+      "checkedAt": "2026-12-02T08:04:27.192Z"
+    },
+    {
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/bonds-or-fixed-income-products/bonds",
+      "status": 200,
+      "sha256": "507f816b7cfc0557922178e3bf0f19d4966d5a83776f7f9663ee123eab80fec0",
+      "bytes": 68969,
+      "checkedAt": "2026-12-02T08:04:27.285Z"
+    },
+    {
+      "url": "https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator",
+      "status": 200,
+      "sha256": "fff96bf1535afa1f3fe5df903f7cb2ec5203e430f1f07614685beb0025f31c17",
+      "bytes": 49349,
+      "checkedAt": "2026-12-02T08:04:27.290Z"
+    }
+  ],
+  "topicCount": 28,
+  "purposeAnswerCount": 216,
+  "externalQaRecords": 121,
+  "limitations": [
+    "Automated selection is not expert validation of every original record.",
+    "Original QA datasets are English; curated purpose facts support Arabic and English.",
+    "External QA exercises require sufficient wording/context; arbitrary inferential paraphrases may safely fall back."
+  ]
+}

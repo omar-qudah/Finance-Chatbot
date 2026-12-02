@@ -1,0 +1,74 @@
+{
+  "version": "purpose-v7-2026-12-02",
+  "artifactSha256": "18f2b033af03095340912f1cabe3786c0e0c753683388c524da74b2949452c79",
+  "verifiedAt": "2026-12-02T08:31:05.576Z",
+  "sourceCounts": {
+    "Questions": 818,
+    "AlternativeQuestions": 4520,
+    "Responses": 818,
+    "DataSources": 200,
+    "Keywords": 768,
+    "Categories": 9,
+    "Intents": 427,
+    "KnowledgeTopics": 28,
+    "TopicAnswers": 216,
+    "DatasetRecords": 121,
+    "RuleDefinitions": 271,
+    "PhraseSynonyms": 343
+  },
+  "addedPrimaryQAs": 121,
+  "originalRowsPreservedIncludingSettings": 7239,
+  "configuredThresholdsUnchanged": true,
+  "comparison": "Shared verified dimensions; two named concepts; no stored pair needed",
+  "datasets": [
+    {
+      "name": "Ask CFPB",
+      "dataset": "Ask CFPB",
+      "url": "https://cfpb.github.io/consumerfinance.gov/ask-cfpb/",
+      "license": "U.S. public domain for CFPB-authored government content; third-party exclusions apply",
+      "downloadedSearchResultOccurrences": 2573,
+      "originalRecordsInDownloadedUnion": 651,
+      "completeSiteCount": null,
+      "accepted": 121,
+      "rejected": {
+        "jurisdiction_or_time_sensitive_legal_detail": 401,
+        "legal_deadline_or_specific_procedure": 123,
+        "length": 3,
+        "dated_or_contact_specific": 1,
+        "legal_or_outdated_procedure": 2
+      },
+      "rejectedTotal": 530,
+      "quality": "Downloaded official English QA API results, URL deduplicated. Legal, dated, contact-specific and potentially jurisdiction-sensitive instructions excluded. General US financial terminology explicitly labeled."
+    }
+  ],
+  "evaluation": {
+    "diagnosticBefore": 30,
+    "diagnosticAfter": 100,
+    "userBefore": 63.1578947368421,
+    "userAfter": 100,
+    "firstTransfer": 91.66666666666667,
+    "finalTransfer": 100,
+    "legacyLabelCompatibility": 94.46,
+    "legacySupportedCalculationAccuracy": 100,
+    "newSemanticTurns": 107,
+    "oldRegressionTurns": 307
+  },
+  "publicHttp": {
+    "sampleCount": 18,
+    "averageMs": 189.18743888888886,
+    "medianMs": 118.78749999999991,
+    "p95Ms": 1033.5305,
+    "scope": "Sequential public /api/chat HTTP requests including SQL graph loading, matching, context and history persistence; local test runner. First request included.",
+    "measuredAt": "2026-12-02T08:30:39.860Z",
+    "allRequestsSucceeded": true
+  },
+  "limits": [
+    "Authored semantic rubrics, not independent human grading.",
+    "Final diagnostic/transfer runs are regression after general fixes; first-pass transfer evidence preserved.",
+    "Native QA integrity checks are drawn from imports and are not independent accuracy tests.",
+    "Native external datasets are English; core structured purpose answers are bilingual.",
+    "Finite topic/purpose facts and conservative lexical QA retrieval; arbitrary reasoning and every paraphrase are unsupported.",
+    "Some legacy requests intentionally clarify rather than returning a definition for an unsupported purpose.",
+    "No OS reboot was performed; app restarts and SQL context persistence were tested."
+  ]
+}

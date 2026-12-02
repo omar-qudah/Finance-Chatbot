@@ -1,0 +1,195 @@
+{
+  "verifiedAt": "2026-12-02T08:24:50.867Z",
+  "metrics": {
+    "runtimeCanonicalIntents": 424,
+    "intents": 427,
+    "bilingualIntents": 271,
+    "expressions": [
+      {
+        "language": "en",
+        "questions": 547,
+        "unique": 2603
+      },
+      {
+        "language": "ar",
+        "questions": 271,
+        "unique": 2725
+      }
+    ],
+    "rules": 271,
+    "synonyms": 343,
+    "imports": [
+      {
+        "version": "advanced-v1-2026-12-02",
+        "appliedAt": "2026-12-01T22:57:16.3614181",
+        "addedQuestions": 201,
+        "addedAlternatives": 2511
+      },
+      {
+        "version": "advanced-v2-2026-12-02",
+        "appliedAt": "2026-12-01T23:02:48.6452664",
+        "addedQuestions": 0,
+        "addedAlternatives": 0
+      },
+      {
+        "version": "advanced-v3-2026-12-02",
+        "appliedAt": "2026-12-01T23:11:15.3836926",
+        "addedQuestions": 0,
+        "addedAlternatives": 0
+      },
+      {
+        "version": "advanced-v4-2026-12-02",
+        "appliedAt": "2026-12-01T23:12:59.4911439",
+        "addedQuestions": 0,
+        "addedAlternatives": 0
+      },
+      {
+        "version": "advanced-v5-2026-12-02",
+        "appliedAt": "2026-12-01T23:14:48.2848267",
+        "addedQuestions": 0,
+        "addedAlternatives": 0
+      },
+      {
+        "version": "comprehensive-v1-2026-12-02",
+        "appliedAt": "2026-12-02T00:07:38.502865",
+        "addedQuestions": 112,
+        "addedAlternatives": 747
+      },
+      {
+        "version": "comprehensive-v2-2026-12-02",
+        "appliedAt": "2026-12-02T00:12:50.3533177",
+        "addedQuestions": 0,
+        "addedAlternatives": 0
+      },
+      {
+        "version": "comprehensive-v3-2026-12-02",
+        "appliedAt": "2026-12-02T00:17:57.1082345",
+        "addedQuestions": 0,
+        "addedAlternatives": 0
+      },
+      {
+        "version": "comprehensive-v4-2026-12-02",
+        "appliedAt": "2026-12-02T00:23:07.4452993",
+        "addedQuestions": 0,
+        "addedAlternatives": 0
+      },
+      {
+        "version": "comprehensive-v5-2026-12-02",
+        "appliedAt": "2026-12-02T00:24:46.2852201",
+        "addedQuestions": 0,
+        "addedAlternatives": 0
+      },
+      {
+        "version": "comprehensive-v6-2026-12-02",
+        "appliedAt": "2026-12-02T00:32:42.0746899",
+        "addedQuestions": 0,
+        "addedAlternatives": 0
+      },
+      {
+        "version": "comprehensive-v7-2026-12-02",
+        "appliedAt": "2026-12-02T01:11:07.8979175",
+        "addedQuestions": 0,
+        "addedAlternatives": 0
+      },
+      {
+        "version": "comprehensive-v8-2026-12-02",
+        "appliedAt": "2026-12-02T01:19:39.4240024",
+        "addedQuestions": 0,
+        "addedAlternatives": 0
+      },
+      {
+        "version": "comprehensive-v9-2026-12-02",
+        "appliedAt": "2026-12-02T01:27:50.1544561",
+        "addedQuestions": 0,
+        "addedAlternatives": 0
+      },
+      {
+        "version": "purpose-v1-2026-12-02",
+        "appliedAt": "2026-12-02T07:21:22.5854073",
+        "addedQuestions": 121,
+        "addedAlternatives": 0
+      },
+      {
+        "version": "purpose-v2-2026-12-02",
+        "appliedAt": "2026-12-02T07:28:41.6839395",
+        "addedQuestions": 0,
+        "addedAlternatives": 0
+      },
+      {
+        "version": "purpose-v3-2026-12-02",
+        "appliedAt": "2026-12-02T07:42:25.8698022",
+        "addedQuestions": 0,
+        "addedAlternatives": 0
+      },
+      {
+        "version": "purpose-v4-2026-12-02",
+        "appliedAt": "2026-12-02T07:48:03.826873",
+        "addedQuestions": 0,
+        "addedAlternatives": 0
+      },
+      {
+        "version": "purpose-v5-2026-12-02",
+        "appliedAt": "2026-12-02T07:53:06.5867003",
+        "addedQuestions": 0,
+        "addedAlternatives": 0
+      },
+      {
+        "version": "purpose-v6-2026-12-02",
+        "appliedAt": "2026-12-02T07:58:39.7652313",
+        "addedQuestions": 0,
+        "addedAlternatives": 0
+      },
+      {
+        "version": "purpose-v7-2026-12-02",
+        "appliedAt": "2026-12-02T08:06:24.2081941",
+        "addedQuestions": 0,
+        "addedAlternatives": 0
+      }
+    ]
+  },
+  "audit": {
+    "datasets": [
+      {
+        "key": "purpose-v1-2026-12-02/Ask CFPB",
+        "json": "{\"dataset\":\"Ask CFPB\",\"source\":{\"dataset\":\"Ask CFPB\",\"url\":\"https://cfpb.github.io/consumerfinance.gov/ask-cfpb/\",\"license\":\"U.S. public domain for CFPB-authored government content; third-party exclusions apply\",\"downloadedSearchResultOccurrences\":2573,\"originalRecordsInDownloadedUnion\":651,\"completeSiteCount\":null,\"accepted\":121,\"rejected\":{\"jurisdiction_or_time_sensitive_legal_detail\":401,\"legal_deadline_or_specific_procedure\":123,\"length\":3,\"dated_or_contact_specific\":1,\"legal_or_outdated_procedure\":2},\"rejectedTotal\":530,\"quality\":\"Downloaded official English QA API results, URL deduplicated. Legal, dated, contact-specific and potentially jurisdiction-sensitive instructions excluded. General US financial terminology explicitly labeled.\"},\"insertedQuestions\":121,\"linkedExistingQuestions\":0,\"records\":121,\"importedAt\":\"2026-12-02T07:21:22.5288621Z\"}"
+      },
+      {
+        "key": "purpose-v2-2026-12-02/Ask CFPB",
+        "json": "{\"dataset\":\"Ask CFPB\",\"source\":{\"dataset\":\"Ask CFPB\",\"url\":\"https://cfpb.github.io/consumerfinance.gov/ask-cfpb/\",\"license\":\"U.S. public domain for CFPB-authored government content; third-party exclusions apply\",\"downloadedSearchResultOccurrences\":2573,\"originalRecordsInDownloadedUnion\":651,\"completeSiteCount\":null,\"accepted\":121,\"rejected\":{\"jurisdiction_or_time_sensitive_legal_detail\":401,\"legal_deadline_or_specific_procedure\":123,\"length\":3,\"dated_or_contact_specific\":1,\"legal_or_outdated_procedure\":2},\"rejectedTotal\":530,\"quality\":\"Downloaded official English QA API results, URL deduplicated. Legal, dated, contact-specific and potentially jurisdiction-sensitive instructions excluded. General US financial terminology explicitly labeled.\"},\"insertedQuestions\":0,\"linkedExistingQuestions\":0,\"records\":121,\"importedAt\":\"2026-12-02T07:28:41.6236387Z\"}"
+      },
+      {
+        "key": "purpose-v3-2026-12-02/Ask CFPB",
+        "json": "{\"dataset\":\"Ask CFPB\",\"source\":{\"dataset\":\"Ask CFPB\",\"url\":\"https://cfpb.github.io/consumerfinance.gov/ask-cfpb/\",\"license\":\"U.S. public domain for CFPB-authored government content; third-party exclusions apply\",\"downloadedSearchResultOccurrences\":2573,\"originalRecordsInDownloadedUnion\":651,\"completeSiteCount\":null,\"accepted\":121,\"rejected\":{\"jurisdiction_or_time_sensitive_legal_detail\":401,\"legal_deadline_or_specific_procedure\":123,\"length\":3,\"dated_or_contact_specific\":1,\"legal_or_outdated_procedure\":2},\"rejectedTotal\":530,\"quality\":\"Downloaded official English QA API results, URL deduplicated. Legal, dated, contact-specific and potentially jurisdiction-sensitive instructions excluded. General US financial terminology explicitly labeled.\"},\"insertedQuestions\":0,\"linkedExistingQuestions\":0,\"records\":121,\"importedAt\":\"2026-12-02T07:42:25.8373291Z\"}"
+      },
+      {
+        "key": "purpose-v4-2026-12-02/Ask CFPB",
+        "json": "{\"dataset\":\"Ask CFPB\",\"source\":{\"dataset\":\"Ask CFPB\",\"url\":\"https://cfpb.github.io/consumerfinance.gov/ask-cfpb/\",\"license\":\"U.S. public domain for CFPB-authored government content; third-party exclusions apply\",\"downloadedSearchResultOccurrences\":2573,\"originalRecordsInDownloadedUnion\":651,\"completeSiteCount\":null,\"accepted\":121,\"rejected\":{\"jurisdiction_or_time_sensitive_legal_detail\":401,\"legal_deadline_or_specific_procedure\":123,\"length\":3,\"dated_or_contact_specific\":1,\"legal_or_outdated_procedure\":2},\"rejectedTotal\":530,\"quality\":\"Downloaded official English QA API results, URL deduplicated. Legal, dated, contact-specific and potentially jurisdiction-sensitive instructions excluded. General US financial terminology explicitly labeled.\"},\"insertedQuestions\":0,\"linkedExistingQuestions\":0,\"records\":121,\"importedAt\":\"2026-12-02T07:48:03.7506211Z\"}"
+      },
+      {
+        "key": "purpose-v5-2026-12-02/Ask CFPB",
+        "json": "{\"dataset\":\"Ask CFPB\",\"source\":{\"dataset\":\"Ask CFPB\",\"url\":\"https://cfpb.github.io/consumerfinance.gov/ask-cfpb/\",\"license\":\"U.S. public domain for CFPB-authored government content; third-party exclusions apply\",\"downloadedSearchResultOccurrences\":2573,\"originalRecordsInDownloadedUnion\":651,\"completeSiteCount\":null,\"accepted\":121,\"rejected\":{\"jurisdiction_or_time_sensitive_legal_detail\":401,\"legal_deadline_or_specific_procedure\":123,\"length\":3,\"dated_or_contact_specific\":1,\"legal_or_outdated_procedure\":2},\"rejectedTotal\":530,\"quality\":\"Downloaded official English QA API results, URL deduplicated. Legal, dated, contact-specific and potentially jurisdiction-sensitive instructions excluded. General US financial terminology explicitly labeled.\"},\"insertedQuestions\":0,\"linkedExistingQuestions\":0,\"records\":121,\"importedAt\":\"2026-12-02T07:53:06.5422562Z\"}"
+      },
+      {
+        "key": "purpose-v6-2026-12-02/Ask CFPB",
+        "json": "{\"dataset\":\"Ask CFPB\",\"source\":{\"dataset\":\"Ask CFPB\",\"url\":\"https://cfpb.github.io/consumerfinance.gov/ask-cfpb/\",\"license\":\"U.S. public domain for CFPB-authored government content; third-party exclusions apply\",\"downloadedSearchResultOccurrences\":2573,\"originalRecordsInDownloadedUnion\":651,\"completeSiteCount\":null,\"accepted\":121,\"rejected\":{\"jurisdiction_or_time_sensitive_legal_detail\":401,\"legal_deadline_or_specific_procedure\":123,\"length\":3,\"dated_or_contact_specific\":1,\"legal_or_outdated_procedure\":2},\"rejectedTotal\":530,\"quality\":\"Downloaded official English QA API results, URL deduplicated. Legal, dated, contact-specific and potentially jurisdiction-sensitive instructions excluded. General US financial terminology explicitly labeled.\"},\"insertedQuestions\":0,\"linkedExistingQuestions\":0,\"records\":121,\"importedAt\":\"2026-12-02T07:58:39.7130368Z\"}"
+      },
+      {
+        "key": "purpose-v7-2026-12-02/Ask CFPB",
+        "json": "{\"dataset\":\"Ask CFPB\",\"source\":{\"dataset\":\"Ask CFPB\",\"url\":\"https://cfpb.github.io/consumerfinance.gov/ask-cfpb/\",\"license\":\"U.S. public domain for CFPB-authored government content; third-party exclusions apply\",\"downloadedSearchResultOccurrences\":2573,\"originalRecordsInDownloadedUnion\":651,\"completeSiteCount\":null,\"accepted\":121,\"rejected\":{\"jurisdiction_or_time_sensitive_legal_detail\":401,\"legal_deadline_or_specific_procedure\":123,\"length\":3,\"dated_or_contact_specific\":1,\"legal_or_outdated_procedure\":2},\"rejectedTotal\":530,\"quality\":\"Downloaded official English QA API results, URL deduplicated. Legal, dated, contact-specific and potentially jurisdiction-sensitive instructions excluded. General US financial terminology explicitly labeled.\"},\"insertedQuestions\":0,\"linkedExistingQuestions\":0,\"records\":121,\"importedAt\":\"2026-12-02T08:06:24.1590493Z\"}"
+      }
+    ],
+    "externalRecords": 121,
+    "topics": 28,
+    "purposeAnswers": 216
+  },
+  "nativeImportIntegrity": {
+    "correct": 20,
+    "total": 20
+  },
+  "unstoredWrapperRetrieval": {
+    "correct": 10,
+    "total": 10
+  },
+  "failures": [],
+  "scope": "Import/retrieval integrity check derived from source records, not an independent answer-accuracy benchmark. Wrappers are absent from seed questions; they test wording tolerance without expected labels being sent to the engine."
+}

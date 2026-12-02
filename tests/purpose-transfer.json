@@ -1,0 +1,886 @@
+{
+  "description": "Authored transfer sample, prepared separately from corpus and user regressions before its first execution. Uses explicit topic/purpose metadata, semantic anchors, context and independent numeric oracles. First-pass report is preserved; any subsequent diagnosis makes later runs regression. Not independent human semantic grading.",
+  "scenarios": [
+    {
+      "id": "transfer-0",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Can you list reasons for inflation?",
+          "topic": "inflation",
+          "purpose": "causes",
+          "facts": [
+            [
+              "demand"
+            ],
+            [
+              "supply",
+              "cost"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-1",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What consequences does inflation have for cash savings?",
+          "topic": "inflation",
+          "purpose": "effects",
+          "facts": [
+            [
+              "purchasing"
+            ],
+            [
+              "less"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-2",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Explain the advantages of diversification.",
+          "topic": "diversification",
+          "purpose": "benefits",
+          "facts": [
+            [
+              "concentration"
+            ],
+            [
+              "company"
+            ],
+            [
+              "market risk"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-3",
+      "language": "en",
+      "turns": [
+        {
+          "text": "List the drawbacks of investing.",
+          "topic": "investing",
+          "purpose": "disadvantages",
+          "facts": [
+            [
+              "lose",
+              "loss"
+            ],
+            [
+              "liquidity"
+            ],
+            [
+              "fee"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-4",
+      "language": "en",
+      "turns": [
+        {
+          "text": "How should I manage debt repayment?",
+          "topic": "debt management",
+          "purpose": "how_to",
+          "facts": [
+            [
+              "minimum"
+            ],
+            [
+              "rate"
+            ],
+            [
+              "extra"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-5",
+      "language": "en",
+      "turns": [
+        {
+          "text": "How can we establish an emergency fund?",
+          "topic": "emergency fund",
+          "purpose": "how_to",
+          "facts": [
+            [
+              "small"
+            ],
+            [
+              "income"
+            ],
+            [
+              "reserve"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-6",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Explain the way a credit card works.",
+          "topic": "credit card",
+          "purpose": "explanation",
+          "facts": [
+            [
+              "issuer"
+            ],
+            [
+              "owe"
+            ],
+            [
+              "statement"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-7",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Give the disadvantages of credit cards.",
+          "topic": "credit card",
+          "purpose": "disadvantages",
+          "facts": [
+            [
+              "interest"
+            ],
+            [
+              "fee"
+            ],
+            [
+              "debt"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-8",
+      "language": "en",
+      "turns": [
+        {
+          "text": "How does a debit card spend money?",
+          "topic": "debit card",
+          "purpose": "explanation",
+          "facts": [
+            [
+              "account"
+            ],
+            [
+              "balance"
+            ],
+            [
+              "deduct",
+              "reserved"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-9",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Why can a credit score decrease?",
+          "topic": "credit score",
+          "purpose": "causes",
+          "facts": [
+            [
+              "late",
+              "missed"
+            ],
+            [
+              "utilization"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-10",
+      "language": "en",
+      "turns": [
+        {
+          "text": "How can I handle financial risk?",
+          "topic": "financial risk",
+          "purpose": "how_to",
+          "facts": [
+            [
+              "diversify"
+            ],
+            [
+              "liquidity"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-11",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What are the benefits of financial risk management?",
+          "topic": "financial risk management",
+          "purpose": "benefits",
+          "facts": [
+            [
+              "tradeoff",
+              "risk"
+            ],
+            [
+              "concentration",
+              "liquidity"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-12",
+      "language": "en",
+      "turns": [
+        {
+          "text": "How should I track monthly expenses?",
+          "topic": "expense tracking",
+          "purpose": "how_to",
+          "facts": [
+            [
+              "record"
+            ],
+            [
+              "subscription"
+            ],
+            [
+              "essential"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-13",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What benefits come from an emergency fund?",
+          "topic": "emergency fund",
+          "purpose": "benefits",
+          "facts": [
+            [
+              "unexpected"
+            ],
+            [
+              "debt",
+              "borrow"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-14",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Why might a budget deficit happen?",
+          "topic": "budget deficit",
+          "purpose": "causes",
+          "facts": [
+            [
+              "income"
+            ],
+            [
+              "cost",
+              "expense"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-15",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Explain the mechanism of compound interest.",
+          "topic": "compound interest",
+          "purpose": "explanation",
+          "facts": [
+            [
+              "principal"
+            ],
+            [
+              "period"
+            ],
+            [
+              "interest"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-16",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Give a practical example of opportunity cost.",
+          "topic": "opportunity cost",
+          "purpose": "examples",
+          "facts": [
+            [
+              "alternative"
+            ],
+            [
+              "forgone",
+              "forgo"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-17",
+      "language": "en",
+      "turns": [
+        {
+          "text": "How should I avoid bank fees?",
+          "topic": "bank fees",
+          "purpose": "how_to",
+          "facts": [
+            [
+              "fee"
+            ],
+            [
+              "balance"
+            ],
+            [
+              "overdraft"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-18",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What benefits might investing bring?",
+          "topic": "investing",
+          "purpose": "benefits",
+          "facts": [
+            [
+              "growth"
+            ],
+            [
+              "income"
+            ],
+            [
+              "loss"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-19",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Describe how a monthly budget functions.",
+          "topic": "monthly budget",
+          "purpose": "explanation",
+          "facts": [
+            [
+              "income"
+            ],
+            [
+              "actual"
+            ],
+            [
+              "adjust"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-20",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "شو مسببات التضخم؟",
+          "topic": "inflation",
+          "purpose": "causes",
+          "facts": [
+            [
+              "طلب"
+            ],
+            [
+              "تكاليف",
+              "عرض"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-21",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "ليش ممكن تنزل الدرجة الائتمانية؟",
+          "topic": "credit score",
+          "purpose": "causes",
+          "facts": [
+            [
+              "متاخره",
+              "فائته"
+            ],
+            [
+              "ائتمان"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-22",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "كيف ببلش بصندوق طوارئ صغير؟",
+          "topic": "emergency fund",
+          "purpose": "how_to",
+          "facts": [
+            [
+              "ادخار"
+            ],
+            [
+              "دخل"
+            ],
+            [
+              "احتياط"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-23",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "شو مخاطر بطاقة الائتمان وسلبياتها؟",
+          "topic": "credit card",
+          "purpose": "disadvantages",
+          "facts": [
+            [
+              "فوائد"
+            ],
+            [
+              "رسوم"
+            ],
+            [
+              "ديون"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-24",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "اعطيني مثال عن تكلفة الفرصة البديلة",
+          "topic": "opportunity cost",
+          "purpose": "examples",
+          "facts": [
+            [
+              "بديل"
+            ],
+            [
+              "طوارئ"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-25",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "كيف بتشتغل الفائدة المركبة؟",
+          "topic": "compound interest",
+          "purpose": "explanation",
+          "facts": [
+            [
+              "رصيد"
+            ],
+            [
+              "فائده"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-26",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "احكيلي شو فوائد الادخار",
+          "topic": "saving",
+          "purpose": "benefits",
+          "facts": [
+            [
+              "احتياط"
+            ],
+            [
+              "اقتراض"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-27",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "شو نتائج التضخم على القوة الشرائية؟",
+          "topic": "inflation",
+          "purpose": "effects",
+          "facts": [
+            [
+              "شرائيه"
+            ],
+            [
+              "اقل",
+              "تقل"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-28",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "كيف بنظم الميزانية الشهرية؟",
+          "topic": "monthly budget",
+          "purpose": "how_to",
+          "facts": [
+            [
+              "دخل"
+            ],
+            [
+              "مصاريف"
+            ],
+            [
+              "تتبع"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-29",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "شو فوائد إدارة المخاطر المالية؟",
+          "topic": "financial risk management",
+          "purpose": "benefits",
+          "facts": [
+            [
+              "مخاطر"
+            ],
+            [
+              "سيوله",
+              "تركيز"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-30",
+      "language": "en",
+      "turns": [
+        {
+          "text": "How are debit and credit cards different?",
+          "purpose": "comparison",
+          "facts": [
+            [
+              "borrow"
+            ],
+            [
+              "account"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-31",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Compare revenue against profit.",
+          "purpose": "comparison",
+          "facts": [
+            [
+              "expense"
+            ],
+            [
+              "revenue"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-32",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Compare saving versus investing.",
+          "purpose": "comparison",
+          "facts": [
+            [
+              "risk"
+            ],
+            [
+              "near"
+            ],
+            [
+              "long"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-33",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "قارن الأسهم والسندات",
+          "purpose": "comparison",
+          "facts": [
+            [
+              "ملكيه"
+            ],
+            [
+              "دين"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-34",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Compare APR versus APY.",
+          "purpose": "comparison",
+          "facts": [
+            [
+              "compounding"
+            ],
+            [
+              "annual"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-35",
+      "language": "en",
+      "turns": [
+        {
+          "text": "How do assets and liabilities differ?",
+          "purpose": "comparison",
+          "facts": [
+            [
+              "resources"
+            ],
+            [
+              "obligations"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-36",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Compare fixed and variable expenses.",
+          "purpose": "comparison",
+          "facts": [
+            [
+              "stable"
+            ],
+            [
+              "changes"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transfer-37",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Explain inflation.",
+          "topic": "inflation",
+          "purpose": "explanation",
+          "facts": [
+            [
+              "basket"
+            ]
+          ]
+        },
+        {
+          "text": "What causes it?",
+          "topic": "inflation",
+          "purpose": "causes",
+          "context": true,
+          "facts": [
+            [
+              "demand"
+            ]
+          ]
+        },
+        {
+          "text": "And its effects?",
+          "topic": "inflation",
+          "purpose": "effects",
+          "context": true,
+          "facts": [
+            [
+              "purchasing"
+            ]
+          ]
+        },
+        {
+          "text": "What is an emergency fund?",
+          "facts": [
+            [
+              "unexpected"
+            ]
+          ]
+        },
+        {
+          "text": "How do I build it?",
+          "facts": [
+            [
+              "small"
+            ],
+            [
+              "income"
+            ]
+          ],
+          "context": true
+        }
+      ]
+    },
+    {
+      "id": "transfer-38",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Compare Java and an unknown Zorbax language.",
+          "reject": true
+        }
+      ]
+    },
+    {
+      "id": "transfer-39",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What are the benefits of a fictional quux device?",
+          "reject": true
+        }
+      ]
+    },
+    {
+      "id": "transfer-40",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Tell me the current price of a nonexistent stock.",
+          "reject": true
+        }
+      ]
+    },
+    {
+      "id": "transfer-41",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Calculate simple interest principal 1200 rate 5% for 2 years.",
+          "values": {
+            "interest": 120
+          }
+        }
+      ]
+    },
+    {
+      "id": "transfer-42",
+      "language": "en",
+      "turns": [
+        {
+          "text": "If I save 75 every month for 18 months, how much?",
+          "values": {
+            "total": 1350
+          }
+        }
+      ]
+    },
+    {
+      "id": "transfer-43",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Calculate compound interest principal 1000 rate 10% for 2 years annually.",
+          "values": {
+            "total": 1210
+          }
+        }
+      ]
+    }
+  ]
+}

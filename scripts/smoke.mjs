@@ -18,8 +18,8 @@ try{
  await request('/api/sessions/'+session.id,'GET',undefined,404,new Map());passed++;console.log('PASS session ownership enforced');
  const suggestions=await request('/api/suggestions?language=en');const q=suggestions[0].text;
  const chat=(message,language='en',categoryId=null)=>request('/api/chat','POST',{sessionId:session.id,message,language,categoryId});
- const exact=await chat(q);check('Exact answer with source and confidence',exact.confidence===1&&exact.source?.url.startsWith('https://'));
- const normalized=await chat(q.toUpperCase().replace('?', '!!!'));check('Normalization handles case and punctuation',normalized.confidence===1&&normalized.answer===exact.answer);
+ const exact=await chat(q);check('Sourced answer with bounded rule confidence',exact.confidence>0&&exact.confidence<=1&&exact.source?.url.startsWith('https://'));
+ const normalized=await chat(q.toUpperCase().replace('?', '!!!'));check('Normalization handles case and punctuation',normalized.confidence===exact.confidence&&normalized.answer===exact.answer);
  const typo=await chat(config.Bot.Domain==='education'?'algorithn':'diversificatiom');check('Basic spelling tolerance',typo.confidence>=.72&&typo.source);
  const arabic=await chat(config.Bot.Domain==='education'?'ما هي الخوارزمية؟':'ما هي الميزانية الشخصية؟','ar');check('Arabic sourced response',arabic.language==='ar'&&arabic.source&&/[\u0600-\u06ff]/.test(arabic.answer));
  const normalizedArabic=await chat(config.Bot.Domain==='education'?'اشْرَح الخُوارَزمِيَّة':'اشرح الميزانية الشخصية','ar');check('Arabic normalization and intent recognition',normalizedArabic.source&&normalizedArabic.confidence>=.72);

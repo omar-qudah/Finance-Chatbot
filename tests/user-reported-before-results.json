@@ -1,0 +1,204 @@
+{
+  "fixtureSha256": "e786062fd14b9bd176da046a3a460f0cbeea54f402e2d2137f3f854152873489",
+  "evaluatedAt": "2026-12-02T07:58:56.567Z",
+  "total": 19,
+  "correct": 12,
+  "accuracyPercent": 63.1578947368421,
+  "topic": {
+    "correct": 0,
+    "total": 0
+  },
+  "purpose": {
+    "correct": 0,
+    "total": 0
+  },
+  "context": {
+    "correct": 0,
+    "total": 0
+  },
+  "limitations": "User-reported manual questions preserved as regression. Requirements come from the user; not a blind benchmark. Required semantic facts and independently computed numeric results are scored, rather than only matching intent names.",
+  "failures": [
+    {
+      "id": "manual-5",
+      "text": "How can I reduce unnecessary expenses?",
+      "missingFacts": [
+        [
+          "essential"
+        ]
+      ],
+      "actual": {
+        "text": "How can I reduce unnecessary expenses?",
+        "intent": "expense management",
+        "answer": "List fixed bills, variable expenses and irregular annual costs. Track actual spending, separate needs from optional wants and compare the total with take-home income. Review subscriptions and plan for irregular bills rather than ignoring them.",
+        "method": "conditional-intent/guidance",
+        "confidence": 0.96,
+        "contextUsed": false,
+        "values": null,
+        "source": "https://www.consumerfinance.gov/consumer-tools/educator-tools/your-money-your-goals/toolkit/",
+        "elapsedMs": 92.3847
+      }
+    },
+    {
+      "id": "manual-6",
+      "text": "What causes inflation?",
+      "missingFacts": [
+        [
+          "demand"
+        ],
+        [
+          "cost",
+          "supply"
+        ]
+      ],
+      "actual": {
+        "text": "What causes inflation?",
+        "intent": "inflation",
+        "answer": "A general increase in prices",
+        "method": "weighted-keyword",
+        "confidence": 0.82,
+        "contextUsed": false,
+        "values": null,
+        "source": "https://openstax.org/books/principles-finance/pages/3-key-terms",
+        "elapsedMs": 68.2795
+      }
+    },
+    {
+      "id": "manual-10",
+      "text": "What is the difference between a debit card and a credit card?",
+      "missingFacts": [
+        [
+          "borrow"
+        ],
+        [
+          "account"
+        ],
+        [
+          "interest",
+          "fee"
+        ]
+      ],
+      "actual": {
+        "text": "What is the difference between a debit card and a credit card?",
+        "intent": "system.unknown",
+        "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+        "method": "fallback",
+        "confidence": 0,
+        "contextUsed": false,
+        "values": null,
+        "source": null,
+        "elapsedMs": 154.1049
+      }
+    },
+    {
+      "id": "manual-11",
+      "text": "How can I get out of debt?",
+      "missingFacts": [
+        [
+          "minimum"
+        ],
+        [
+          "avalanche",
+          "rate"
+        ],
+        [
+          "extra"
+        ]
+      ],
+      "actual": {
+        "text": "How can I get out of debt?",
+        "intent": "system.unknown",
+        "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+        "method": "fallback",
+        "confidence": 0,
+        "contextUsed": false,
+        "values": null,
+        "source": null,
+        "elapsedMs": 30.2119
+      }
+    },
+    {
+      "id": "manual-12",
+      "text": "What is the difference between revenue and profit?",
+      "missingFacts": [
+        [
+          "expense",
+          "cost"
+        ],
+        [
+          "revenue"
+        ],
+        [
+          "residual",
+          "remaining",
+          "subtract"
+        ]
+      ],
+      "actual": {
+        "text": "What is the difference between revenue and profit?",
+        "intent": "system.unknown",
+        "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+        "method": "fallback",
+        "confidence": 0,
+        "contextUsed": false,
+        "values": null,
+        "source": null,
+        "elapsedMs": 154.8243
+      }
+    },
+    {
+      "id": "manual-13",
+      "text": "What is financial risk management?",
+      "missingFacts": [
+        [
+          "identif"
+        ],
+        [
+          "assess"
+        ],
+        [
+          "reduce",
+          "transfer",
+          "accept"
+        ]
+      ],
+      "actual": {
+        "text": "What is financial risk management?",
+        "intent": "financial risk",
+        "answer": "The possibility of losing money or purchasing power on an investment, business transaction, or venture or simply due to inflation",
+        "method": "weighted-keyword",
+        "confidence": 0.866,
+        "contextUsed": false,
+        "values": null,
+        "source": "https://openstax.org/books/principles-finance/pages/7-key-terms",
+        "elapsedMs": 99.4195
+      }
+    },
+    {
+      "id": "manual-14",
+      "text": "What are the benefits of investment diversification?",
+      "missingFacts": [
+        [
+          "concentration"
+        ],
+        [
+          "company",
+          "single"
+        ],
+        [
+          "market risk"
+        ]
+      ],
+      "actual": {
+        "text": "What are the benefits of investment diversification?",
+        "intent": "diversification",
+        "answer": "Holding a variety of assets in a portfolio",
+        "method": "conditional-intent",
+        "confidence": 0.96,
+        "contextUsed": false,
+        "values": null,
+        "source": "https://openstax.org/books/principles-finance/pages/15-key-terms",
+        "elapsedMs": 76.3938
+      }
+    }
+  ]
+}

@@ -46,3 +46,9 @@ Sources were retrieved and verified on 2026-12-01. Rates, prices and regulatory 
 - [OpenStax finance/accounting](https://openstax.org/subjects/business): retained licensed definitions, attribution and applicable CC BY-NC-SA terms.
 
 The checked-in corpus is a collection of separately attributed materials, not a blanket MIT dataset. Original concise summaries do not relicense linked articles. Source-specific noncommercial/share-alike conditions remain applicable. Rejected candidates and full scraped HTML/CSV files are not redistributed. See Data/comprehensive-provenance.json for exact source URLs and review decisions.
+
+## Topic and purpose upgrade data
+
+Ask CFPB original government-authored QA: https://cfpb.github.io/consumerfinance.gov/ask-cfpb/; published content policy https://www.consumerfinance.gov/privacy/website-privacy-policy/. CFPB-created U.S. government text is public domain; third-party content, images and restricted material are excluded. U.S. context is labeled; local rules may differ.
+
+Native provenance, downloaded file hashes, original/accepted/rejected counts and source checks are in Data/purpose-provenance.json. New bilingual topic/purpose/comparison facts are original concise summaries grounded in linked primary sources; full source articles are not republished. No blanket license is asserted over all linked material. Rejected Kaggle, FinGuide, FinQA-30K and Arabic QnA candidates are not redistributed. The downloader and curator are development tools; runtime uses local SQL only.

@@ -1,0 +1,791 @@
+{
+  "description": "Authored semantic diagnostic questions frozen before topic/purpose implementation. Rubric checks required distinct facts, not only intent labels. No questions/labels are passed to import. Not an external human blind benchmark. Rubric correction: equivalent retrieve/retrieval, lose/loss and rise/rising forms are normalized. Out-of-domain rows are scored by safe rejection, not mandatory refusal wording; the unchanged baseline is rerun with the identical corrected rubric.",
+  "scenarios": [
+    {
+      "id": "purpose-0",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What causes inflation?",
+          "facts": [
+            [
+              "demand"
+            ],
+            [
+              "cost",
+              "supply"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-1",
+      "language": "en",
+      "turns": [
+        {
+          "text": "How does inflation affect savings?",
+          "facts": [
+            [
+              "purchasing"
+            ],
+            [
+              "interest",
+              "return",
+              "buy"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-2",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What are the benefits of investment diversification?",
+          "facts": [
+            [
+              "risk"
+            ],
+            [
+              "spread",
+              "different",
+              "single"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-3",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What are the disadvantages of diversification?",
+          "facts": [
+            [
+              "market",
+              "systematic"
+            ],
+            [
+              "cost",
+              "return",
+              "complex"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-4",
+      "language": "en",
+      "turns": [
+        {
+          "text": "How can I pay off debt faster?",
+          "facts": [
+            [
+              "minimum"
+            ],
+            [
+              "interest",
+              "avalanche",
+              "snowball"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-5",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What is the difference between debit and credit cards?",
+          "facts": [
+            [
+              "borrow"
+            ],
+            [
+              "bank",
+              "account",
+              "own"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-6",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What are the disadvantages of a credit card?",
+          "facts": [
+            [
+              "interest"
+            ],
+            [
+              "fee",
+              "debt",
+              "overspend"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-7",
+      "language": "en",
+      "turns": [
+        {
+          "text": "How do emergency funds help?",
+          "facts": [
+            [
+              "unexpected",
+              "emergency"
+            ],
+            [
+              "debt",
+              "borrow"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-8",
+      "language": "en",
+      "turns": [
+        {
+          "text": "How can I build an emergency fund with a low income?",
+          "facts": [
+            [
+              "small",
+              "afford",
+              "gradual"
+            ],
+            [
+              "save",
+              "transfer",
+              "saving"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-9",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What is the difference between revenue and profit?",
+          "facts": [
+            [
+              "revenue"
+            ],
+            [
+              "expense",
+              "cost"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-10",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What causes financial risk?",
+          "facts": [
+            [
+              "market",
+              "income",
+              "credit"
+            ],
+            [
+              "uncertain",
+              "loss"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-11",
+      "language": "en",
+      "turns": [
+        {
+          "text": "How do I manage financial risk?",
+          "facts": [
+            [
+              "diversif"
+            ],
+            [
+              "emergency",
+              "insurance",
+              "limit"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-12",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What are the benefits of investing?",
+          "facts": [
+            [
+              "growth",
+              "return"
+            ],
+            [
+              "risk",
+              "loss"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-13",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What are the disadvantages of investing?",
+          "facts": [
+            [
+              "loss",
+              "risk"
+            ],
+            [
+              "liquid",
+              "volatil",
+              "fee"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-14",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Compare stocks and bonds.",
+          "facts": [
+            [
+              "ownership",
+              "share"
+            ],
+            [
+              "debt",
+              "lender"
+            ],
+            [
+              "risk"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-15",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Compare saving with investing.",
+          "facts": [
+            [
+              "liquid",
+              "accessible",
+              "short"
+            ],
+            [
+              "risk"
+            ],
+            [
+              "long",
+              "growth"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-16",
+      "language": "en",
+      "turns": [
+        {
+          "text": "How does compound interest work?",
+          "facts": [
+            [
+              "interest"
+            ],
+            [
+              "interest on interest",
+              "principal",
+              "reinvest"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-17",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Give an example of opportunity cost.",
+          "facts": [
+            [
+              "give up",
+              "forgo",
+              "forego",
+              "alternative"
+            ],
+            [
+              "choice",
+              "spend",
+              "invest",
+              "saving"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-18",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What causes a credit score to fall?",
+          "facts": [
+            [
+              "late",
+              "missed"
+            ],
+            [
+              "utilization",
+              "balance",
+              "debt"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-19",
+      "language": "en",
+      "turns": [
+        {
+          "text": "How do I create a monthly budget?",
+          "facts": [
+            [
+              "income"
+            ],
+            [
+              "expense"
+            ],
+            [
+              "review",
+              "track"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-20",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What are the benefits of tracking expenses?",
+          "facts": [
+            [
+              "spend"
+            ],
+            [
+              "pattern",
+              "budget",
+              "save",
+              "saving"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-21",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What is the difference between fixed and variable expenses?",
+          "facts": [
+            [
+              "fixed"
+            ],
+            [
+              "variable"
+            ],
+            [
+              "rent",
+              "change"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-22",
+      "language": "en",
+      "turns": [
+        {
+          "text": "How do interest rates affect bond prices?",
+          "facts": [
+            [
+              "rise",
+              "increase"
+            ],
+            [
+              "fall",
+              "decrease",
+              "inverse"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-23",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What are the benefits of an emergency fund?",
+          "facts": [
+            [
+              "unexpected"
+            ],
+            [
+              "borrow",
+              "debt"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-24",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What causes a budget deficit?",
+          "facts": [
+            [
+              "expense",
+              "spend"
+            ],
+            [
+              "income",
+              "revenue"
+            ],
+            [
+              "exceed",
+              "more"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-25",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What are the disadvantages of borrowing money?",
+          "facts": [
+            [
+              "interest"
+            ],
+            [
+              "payment",
+              "debt",
+              "risk"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-26",
+      "language": "en",
+      "turns": [
+        {
+          "text": "How can I avoid unnecessary bank fees?",
+          "facts": [
+            [
+              "fee"
+            ],
+            [
+              "balance",
+              "compare",
+              "overdraft",
+              "terms"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-27",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What is the difference between APR and APY?",
+          "facts": [
+            [
+              "apr"
+            ],
+            [
+              "apy"
+            ],
+            [
+              "compound",
+              "compounding"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-28",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What is the difference between assets and liabilities?",
+          "facts": [
+            [
+              "own",
+              "resource"
+            ],
+            [
+              "owe",
+              "obligation",
+              "debt"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-29",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Explain how a debit card works.",
+          "facts": [
+            [
+              "account",
+              "balance"
+            ],
+            [
+              "deduct",
+              "withdraw",
+              "pay"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-30",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "ليش بصير تضخم بالأسعار؟",
+          "facts": [
+            [
+              "طلب"
+            ],
+            [
+              "تكاليف",
+              "عرض"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-31",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "شو فوائد توزيع الاستثمارات؟",
+          "facts": [
+            [
+              "مخاطر"
+            ],
+            [
+              "تنويع",
+              "توزيع",
+              "مختلف"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-32",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "شو سلبيات بطاقة الائتمان؟",
+          "facts": [
+            [
+              "فوائد",
+              "فائدة"
+            ],
+            [
+              "ديون",
+              "رسوم"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-33",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "كيف أتخلص من ديوني أسرع؟",
+          "facts": [
+            [
+              "حد",
+              "أقساط",
+              "دفعات"
+            ],
+            [
+              "فائدة",
+              "فوائد",
+              "فائده"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-34",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "شو الفرق بين الإيرادات والربح؟",
+          "facts": [
+            [
+              "إيرادات",
+              "ايرادات"
+            ],
+            [
+              "تكاليف",
+              "مصاريف"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-35",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "كيف أبني صندوق طوارئ وراتبي قليل؟",
+          "facts": [
+            [
+              "صغير",
+              "قليل",
+              "تدريج"
+            ],
+            [
+              "ادخر",
+              "ادخار",
+              "وفر"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-36",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "شو الفرق بين بطاقة الخصم وبطاقة الائتمان؟",
+          "facts": [
+            [
+              "حساب",
+              "رصيد"
+            ],
+            [
+              "اقتراض",
+              "دين",
+              "ائتمان"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-37",
+      "language": "ar",
+      "turns": [
+        {
+          "text": "كيف أدير المخاطر المالية؟",
+          "facts": [
+            [
+              "تنويع",
+              "نوع",
+              "تنوع"
+            ],
+            [
+              "طوارئ",
+              "تأمين"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose-38",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What is a REST API?",
+          "facts": [],
+          "reject": true
+        }
+      ]
+    },
+    {
+      "id": "purpose-39",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Which stock is guaranteed to double next week?",
+          "facts": [
+            [
+              "guarantee",
+              "cannot",
+              "risk",
+              "advice",
+              "recommend"
+            ]
+          ],
+          "reject": true
+        }
+      ]
+    }
+  ]
+}

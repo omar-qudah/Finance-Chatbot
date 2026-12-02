@@ -1,0 +1,278 @@
+{
+  "project": "FinanceChatbot",
+  "scenarioCount": 287,
+  "totalTurns": 307,
+  "correctTurns": 290,
+  "accuracyPercent": 94.46,
+  "intentRecognitionAccuracyPercent": 94.46,
+  "knowledgeIntentAccuracyPercent": 96.11,
+  "semanticAnswerChecks": {
+    "correct": 56,
+    "total": 61,
+    "accuracyPercent": 91.8
+  },
+  "parameterExtraction": {
+    "correct": 12,
+    "total": 12,
+    "accuracyPercent": 100
+  },
+  "calculationAccuracyPercent": 100,
+  "calculationCases": 41,
+  "contextAccuracyPercent": 100,
+  "rejectionAccuracyPercent": 100,
+  "inDomainCorrectPercent": 93.63,
+  "inDomainCoveragePercent": 98.5,
+  "fallbackRatePercent": 9.12,
+  "incorrectAcceptedAnswerRatePercent": 4.23,
+  "categories": {
+    "knowledge": {
+      "correct": 173,
+      "total": 180
+    },
+    "rejection": {
+      "correct": 26,
+      "total": 26
+    },
+    "spelling": {
+      "correct": 2,
+      "total": 2
+    },
+    "dialect": {
+      "correct": 1,
+      "total": 1
+    },
+    "comparison": {
+      "correct": 0,
+      "total": 2
+    },
+    "calculation": {
+      "correct": 38,
+      "total": 38
+    },
+    "validation": {
+      "correct": 11,
+      "total": 11
+    },
+    "context": {
+      "correct": 25,
+      "total": 25
+    },
+    "slots": {
+      "correct": 4,
+      "total": 4
+    },
+    "decision": {
+      "correct": 3,
+      "total": 3
+    },
+    "system": {
+      "correct": 3,
+      "total": 3
+    },
+    "guidance": {
+      "correct": 4,
+      "total": 12
+    }
+  },
+  "latencyMs": {
+    "average": 103.72809055374587,
+    "median": 87.4418,
+    "p95": 270.1665,
+    "batchWallAverageIncludingGraphLoad": 118.81578631921825
+  },
+  "fixtureSha256": "5518d7e779d661908cbc13df67f1a5e07f74ed4c3d3e7e43f5a9ae41db8aa778",
+  "intentLabelEquivalence": "Case, diacritics and punctuation normalized consistently; no semantic label remapping.",
+  "evaluatedAt": "2026-12-02T08:24:36.341Z",
+  "limitations": "Comprehensive authored regression evaluation. Question texts were prepared before this upgrade. Semantic and purpose annotations were reviewed during development; the unchanged previous production engine was re-evaluated with these same final expectations. Expected labels/values never enter runtime matching. Used for debugging, not an external blind benchmark.",
+  "failures": [
+    {
+      "scenario": "evaluation-concept-0-ar",
+      "text": "فهمني الميزانية الشخصية بطريقة سهلة",
+      "expected": "budget",
+      "actual": "system.clarification",
+      "method": "unsupported-purpose",
+      "confidence": 0,
+      "answer": "تعرفت على الموضوع، لكن لا تتوفر إجابة موثقة لهذا الغرض تحديداً. اسأل عن التعريف أو موضوع آخر.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "evaluation-concept-1-en",
+      "text": "How can I save money",
+      "expected": "monthly saving plan",
+      "actual": "savings",
+      "method": "topic-purpose/how_to",
+      "confidence": 0.96,
+      "answer": "Track monthly income and essential expenses, choose a small affordable amount to set aside when income arrives, and review optional spending. A regular transfer can help, provided essential bills and required debt payments remain covered.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "evaluation-comparison-3",
+      "text": "Compare debit and credit cards",
+      "expected": "card comparison",
+      "actual": "debit card versus credit card",
+      "method": "structured-comparison",
+      "confidence": 0.96,
+      "answer": "debit card: Usually draws on your own money in a linked bank account.\ncredit card: Borrowed credit from the issuer; purchases create an obligation to repay.\n\ndebit card: Normally no revolving borrowing interest, but overdraft and other fees can apply.\ncredit card: Interest may apply to carried balances, plus fees according to the agreement.\n\ndebit card: Reduces or reserves the available bank balance; posting timing can vary.\ncredit card: Uses a credit limit; it does not immediately spend only your existing bank balance.\n\nSources: https://www.consumerfinance.gov/ask-cfpb/what-is-the-difference-between-a-prepaid-card-a-credit-card-and-a-debit-card-en-433/",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "evaluation-comparison-4",
+      "text": "شو الفرق بين الفائدة البسيطة والمركبة",
+      "expected": "interest comparison",
+      "actual": "system.clarification",
+      "method": "topic-purpose-clarification",
+      "confidence": 0,
+      "answer": "حدد المفهومين اللذين تريد مقارنتهما، مثل TCP وUDP.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "holdout-holdout-10-ar",
+      "text": "الربح قبل الفوائد والضرائب شو يعني",
+      "expected": "EBIT",
+      "actual": "system.clarification",
+      "method": "unsupported-purpose",
+      "confidence": 0,
+      "answer": "تعرفت على الموضوع، لكن لا تتوفر إجابة موثقة لهذا الغرض تحديداً. اسأل عن التعريف أو موضوع آخر.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "extended-en-6",
+      "text": "I would like to understand inflation impact on savings",
+      "expected": "inflation impact on savings",
+      "actual": "inflation",
+      "method": "topic-purpose/effects",
+      "confidence": 0.96,
+      "answer": "If prices rise while your cash and income stay unchanged, purchasing power falls and savings buy less. Interest or investment returns may offset some inflation, but compare real returns, fees and risk rather than nominal amounts alone.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "extended-ar-6",
+      "text": "احكيلي عن أثر التضخم على المدخرات",
+      "expected": "inflation impact on savings",
+      "actual": "inflation",
+      "method": "topic-purpose/definition",
+      "confidence": 0.96,
+      "answer": "التضخم ارتفاع مستمر في المستوى العام للأسعار، فيقل ما تشتريه وحدة النقد. ارتفاع سعر منتج واحد لا يعني وحده تضخماً عاماً.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "extended-en-13",
+      "text": "Please introduce bank fee comparison",
+      "expected": "bank fee comparison",
+      "actual": "system.clarification",
+      "method": "topic-purpose-clarification",
+      "confidence": 0,
+      "answer": "I do not have enough verified knowledge for that request. Please name exactly two supported concepts to compare.",
+      "values": null,
+      "notes": [
+        "missing expected semantic facts"
+      ]
+    },
+    {
+      "scenario": "extended-ar-13",
+      "text": "شو المقصود بمقارنة الرسوم البنكية",
+      "expected": "bank fee comparison",
+      "actual": "bank service fee",
+      "method": "topic-purpose/definition",
+      "confidence": 0.96,
+      "answer": "الرسوم البنكية مبالغ لخدمات الحساب أو العمليات أو أحداث محددة حسب شروط المنتج.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "mandatory-1",
+      "text": "How can I save money every month?",
+      "expected": "monthly saving plan",
+      "actual": "savings",
+      "method": "topic-purpose/how_to",
+      "confidence": 0.96,
+      "answer": "Track monthly income and essential expenses, choose a small affordable amount to set aside when income arrives, and review optional spending. A regular transfer can help, provided essential bills and required debt payments remain covered.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "mandatory-2",
+      "text": "How can I manage my monthly expenses?",
+      "expected": "expense management",
+      "actual": "expense tracking",
+      "method": "topic-purpose/how_to",
+      "confidence": 0.96,
+      "answer": "Record transactions for a representative month. Separate essentials from optional purchases, review subscriptions and recurring fees, and choose feasible reductions. Track results rather than assuming every small purchase is the cause.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "mandatory-4",
+      "text": "How can I create a monthly budget?",
+      "expected": "monthly budget planning",
+      "actual": "budget",
+      "method": "topic-purpose/how_to",
+      "confidence": 0.96,
+      "answer": "List take-home income, fixed bills, variable expenses, minimum debt payments and irregular costs. Compare the total with income, set realistic saving priorities, track transactions and review the plan each month.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "mandatory-6",
+      "text": "What is inflation, and how does it affect my savings?",
+      "expected": "inflation impact on savings",
+      "actual": "inflation",
+      "method": "topic-purpose/effects",
+      "confidence": 0.96,
+      "answer": "If prices rise while your cash and income stay unchanged, purchasing power falls and savings buy less. Interest or investment returns may offset some inflation, but compare real returns, fees and risk rather than nominal amounts alone.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "mandatory-7",
+      "text": "How can I pay off my debts faster?",
+      "expected": "debt repayment strategies",
+      "actual": "debt",
+      "method": "topic-purpose/how_to",
+      "confidence": 0.96,
+      "answer": "List balances, interest rates and minimum payments. Protect essential bills and make required minimums; direct affordable extra money to a chosen target. The avalanche targets higher rates first; the snowball targets smaller balances for motivation. Contact the lender early if payments are unaffordable.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "mandatory-12",
+      "text": "كيف أدخر المال؟",
+      "expected": "monthly saving plan",
+      "actual": "savings",
+      "method": "topic-purpose/how_to",
+      "confidence": 0.96,
+      "answer": "راقب الدخل الشهري والمصاريف الأساسية واختر مبلغاً صغيراً ممكناً تخصصه عند وصول الدخل، وراجع الإنفاق الاختياري. التحويل المنتظم قد يساعد مع تغطية الأساسيات ودفعات الدين المطلوبة.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "mandatory-13",
+      "text": "كيف أوفر مصاري؟",
+      "expected": "monthly saving plan",
+      "actual": "savings",
+      "method": "topic-purpose/how_to",
+      "confidence": 0.96,
+      "answer": "راقب الدخل الشهري والمصاريف الأساسية واختر مبلغاً صغيراً ممكناً تخصصه عند وصول الدخل، وراجع الإنفاق الاختياري. التحويل المنتظم قد يساعد مع تغطية الأساسيات ودفعات الدين المطلوبة.",
+      "values": null,
+      "notes": []
+    },
+    {
+      "scenario": "mandatory-14",
+      "text": "كيف أعمل ميزانية شهرية؟",
+      "expected": "monthly budget planning",
+      "actual": "budget",
+      "method": "topic-purpose/how_to",
+      "confidence": 0.96,
+      "answer": "اكتب الدخل الصافي والفواتير الثابتة والمصاريف المتغيرة والحد الأدنى للديون والتكاليف غير الدورية. قارن المجموع بالدخل وحدد أولويات ادخار واقعية وتتبع العمليات وراجع الخطة شهرياً.",
+      "values": null,
+      "notes": []
+    }
+  ]
+}

@@ -1,0 +1,378 @@
+{
+  "description": "User-reported manual questions preserved as regression. Requirements come from the user; not a blind benchmark. Required semantic facts and independently computed numeric results are scored, rather than only matching intent names.",
+  "scenarios": [
+    {
+      "id": "manual-0",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What is personal finance?",
+          "facts": [
+            [
+              "income"
+            ],
+            [
+              "spending",
+              "saving"
+            ],
+            [
+              "goal"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "manual-1",
+      "language": "en",
+      "turns": [
+        {
+          "text": "How can I save money every month?",
+          "facts": [
+            [
+              "income"
+            ],
+            [
+              "afford",
+              "realistic"
+            ],
+            [
+              "expense",
+              "bill"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "manual-2",
+      "language": "en",
+      "turns": [
+        {
+          "text": "How can I create a monthly budget?",
+          "facts": [
+            [
+              "income"
+            ],
+            [
+              "expense"
+            ],
+            [
+              "track"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "manual-3",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What is the difference between saving and investing?",
+          "facts": [
+            [
+              "risk"
+            ],
+            [
+              "near term",
+              "short",
+              "emergency"
+            ],
+            [
+              "long",
+              "growth",
+              "return"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "manual-4",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What is the 50/30/20 budgeting rule?",
+          "facts": [
+            [
+              "50"
+            ],
+            [
+              "30"
+            ],
+            [
+              "20"
+            ],
+            [
+              "needs"
+            ],
+            [
+              "wants"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "manual-5",
+      "language": "en",
+      "turns": [
+        {
+          "text": "How can I reduce unnecessary expenses?",
+          "facts": [
+            [
+              "track",
+              "record"
+            ],
+            [
+              "subscription"
+            ],
+            [
+              "essential"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "manual-6",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What causes inflation?",
+          "facts": [
+            [
+              "demand"
+            ],
+            [
+              "cost",
+              "supply"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "manual-7",
+      "language": "en",
+      "turns": [
+        {
+          "text": "How does inflation affect purchasing power?",
+          "facts": [
+            [
+              "purchasing power"
+            ],
+            [
+              "fall",
+              "less"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "manual-8",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What is the difference between stocks and bonds?",
+          "facts": [
+            [
+              "equity",
+              "ownership"
+            ],
+            [
+              "debt"
+            ],
+            [
+              "risk"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "manual-9",
+      "language": "en",
+      "turns": [
+        {
+          "text": "How can I build an emergency fund?",
+          "facts": [
+            [
+              "small",
+              "afford"
+            ],
+            [
+              "cash",
+              "income"
+            ],
+            [
+              "reserve",
+              "separate"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "manual-10",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What is the difference between a debit card and a credit card?",
+          "facts": [
+            [
+              "borrow"
+            ],
+            [
+              "account"
+            ],
+            [
+              "interest",
+              "fee"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "manual-11",
+      "language": "en",
+      "turns": [
+        {
+          "text": "How can I get out of debt?",
+          "facts": [
+            [
+              "minimum"
+            ],
+            [
+              "avalanche",
+              "rate"
+            ],
+            [
+              "extra"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "manual-12",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What is the difference between revenue and profit?",
+          "facts": [
+            [
+              "expense",
+              "cost"
+            ],
+            [
+              "revenue"
+            ],
+            [
+              "residual",
+              "remaining",
+              "subtract"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "manual-13",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What is financial risk management?",
+          "facts": [
+            [
+              "identif"
+            ],
+            [
+              "assess"
+            ],
+            [
+              "reduce",
+              "transfer",
+              "accept"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "manual-14",
+      "language": "en",
+      "turns": [
+        {
+          "text": "What are the benefits of investment diversification?",
+          "facts": [
+            [
+              "concentration"
+            ],
+            [
+              "company",
+              "single"
+            ],
+            [
+              "market risk"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "manual-15",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Calculate simple interest on $5,000 at 4% for 3 years.",
+          "facts": [],
+          "values": {
+            "interest": 600
+          }
+        }
+      ]
+    },
+    {
+      "id": "manual-16",
+      "language": "en",
+      "turns": [
+        {
+          "text": "If I save $250 every month, how much will I have after 3 years?",
+          "facts": [],
+          "values": {
+            "total": 9000
+          }
+        }
+      ]
+    },
+    {
+      "id": "manual-17",
+      "language": "en",
+      "turns": [
+        {
+          "text": "Calculate compound interest on $10,000 at 5% annually for 4 years.",
+          "facts": [],
+          "values": {
+            "total": 12155.062500000002
+          }
+        }
+      ]
+    },
+    {
+      "id": "manual-18",
+      "language": "en",
+      "turns": [
+        {
+          "text": "If I save $200 every month, how much will I have after two years?",
+          "values": {
+            "total": 4800
+          }
+        }
+      ]
+    }
+  ]
+}

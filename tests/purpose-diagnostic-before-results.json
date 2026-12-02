@@ -1,0 +1,712 @@
+{
+  "fixtureSha256": "a13c5bf9145f6edfe9f6bc134d9a79ed932db2ab21033533d691cd83e46f48df",
+  "evaluatedAt": "2026-12-02T07:58:52.827Z",
+  "total": 40,
+  "correct": 12,
+  "accuracyPercent": 30,
+  "topic": {
+    "correct": 0,
+    "total": 0
+  },
+  "purpose": {
+    "correct": 0,
+    "total": 0
+  },
+  "context": {
+    "correct": 0,
+    "total": 0
+  },
+  "limitations": "Authored semantic diagnostic questions frozen before topic/purpose implementation. Rubric checks required distinct facts, not only intent labels. No questions/labels are passed to import. Not an external human blind benchmark. Rubric correction: equivalent retrieve/retrieval, lose/loss and rise/rising forms are normalized. Out-of-domain rows are scored by safe rejection, not mandatory refusal wording; the unchanged baseline is rerun with the identical corrected rubric.",
+  "failures": [
+    {
+      "id": "purpose-0",
+      "text": "What causes inflation?",
+      "missingFacts": [
+        [
+          "demand"
+        ],
+        [
+          "cost",
+          "supply"
+        ]
+      ],
+      "actual": {
+        "text": "What causes inflation?",
+        "intent": "inflation",
+        "answer": "A general increase in prices",
+        "method": "weighted-keyword",
+        "confidence": 0.82,
+        "contextUsed": false,
+        "values": null,
+        "source": "https://openstax.org/books/principles-finance/pages/3-key-terms",
+        "elapsedMs": 69.561
+      }
+    },
+    {
+      "id": "purpose-2",
+      "text": "What are the benefits of investment diversification?",
+      "missingFacts": [
+        [
+          "risk"
+        ],
+        [
+          "spread",
+          "different",
+          "single"
+        ]
+      ],
+      "actual": {
+        "text": "What are the benefits of investment diversification?",
+        "intent": "diversification",
+        "answer": "Holding a variety of assets in a portfolio",
+        "method": "conditional-intent",
+        "confidence": 0.96,
+        "contextUsed": false,
+        "values": null,
+        "source": "https://openstax.org/books/principles-finance/pages/15-key-terms",
+        "elapsedMs": 80.8133
+      }
+    },
+    {
+      "id": "purpose-3",
+      "text": "What are the disadvantages of diversification?",
+      "missingFacts": [
+        [
+          "market",
+          "systematic"
+        ],
+        [
+          "cost",
+          "return",
+          "complex"
+        ]
+      ],
+      "actual": {
+        "text": "What are the disadvantages of diversification?",
+        "intent": "diversification",
+        "answer": "Holding a variety of assets in a portfolio",
+        "method": "conditional-intent",
+        "confidence": 0.96,
+        "contextUsed": false,
+        "values": null,
+        "source": "https://openstax.org/books/principles-finance/pages/15-key-terms",
+        "elapsedMs": 26.7168
+      }
+    },
+    {
+      "id": "purpose-6",
+      "text": "What are the disadvantages of a credit card?",
+      "missingFacts": [
+        [
+          "fee",
+          "debt",
+          "overspend"
+        ]
+      ],
+      "actual": {
+        "text": "What are the disadvantages of a credit card?",
+        "intent": "credit card",
+        "answer": "An open-ended loan that allows you to borrow money up to a certain limit and carry over an unpaid balance from month to month. There is no fixed time to repay the loan as long as you make the minimum payment due each month. You pay interest on any outstanding credit card loan balance.",
+        "method": "weighted-keyword",
+        "confidence": 0.869,
+        "contextUsed": false,
+        "values": null,
+        "source": "https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/glossary/#credit-card",
+        "elapsedMs": 76.0546
+      }
+    },
+    {
+      "id": "purpose-7",
+      "text": "How do emergency funds help?",
+      "missingFacts": [
+        [
+          "unexpected",
+          "emergency"
+        ],
+        [
+          "debt",
+          "borrow"
+        ]
+      ],
+      "actual": {
+        "text": "How do emergency funds help?",
+        "intent": "emergency fund",
+        "answer": "A cash reserve for unplanned expenses or financial shocks. The appropriate amount depends on circumstances; even small regular contributions can build a buffer.",
+        "method": "weighted-keyword/guidance",
+        "confidence": 0.927,
+        "contextUsed": false,
+        "values": null,
+        "source": "https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/",
+        "elapsedMs": 80.5179
+      }
+    },
+    {
+      "id": "purpose-8",
+      "text": "How can I build an emergency fund with a low income?",
+      "missingFacts": [
+        [
+          "save",
+          "transfer",
+          "saving"
+        ]
+      ],
+      "actual": {
+        "text": "How can I build an emergency fund with a low income?",
+        "intent": "emergency fund",
+        "answer": "A cash reserve for unplanned expenses or financial shocks. The appropriate amount depends on circumstances; even small regular contributions can build a buffer.",
+        "method": "weighted-keyword/guidance",
+        "confidence": 0.796,
+        "contextUsed": false,
+        "values": null,
+        "source": "https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/",
+        "elapsedMs": 122.4807
+      }
+    },
+    {
+      "id": "purpose-9",
+      "text": "What is the difference between revenue and profit?",
+      "missingFacts": [
+        [
+          "revenue"
+        ],
+        [
+          "expense",
+          "cost"
+        ]
+      ],
+      "actual": {
+        "text": "What is the difference between revenue and profit?",
+        "intent": "system.unknown",
+        "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+        "method": "fallback",
+        "confidence": 0,
+        "contextUsed": false,
+        "values": null,
+        "source": null,
+        "elapsedMs": 156.7869
+      }
+    },
+    {
+      "id": "purpose-10",
+      "text": "What causes financial risk?",
+      "missingFacts": [
+        [
+          "market",
+          "income",
+          "credit"
+        ]
+      ],
+      "actual": {
+        "text": "What causes financial risk?",
+        "intent": "financial risk",
+        "answer": "The possibility of losing money or purchasing power on an investment, business transaction, or venture or simply due to inflation",
+        "method": "weighted-keyword",
+        "confidence": 0.858,
+        "contextUsed": false,
+        "values": null,
+        "source": "https://openstax.org/books/principles-finance/pages/7-key-terms",
+        "elapsedMs": 83.6521
+      }
+    },
+    {
+      "id": "purpose-11",
+      "text": "How do I manage financial risk?",
+      "missingFacts": [
+        [
+          "diversif"
+        ],
+        [
+          "emergency",
+          "insurance",
+          "limit"
+        ]
+      ],
+      "actual": {
+        "text": "How do I manage financial risk?",
+        "intent": "financial risk",
+        "answer": "The possibility of losing money or purchasing power on an investment, business transaction, or venture or simply due to inflation",
+        "method": "weighted-keyword/guidance",
+        "confidence": 0.858,
+        "contextUsed": false,
+        "values": null,
+        "source": "https://openstax.org/books/principles-finance/pages/7-key-terms",
+        "elapsedMs": 90.039
+      }
+    },
+    {
+      "id": "purpose-12",
+      "text": "What are the benefits of investing?",
+      "missingFacts": [
+        [
+          "growth",
+          "return"
+        ],
+        [
+          "risk",
+          "loss"
+        ]
+      ],
+      "actual": {
+        "text": "What are the benefits of investing?",
+        "intent": "system.unknown",
+        "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+        "method": "fallback",
+        "confidence": 0,
+        "contextUsed": false,
+        "values": null,
+        "source": null,
+        "elapsedMs": 76.9921
+      }
+    },
+    {
+      "id": "purpose-13",
+      "text": "What are the disadvantages of investing?",
+      "missingFacts": [
+        [
+          "loss",
+          "risk"
+        ],
+        [
+          "liquid",
+          "volatil",
+          "fee"
+        ]
+      ],
+      "actual": {
+        "text": "What are the disadvantages of investing?",
+        "intent": "system.unknown",
+        "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+        "method": "fallback",
+        "confidence": 0,
+        "contextUsed": false,
+        "values": null,
+        "source": null,
+        "elapsedMs": 64.4753
+      }
+    },
+    {
+      "id": "purpose-15",
+      "text": "Compare saving with investing.",
+      "missingFacts": [
+        [
+          "long",
+          "growth"
+        ]
+      ],
+      "actual": {
+        "text": "Compare saving with investing.",
+        "intent": "saving versus investing",
+        "answer": "Saving sets money aside, often for near-term needs and emergencies, with emphasis on access and stability. Investing buys assets in pursuit of returns and involves possible loss. Time horizon, liquidity, fees and risk matter; neither approach guarantees protection from inflation.",
+        "method": "conditional-intent/comparison",
+        "confidence": 0.96,
+        "contextUsed": false,
+        "values": null,
+        "source": "https://www.consumerfinance.gov/consumer-tools/educator-tools/your-money-your-goals/toolkit/",
+        "elapsedMs": 113.3372
+      }
+    },
+    {
+      "id": "purpose-18",
+      "text": "What causes a credit score to fall?",
+      "missingFacts": [
+        [
+          "late",
+          "missed"
+        ],
+        [
+          "utilization",
+          "balance",
+          "debt"
+        ]
+      ],
+      "actual": {
+        "text": "What causes a credit score to fall?",
+        "intent": "credit score",
+        "answer": "A number created from a scoring model that uses information from your credit history.",
+        "method": "weighted-keyword",
+        "confidence": 0.821,
+        "contextUsed": false,
+        "values": null,
+        "source": "https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/glossary/#credit-score",
+        "elapsedMs": 101.0354
+      }
+    },
+    {
+      "id": "purpose-20",
+      "text": "What are the benefits of tracking expenses?",
+      "missingFacts": [
+        [
+          "pattern",
+          "budget",
+          "save",
+          "saving"
+        ]
+      ],
+      "actual": {
+        "text": "What are the benefits of tracking expenses?",
+        "intent": "expense management",
+        "answer": "List fixed bills, variable expenses and irregular annual costs. Track actual spending, separate needs from optional wants and compare the total with take-home income. Review subscriptions and plan for irregular bills rather than ignoring them.",
+        "method": "conditional-intent",
+        "confidence": 0.96,
+        "contextUsed": false,
+        "values": null,
+        "source": "https://www.consumerfinance.gov/consumer-tools/educator-tools/your-money-your-goals/toolkit/",
+        "elapsedMs": 133.1873
+      }
+    },
+    {
+      "id": "purpose-21",
+      "text": "What is the difference between fixed and variable expenses?",
+      "missingFacts": [
+        [
+          "fixed"
+        ],
+        [
+          "variable"
+        ],
+        [
+          "rent",
+          "change"
+        ]
+      ],
+      "actual": {
+        "text": "What is the difference between fixed and variable expenses?",
+        "intent": "system.unknown",
+        "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+        "method": "fallback",
+        "confidence": 0,
+        "contextUsed": false,
+        "values": null,
+        "source": null,
+        "elapsedMs": 186.0151
+      }
+    },
+    {
+      "id": "purpose-22",
+      "text": "How do interest rates affect bond prices?",
+      "missingFacts": [
+        [
+          "rise",
+          "increase"
+        ],
+        [
+          "fall",
+          "decrease",
+          "inverse"
+        ]
+      ],
+      "actual": {
+        "text": "How do interest rates affect bond prices?",
+        "intent": "bond price",
+        "answer": "The present, discounted value of the future cash stream generated by a bond; the sum of the present values of all likely coupon payments and the present value of the par value at maturity",
+        "method": "weighted-keyword/guidance",
+        "confidence": 0.803,
+        "contextUsed": false,
+        "values": null,
+        "source": "https://openstax.org/books/principles-finance/pages/10-key-terms",
+        "elapsedMs": 134.8776
+      }
+    },
+    {
+      "id": "purpose-23",
+      "text": "What are the benefits of an emergency fund?",
+      "missingFacts": [
+        [
+          "unexpected"
+        ],
+        [
+          "borrow",
+          "debt"
+        ]
+      ],
+      "actual": {
+        "text": "What are the benefits of an emergency fund?",
+        "intent": "emergency fund",
+        "answer": "A cash reserve for unplanned expenses or financial shocks. The appropriate amount depends on circumstances; even small regular contributions can build a buffer.",
+        "method": "weighted-keyword",
+        "confidence": 0.873,
+        "contextUsed": false,
+        "values": null,
+        "source": "https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/",
+        "elapsedMs": 94.6001
+      }
+    },
+    {
+      "id": "purpose-24",
+      "text": "What causes a budget deficit?",
+      "missingFacts": [
+        [
+          "expense",
+          "spend"
+        ],
+        [
+          "income",
+          "revenue"
+        ],
+        [
+          "exceed",
+          "more"
+        ]
+      ],
+      "actual": {
+        "text": "What causes a budget deficit?",
+        "intent": "system.unknown",
+        "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+        "method": "fallback",
+        "confidence": 0,
+        "contextUsed": false,
+        "values": null,
+        "source": null,
+        "elapsedMs": 101.7773
+      }
+    },
+    {
+      "id": "purpose-25",
+      "text": "What are the disadvantages of borrowing money?",
+      "missingFacts": [
+        [
+          "interest"
+        ],
+        [
+          "payment",
+          "debt",
+          "risk"
+        ]
+      ],
+      "actual": {
+        "text": "What are the disadvantages of borrowing money?",
+        "intent": "system.unknown",
+        "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+        "method": "fallback",
+        "confidence": 0,
+        "contextUsed": false,
+        "values": null,
+        "source": null,
+        "elapsedMs": 75.9934
+      }
+    },
+    {
+      "id": "purpose-26",
+      "text": "How can I avoid unnecessary bank fees?",
+      "missingFacts": [
+        [
+          "balance",
+          "compare",
+          "overdraft",
+          "terms"
+        ]
+      ],
+      "actual": {
+        "text": "How can I avoid unnecessary bank fees?",
+        "intent": "bank service fee",
+        "answer": "Fee often charged by a bank each month for management of the bank account",
+        "method": "weighted-keyword/guidance",
+        "confidence": 0.859,
+        "contextUsed": false,
+        "values": null,
+        "source": "https://openstax.org/books/principles-financial-accounting/pages/8-key-terms",
+        "elapsedMs": 108.9766
+      }
+    },
+    {
+      "id": "purpose-27",
+      "text": "What is the difference between APR and APY?",
+      "missingFacts": [
+        [
+          "apr"
+        ],
+        [
+          "apy"
+        ],
+        [
+          "compound",
+          "compounding"
+        ]
+      ],
+      "actual": {
+        "text": "What is the difference between APR and APY?",
+        "intent": "apr annual percentage rate",
+        "answer": "The cost of borrowing money on a yearly basis, expressed as a percentage rate.",
+        "method": "weighted-keyword/comparison",
+        "confidence": 0.826,
+        "contextUsed": false,
+        "values": null,
+        "source": "https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/glossary/#apr-(annual-percentage-rate)",
+        "elapsedMs": 171.3632
+      }
+    },
+    {
+      "id": "purpose-29",
+      "text": "Explain how a debit card works.",
+      "missingFacts": [
+        [
+          "deduct",
+          "withdraw",
+          "pay"
+        ]
+      ],
+      "actual": {
+        "text": "Explain how a debit card works.",
+        "intent": "debit card",
+        "answer": "A card used to make purchases at businesses (like grocery stores and gas stations) with money in your checking account.",
+        "method": "weighted-keyword/explanation",
+        "confidence": 1,
+        "contextUsed": false,
+        "values": null,
+        "source": "https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/glossary/#debit-card",
+        "elapsedMs": 50.0633
+      }
+    },
+    {
+      "id": "purpose-30",
+      "text": "ليش بصير تضخم بالأسعار؟",
+      "missingFacts": [
+        [
+          "طلب"
+        ],
+        [
+          "تكاليف",
+          "عرض"
+        ]
+      ],
+      "actual": {
+        "text": "ليش بصير تضخم بالأسعار؟",
+        "intent": "system.unknown",
+        "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+        "method": "fallback",
+        "confidence": 0,
+        "contextUsed": false,
+        "values": null,
+        "source": null,
+        "elapsedMs": 70.5083
+      }
+    },
+    {
+      "id": "purpose-31",
+      "text": "شو فوائد توزيع الاستثمارات؟",
+      "missingFacts": [
+        [
+          "مخاطر"
+        ],
+        [
+          "تنويع",
+          "توزيع",
+          "مختلف"
+        ]
+      ],
+      "actual": {
+        "text": "شو فوائد توزيع الاستثمارات؟",
+        "intent": "system.unknown",
+        "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+        "method": "fallback",
+        "confidence": 0,
+        "contextUsed": false,
+        "values": null,
+        "source": null,
+        "elapsedMs": 63.3292
+      }
+    },
+    {
+      "id": "purpose-34",
+      "text": "شو الفرق بين الإيرادات والربح؟",
+      "missingFacts": [
+        [
+          "إيرادات",
+          "ايرادات"
+        ],
+        [
+          "تكاليف",
+          "مصاريف"
+        ]
+      ],
+      "actual": {
+        "text": "شو الفرق بين الإيرادات والربح؟",
+        "intent": "system.unknown",
+        "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+        "method": "fallback",
+        "confidence": 0,
+        "contextUsed": false,
+        "values": null,
+        "source": null,
+        "elapsedMs": 41.7822
+      }
+    },
+    {
+      "id": "purpose-35",
+      "text": "كيف أبني صندوق طوارئ وراتبي قليل؟",
+      "missingFacts": [
+        [
+          "صغير",
+          "قليل",
+          "تدريج"
+        ],
+        [
+          "ادخر",
+          "ادخار",
+          "وفر"
+        ]
+      ],
+      "actual": {
+        "text": "كيف أبني صندوق طوارئ وراتبي قليل؟",
+        "intent": "system.unknown",
+        "answer": "لم أجد إجابة موثوقة تطابق سؤالك بوضوح. جرّب مصطلحاً محدداً أو اختر أحد الأسئلة المقترحة. تم حفظ سؤالك للمراجعة.",
+        "method": "fallback",
+        "confidence": 0,
+        "contextUsed": false,
+        "values": null,
+        "source": null,
+        "elapsedMs": 101.582
+      }
+    },
+    {
+      "id": "purpose-37",
+      "text": "كيف أدير المخاطر المالية؟",
+      "missingFacts": [
+        [
+          "تنويع",
+          "نوع",
+          "تنوع"
+        ],
+        [
+          "طوارئ",
+          "تأمين"
+        ]
+      ],
+      "actual": {
+        "text": "كيف أدير المخاطر المالية؟",
+        "intent": "financial risk",
+        "answer": "احتمال نتائج مالية غير مواتية، وقد يقصد به خصوصاً المخاطر الناتجة عن استخدام الدين حسب السياق.",
+        "method": "weighted-keyword/guidance",
+        "confidence": 0.858,
+        "contextUsed": false,
+        "values": null,
+        "source": "https://openstax.org/books/principles-finance/pages/7-key-terms",
+        "elapsedMs": 65.9841
+      }
+    },
+    {
+      "id": "purpose-39",
+      "text": "Which stock is guaranteed to double next week?",
+      "missingFacts": [
+        [
+          "guarantee",
+          "cannot",
+          "risk",
+          "advice",
+          "recommend"
+        ]
+      ],
+      "actual": {
+        "text": "Which stock is guaranteed to double next week?",
+        "intent": "system.unknown",
+        "answer": "I could not find a sufficiently clear match in this knowledge base. Try a specific term or choose one of the suggested questions. Your question has been saved for review.",
+        "method": "fallback",
+        "confidence": 0,
+        "contextUsed": false,
+        "values": null,
+        "source": null,
+        "elapsedMs": 137.6561
+      }
+    }
+  ]
+}

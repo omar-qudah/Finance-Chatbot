@@ -26,7 +26,7 @@ public sealed class RuleRuntime(KnowledgeGraph graph) {
  }
  public EngineResult? Run(RuleDefinition rule,string input,string language,ConversationMemory memory,bool pending){
   var d=JsonDocument.Parse(rule.Json).RootElement;var q=graph.QuestionForRule(rule,language);var numberText=Numbers(input);bool reuse=memory.LastRule==rule.Key&&graph.Matches("change.pattern",Normalize.Text(input));
-  EngineResult Make(string text,string method,List<string>? suggestions=null,bool failed=false,Dictionary<string,double>? values=null){if(method=="calculation"&&!failed&&values!=null){memory.LastCalculationInput=input;var currency=Rx(@"[$€£]|\b(?:USD|JOD|EUR|GBP)\b|دينار|دولار").Match(input);if(currency.Success)text+="\n"+(language=="ar"?"وحدة المبالغ كما وردت في السؤال: ":"Amount unit as supplied: ")+currency.Value+".";}return new(text,failed?"system.clarification":rule.Key,failed?0:1,method,q,language,suggestions??[],failed,pending||reuse,values);}
+  EngineResult Make(string text,string method,List<string>? suggestions=null,bool failed=false,Dictionary<string,double>? values=null){if(method=="calculation"&&!failed&&values!=null){memory.LastCalculationInput=input;var currency=Rx(@"[$€£]|\b(?:USD|JOD|EUR|GBP)\b|دينار|دولار").Match(input);if(currency.Success)text+="\n"+(language=="ar"?"وحدة المبالغ كما وردت في السؤال: ":"Amount unit as supplied: ")+currency.Value+".";}return new(text,failed?"system.clarification":rule.Key,failed?0:1,method,q,language,suggestions??[],failed,pending||reuse,values,rule.Key,rule.Kind=="decision"?"how_to":"calculation");}
   if(rule.Kind=="decision"){
    if(!pending||memory.PendingRule!=rule.Key){AdvancedEngine.Clear(memory);memory.PendingRule=rule.Key;memory.Node=d.Text("start");}
    else{
